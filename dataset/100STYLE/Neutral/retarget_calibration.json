@@ -1,0 +1,7 @@
+{
+  "neutral_ankle_height_correction_m": 0.05489860487858592,
+  "reference": "Neutral_ID official trimmed standing section",
+  "source_sha256": "71aead2e3246bdb47a5b839cb3e60e0574e9a1a046c071cc147e2922a35f259f",
+  "method": ".9*human ankle + .03*human root, minus robot mesh/sole support offset and 7mm target clearance",
+  "foot_offset_frame": "local anatomical sole frame"
+}

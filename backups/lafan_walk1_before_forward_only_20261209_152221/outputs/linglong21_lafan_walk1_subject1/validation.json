@@ -1,0 +1,52 @@
+{
+  "clips": {
+    "walk_turn": {
+      "frames": 1440,
+      "duration_s": 36.0,
+      "minimum_foot_envelope_gap_cm": 1.076844632015339,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.4452734630670266,
+      "maximum_joint_step_rad": 0.208114624,
+      "median_forward_body_velocity_m_s": 0.6436801894999999
+    },
+    "walk_turn_mirror": {
+      "frames": 1440,
+      "duration_s": 36.0,
+      "minimum_foot_envelope_gap_cm": 1.0729920266938002,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.4452734630670266,
+      "maximum_joint_step_rad": 0.208114624,
+      "median_forward_body_velocity_m_s": 0.6436801894999999
+    },
+    "backward": {
+      "frames": 260,
+      "duration_s": 6.5,
+      "minimum_foot_envelope_gap_cm": 6.386168782095522,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.3155301672883304,
+      "maximum_joint_step_rad": 0.11810302700000003,
+      "median_forward_body_velocity_m_s": -0.3859116
+    },
+    "backward_mirror": {
+      "frames": 260,
+      "duration_s": 6.5,
+      "minimum_foot_envelope_gap_cm": 6.3887303498288635,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.3155301672883304,
+      "maximum_joint_step_rad": 0.11810302700000003,
+      "median_forward_body_velocity_m_s": -0.3859116
+    }
+  },
+  "joint_names_and_layout_match_bao007": true,
+  "all_velocity_and_endpoint_fields_recomputed_and_verified": true,
+  "walk_turn_yaw_span_degrees": 469.62989985924,
+  "bao007_files_verified_unchanged": 14,
+  "mirrors_verified": true,
+  "html_blue_reference_alignment": {
+    "maximum_active_joint_error_rad": 5.000198033400238e-10,
+    "maximum_body_position_error_m": 2.2584749391561894e-09,
+    "maximum_body_rotation_matrix_error": 2.3399323069439593e-09,
+    "world_torso_forward_tilt_percentiles_degrees": [
+      -6.846840385921122,
+      1.687239230570018,
+      9.659953637219848
+    ],
+    "comparison": "All bodies at every non-mirrored frame; same HTML reference resampled to 40 Hz with requested head/wrist locks."
+  }
+}

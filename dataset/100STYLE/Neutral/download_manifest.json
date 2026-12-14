@@ -1,0 +1,57 @@
+{
+  "source": "https://www.ianxmason.com/100style/",
+  "credit": "The 100STYLE Dataset - Ian Mason",
+  "license": "CC BY 4.0",
+  "fps": 60,
+  "files": [
+    {
+      "name": "Neutral_FW.bvh",
+      "url": "https://drive.usercontent.google.com/download?export=download&id=1-TqZdIJvpr-QVvAmYJREUZkuAgpAQSfd",
+      "path": "/home/rx01204/codeme/gmr/dataset/100STYLE/Neutral/Neutral_FW.bvh",
+      "bytes": 5504825,
+      "sha256": "2f28800baa299547c42c257d1c926172542a1e69b46a3d3e6aa0aded0e9b40f6"
+    },
+    {
+      "name": "Neutral_BW.bvh",
+      "url": "https://drive.usercontent.google.com/download?export=download&id=1pmJ3GAceoi04kCmXsHvC56TJzKDEHh02",
+      "path": "/home/rx01204/codeme/gmr/dataset/100STYLE/Neutral/Neutral_BW.bvh",
+      "bytes": 6072424,
+      "sha256": "cfa225ff3a29a38d11ecd1b72fa0d917ca6c3dc3b24b3d09a4cb5c28ee9dc5b9"
+    },
+    {
+      "name": "Neutral_SW.bvh",
+      "url": "https://drive.usercontent.google.com/download?export=download&id=1HzUccloKCjQgpObQ0ZXTEDW7-RllNwHX",
+      "path": "/home/rx01204/codeme/gmr/dataset/100STYLE/Neutral/Neutral_SW.bvh",
+      "bytes": 4373576,
+      "sha256": "07225ded6df11c4eb97a7b42e6121a9e985ae7e8d0f56f9ca971429f9c507ad9"
+    },
+    {
+      "name": "Neutral_ID.bvh",
+      "url": "https://drive.usercontent.google.com/download?export=download&id=1Vnz5wnFmOztNzaSBHjSt9v6y0pl0FK8X",
+      "path": "/home/rx01204/codeme/gmr/dataset/100STYLE/Neutral/Neutral_ID.bvh",
+      "bytes": 1465227,
+      "sha256": "71aead2e3246bdb47a5b839cb3e60e0574e9a1a046c071cc147e2922a35f259f"
+    },
+    {
+      "name": "Neutral_TR1.bvh",
+      "url": "https://drive.usercontent.google.com/download?export=download&id=1AnK7HGtuQR4aSVkyWKnZObgapd41KE1N",
+      "path": "/home/rx01204/codeme/gmr/dataset/100STYLE/Neutral/Neutral_TR1.bvh",
+      "bytes": 5015288,
+      "sha256": "11e5f654daae97e3cc80432a7a89965749337b32571cad6ad71a1d1e6e8ff746"
+    },
+    {
+      "name": "Frame_Cuts.csv",
+      "url": "https://drive.usercontent.google.com/download?export=download&id=1d0VM8k4UjA4dDmaviuZMjAf-WQNLUwnZ",
+      "path": "/home/rx01204/codeme/gmr/dataset/100STYLE/Neutral/Frame_Cuts.csv",
+      "bytes": 10036,
+      "sha256": "e3c1d2beab6486e083622cef6a5402fe9b20edc75a9963ea30675c67ec29ee82"
+    },
+    {
+      "name": "Dataset_List.csv",
+      "url": "https://drive.usercontent.google.com/download?export=download&id=19b1zCGOI1ouVhx__GFU5OF0Q2_DN5mnS",
+      "path": "/home/rx01204/codeme/gmr/dataset/100STYLE/Neutral/Dataset_List.csv",
+      "bytes": 6446,
+      "sha256": "f4db941e17b11f698d577044ca75543a72ba6e4cef77c6054de37e5ecd8c859c"
+    }
+  ]
+}

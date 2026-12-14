@@ -1,0 +1,168 @@
+{
+  "source_bvh": "/home/rx01204/codeme/gmr/dataset/lafan/walk1_subject1.bvh",
+  "source_sha256": "4c9d591f323ffa660d9de6ef20c5d7077e66b2102a009feedf01afa22a6fbc73",
+  "robot": "LingLong21_20261126_23dof",
+  "robot_xml": "/home/rx01204/codeme/gmr/assets/LingLong2.1_20261126/LingLong2_1imu_23dof.xml",
+  "robot_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+  "ik_config": "/home/rx01204/codeme/gmr/general_motion_retargeting/ik_configs/lafan1_walk1_subject1_to_linglong21_20261126_23dof.json",
+  "ik_sha256": "b682d04a02769f5269ec555262d845e38c3a5dccc900cc4acaea30b8d146ced5",
+  "solver_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+  "source_fps": 30,
+  "output_fps": 40,
+  "frame_duration": 0.025,
+  "raw_frame_size": 83,
+  "locked_joints": [
+    "head_pitch",
+    "head_yaw",
+    "left_wrist_pitch",
+    "left_wrist_roll",
+    "left_wrist_yaw",
+    "right_wrist_pitch",
+    "right_wrist_roll",
+    "right_wrist_yaw"
+  ],
+  "hip_adaptation": {
+    "robot_rest_hip_span_m": 0.26008071803815597,
+    "human_hip_span_m": 0.2109700400000081,
+    "target_outward_shift_per_leg_m": 0.035103841019074336
+  },
+  "ankle_height_correction_m": 0.005902706620089716,
+  "calibration_source_seconds": [
+    0,
+    2
+  ],
+  "mirror_cad_height_margin_m": 0.0001,
+  "leading_idle_seconds_excluded": 3.5,
+  "source_window_end_seconds": 46,
+  "root_normalization": "Each original segment starts at XY=0 with yaw=0; mirrors reflect world Y and exchange left/right joints.",
+  "clips": {
+    "walk_turn": {
+      "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/lafan1_walk1_subject1/walk_turn.json",
+      "label": "行走和转弯",
+      "frames": 1440,
+      "duration_s": 36.0,
+      "source_time_range_seconds": [
+        3.5,
+        39.5
+      ],
+      "sha256": "6768cbcf1eb6749b0ddd9385d7cc4d9028814cf00e55ce945d30e1d5553b8db1",
+      "checks": {
+        "joint_limit_violation_rad": 0.0,
+        "lowest_foot_collision_z_m": 0.0052599146452283925,
+        "median_lowest_foot_collision_z_m": 0.007121177837287147,
+        "waist_roll_range_degrees": [
+          -19.2192633753015,
+          19.99999997714667
+        ],
+        "max_joint_step_rad": 0.2
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.052410063421134426,
+        "median_foot_envelope_clearance_m": 0.16738321148019591,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.005116403768977297,
+        "maximum_absolute_hip_roll_degrees": 40.97981827820408
+      },
+      "mirror_end_effector_error_m": 0.0
+    },
+    "walk_turn_mirror": {
+      "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/lafan1_walk1_subject1/walk_turn_mirror.json",
+      "label": "行走和转弯镜像",
+      "frames": 1440,
+      "duration_s": 36.0,
+      "source_time_range_seconds": [
+        3.5,
+        39.5
+      ],
+      "sha256": "8530fa27212fe5478c6d1e95698bcfe7c6340ee7d1f71e40467644e367b1c1d2",
+      "checks": {
+        "joint_limit_violation_rad": 0.0,
+        "lowest_foot_collision_z_m": 0.0052599146452283925,
+        "median_lowest_foot_collision_z_m": 0.007121177837287147,
+        "waist_roll_range_degrees": [
+          -19.99999997714667,
+          19.2192633753015
+        ],
+        "max_joint_step_rad": 0.2
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.05223307175121001,
+        "median_foot_envelope_clearance_m": 0.1673765201376348,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.005050910630469287,
+        "maximum_absolute_hip_roll_degrees": 40.97981827820408
+      },
+      "mirror_end_effector_error_m": 0.0
+    },
+    "backward": {
+      "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/lafan1_walk1_subject1/backward.json",
+      "label": "后退",
+      "frames": 260,
+      "duration_s": 6.5,
+      "source_time_range_seconds": [
+        39.5,
+        46.0
+      ],
+      "sha256": "2fb3cc1e1cf55a257b1b418fd12fdc1e1f72521e2c8e1b8a1d7bba56e05fae88",
+      "checks": {
+        "joint_limit_violation_rad": 0.0,
+        "lowest_foot_collision_z_m": 0.005267949455286221,
+        "median_lowest_foot_collision_z_m": 0.007132141861897,
+        "waist_roll_range_degrees": [
+          -12.17565934038876,
+          17.718610197811028
+        ],
+        "max_joint_step_rad": 0.14146069990394672
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.08299608654137904,
+        "median_foot_envelope_clearance_m": 0.1464806659166718,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.005100914188505206,
+        "maximum_absolute_hip_roll_degrees": 11.474332302013945
+      },
+      "mirror_end_effector_error_m": 0.0
+    },
+    "backward_mirror": {
+      "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/lafan1_walk1_subject1/backward_mirror.json",
+      "label": "后退镜像",
+      "frames": 260,
+      "duration_s": 6.5,
+      "source_time_range_seconds": [
+        39.5,
+        46.0
+      ],
+      "sha256": "bb416c76e5a1e815860cae424a23739db0186c4349c41da123b0cbdb73e09ded",
+      "checks": {
+        "joint_limit_violation_rad": 0.0,
+        "lowest_foot_collision_z_m": 0.005267949455286221,
+        "median_lowest_foot_collision_z_m": 0.007132141861897,
+        "waist_roll_range_degrees": [
+          -17.718610197811028,
+          12.17565934038876
+        ],
+        "max_joint_step_rad": 0.14146069990394672
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.0830711924830806,
+        "median_foot_envelope_clearance_m": 0.14655442609287964,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.00514304922385965,
+        "maximum_absolute_hip_roll_degrees": 11.474332302013945
+      },
+      "mirror_end_effector_error_m": 0.0
+    }
+  },
+  "preserved_bao007_sha256": {
+    "NewSession-007bao_slowback.json": "c2144598953ca744d08487efb8c7cc562abf4cbbe81645f04a1025111c8bbe97",
+    "NewSession-007bao_slowwalk_mirror.json": "2d27f05d3a7ccb9cf0511f55f842e69c09e17e3407dcf580caa440efa69dba28",
+    "NewSession-007bao_rotate.json": "617f7fa2803b6aaac28a960d81c1e093fdcfe5f88f39bafdd16afe6fb5aa1f00",
+    "NewSession-007bao_rotate_mirror.json": "439415d28ef095414657b7e00f69aa252263ec3a87e73ec1ffe198a9a8873095",
+    "NewSession-007bao_ywalk_mirror.json": "7a310baf4cf7e5f1b816b5f44a8f14737d00afbce80523fb43e1a8f6ee694783",
+    "NewSession-007bao_slowwalk.json": "889e0c53c005b7bf6aeb3363c35c36bf372afb3975e3ed56c0fbeca9e4ae0a91",
+    "NewSession-007bao_quickwalk.json": "7c3290e892412bf63db540cad81978c01e844a32175f5dae05c0633b62f3c7d2",
+    "NewSession-007bao_quickwalk_mirror.json": "9dcdd1dfa211492a38355eefd5763123a5b34af8fbb97bf58ea83db8a38a1c6c",
+    "NewSession-007bao_back_mirror.json": "1bcbe0bbdd24803f422336fefbc67d3580da5c79223ddf1d647d0d22db51bb94",
+    "NewSession-007bao_walk.json": "b7e7e815efabb575efefd97f620c22e8644d936276af0ead208749bbf897fe28",
+    "NewSession-007bao_walk_mirror.json": "42979a231ed33747116ad4883f510db9d6732ed40654deba84f9e18998a7d12b",
+    "NewSession-007bao_ywalk.json": "005f322fc7994278eea42974eeacf946c350c20844be6f8eee45dca8f40d5cef",
+    "NewSession-007bao_back.json": "1ae72d005c72befcac49603d10da158b650a456657edf979be661be65c289bdd",
+    "NewSession-007bao_slowback_mirror.json": "10b5290e844e533e0b51ee0241102706cd30c14e1a3765a9c7f3eb0655b88e1f"
+  }
+}

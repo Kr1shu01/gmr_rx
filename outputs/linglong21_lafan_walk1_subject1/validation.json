@@ -1,0 +1,109 @@
+{
+  "clips": {
+    "walk_01": {
+      "frames": 160,
+      "duration_s": 4.0,
+      "minimum_foot_envelope_gap_cm": 5.065428994463042,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.3561231472787793,
+      "maximum_joint_step_rad": 0.12353515599999998,
+      "median_forward_body_velocity_m_s": 0.7992758875,
+      "minimum_forward_body_velocity_m_s": 0.706437859,
+      "path_straightness": 0.9992253607417458,
+      "net_heading_change_degrees": -4.975423641679396
+    },
+    "walk_01_mirror": {
+      "frames": 160,
+      "duration_s": 4.0,
+      "minimum_foot_envelope_gap_cm": 5.088219361661758,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.3561231472787793,
+      "maximum_joint_step_rad": 0.12353515599999998,
+      "median_forward_body_velocity_m_s": 0.7992758875,
+      "minimum_forward_body_velocity_m_s": 0.706437859,
+      "path_straightness": 0.9992253607417458,
+      "net_heading_change_degrees": 4.975423641679396
+    },
+    "walk_03": {
+      "frames": 136,
+      "duration_s": 3.4000000000000004,
+      "minimum_foot_envelope_gap_cm": 4.737548252537467,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.2571298364985139,
+      "maximum_joint_step_rad": 0.11401367200000001,
+      "median_forward_body_velocity_m_s": 0.6400031415,
+      "minimum_forward_body_velocity_m_s": 0.550449511,
+      "path_straightness": 0.9983320889317704,
+      "net_heading_change_degrees": 2.8859358995868964
+    },
+    "walk_03_mirror": {
+      "frames": 136,
+      "duration_s": 3.4000000000000004,
+      "minimum_foot_envelope_gap_cm": 4.760288961209583,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.2571298364985139,
+      "maximum_joint_step_rad": 0.11401367200000001,
+      "median_forward_body_velocity_m_s": 0.6400031415,
+      "minimum_forward_body_velocity_m_s": 0.550449511,
+      "path_straightness": 0.9983320889317704,
+      "net_heading_change_degrees": -2.8859358995868964
+    },
+    "walk_04": {
+      "frames": 142,
+      "duration_s": 3.5500000000000003,
+      "minimum_foot_envelope_gap_cm": 3.8080964396478985,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.38221606897331506,
+      "maximum_joint_step_rad": 0.13110351499999995,
+      "median_forward_body_velocity_m_s": 0.7908583419999999,
+      "minimum_forward_body_velocity_m_s": 0.712484165,
+      "path_straightness": 0.9985716528692371,
+      "net_heading_change_degrees": -0.515053696756531
+    },
+    "walk_04_mirror": {
+      "frames": 142,
+      "duration_s": 3.5500000000000003,
+      "minimum_foot_envelope_gap_cm": 3.8166520188449424,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.38221606897331506,
+      "maximum_joint_step_rad": 0.13110351499999995,
+      "median_forward_body_velocity_m_s": 0.7908583419999999,
+      "minimum_forward_body_velocity_m_s": 0.712484165,
+      "path_straightness": 0.9985716528692371,
+      "net_heading_change_degrees": 0.515053696756531
+    },
+    "walk_05": {
+      "frames": 64,
+      "duration_s": 1.6,
+      "minimum_foot_envelope_gap_cm": 4.611589669926519,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.2496248389178904,
+      "maximum_joint_step_rad": 0.11975097599999995,
+      "median_forward_body_velocity_m_s": 0.750488754,
+      "minimum_forward_body_velocity_m_s": 0.609057774,
+      "path_straightness": 0.9991421218184668,
+      "net_heading_change_degrees": 1.5402028062455648
+    },
+    "walk_05_mirror": {
+      "frames": 64,
+      "duration_s": 1.6,
+      "minimum_foot_envelope_gap_cm": 4.627094678474875,
+      "minimum_mesh_and_sole_floor_clearance_cm": -0.2496248389178904,
+      "maximum_joint_step_rad": 0.11975097599999995,
+      "median_forward_body_velocity_m_s": 0.750488754,
+      "minimum_forward_body_velocity_m_s": 0.609057774,
+      "path_straightness": 0.9991421218184668,
+      "net_heading_change_degrees": -1.5402028062455648
+    }
+  },
+  "joint_names_and_layout_match_bao007": true,
+  "all_velocity_and_endpoint_fields_recomputed_and_verified": true,
+  "selection": "forward_straight_walking_only",
+  "turns_sideways_and_backward_excluded": true,
+  "bao007_files_verified_unchanged": 14,
+  "mirrors_verified": true,
+  "html_blue_reference_alignment": {
+    "maximum_active_joint_error_rad": 5.000145852918081e-10,
+    "maximum_body_position_error_m": 1.9573788639058865e-09,
+    "maximum_body_rotation_matrix_error": 2.0995780712976253e-09,
+    "world_torso_forward_tilt_percentiles_degrees": [
+      -0.7659590286958937,
+      2.0712207872623996,
+      8.573409917474677
+    ],
+    "comparison": "All bodies at every non-mirrored frame; same HTML reference resampled to 40 Hz with requested head/wrist locks."
+  }
+}

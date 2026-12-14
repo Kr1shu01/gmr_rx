@@ -1,0 +1,14 @@
+ufbx-0.0.5.dist-info/INSTALLER,sha256=zuuue4knoyJ-UwPPXg8fezS7VCrXJQrAP7zeNuwvFQg,4
+ufbx-0.0.5.dist-info/METADATA,sha256=-PIpwnSd7QCKLCtgb4WulJXGuOfeWdcB8NX_eSsDER8,48
+ufbx-0.0.5.dist-info/RECORD,,
+ufbx-0.0.5.dist-info/REQUESTED,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
+ufbx-0.0.5.dist-info/WHEEL,sha256=DZl4yYurviXJJQsilHH1qAzCRDsdz--oNtDZ-hUrZUk,190
+ufbx-0.0.5.dist-info/top_level.txt,sha256=8MMzPgLA5S3vBDjVm_K4odHsWFgDrzsoaQB-k2Vp_zU,5
+ufbx/__init__.py,sha256=ajd9hrCO-1e52tfkvMfKDB_dH9fI29D3izU7E1p0HS0,71
+ufbx/__pycache__/__init__.cpython-310.pyc,,
+ufbx/__pycache__/_generated.cpython-310.pyc,,
+ufbx/__pycache__/_types.cpython-310.pyc,,
+ufbx/_generated.py,sha256=gfKXdGNIlvmBLhQYl09Lw_oh2Z-QoLFrTtKgibQP134,18115
+ufbx/_native.cpython-310-x86_64-linux-gnu.so,sha256=ehJCcPCR15lwX1UEYZnaVhvFQqHhxk-KWMK2P0TNUWQ,5574152
+ufbx/_native.pyi,sha256=7Jyr_YvmyXQ5lRk4j0mT7qCLDMrtSIV1Zn-fkq9qQlM,83946
+ufbx/_types.py,sha256=WBLfLQKF6puxyNYu7bRzHnpvTHbgM7-YSbnEMDlmj_U,609

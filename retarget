@@ -1,0 +1,844 @@
+source ./devel/setup.bash
+1. 修改 ccrp_retarget.launch，选取walk.csv：
+    <param name="csv_file" value="walk.csv" />
+2. 运行retarget：
+    roslaunch mocap ccrp_retarget.launch
+3. 修改g1_replay.launch选取要retarget的帧数，比如1～700， 并将add_default_motion改为False:
+    <param name="start_frame" value="1" /> 
+    <param name="end_frame" value="700" />   
+    <param name="add_default_motion" value="False" />
+4. 运行replay：
+    roslaunch mocap g1_replay.launch
+5. 生成output_dict.pkl在data文件夹下
+
+
+
+
+如果想让腿在直一些或者再弯一些走有啥方法吗   调scale  在robot_ik里面
+
+
+具体pkl的生成，你可以去看看replay_vis.py这个文件
+
+catkin build -DPYTHON_EXECUTABLE=/usr/bin/python3
+
+
+
+
+
+
+lafan1
+
+conda activate retarget
+
+
+python rerun_visualize.py --file_name walk1_subject1 --robot_type g1
+
+
+
+
+python export_g1_motion_23dof.py --csv g1/run2_subject4.csv --target_dof 23 --out data/g1_23.json
+
+python export_g1_motion_21dof.py --csv g1/walk1_subject1.csv --target_dof 21 --out data/g1_21_walk.json
+
+
+
+
+gmr
+conda activate gmr
+python -m scripts.bvh_to_robot  --bvh_file dataset/lafan/walk1_subject1.bvh --robot v3 --save_path dataset/loong_v3_pkl/walk1_subject1_100_280.pkl --rate_limit --start_frame 100 --end_frame 280 --render
+ 
+python -m scripts.bvh_to_robot   --bvh_file dataset/lafan/sprint1_subject2.bvh   --robot v3   --save_path dataset/loong_v3_pkl/sprint1_subject2_200_277.pkl   --rate_limit   --start_frame 200   --end_frame 277 --render
+
+
+1.
+python -m scripts.bvh_to_robot  --bvh_file dataset/lafan/walk1_subject1.bvh --robot lite --save_path dataset/loong_lite_pkl/walk1_subject1_100_280.pkl --rate_limit --start_frame 100 --end_frame 280 --render    // "human_height_assumption": 1.92
+
+python -m scripts.bvh_to_robot   --bvh_file dataset/lafan/sprint1_subject2.bvh   --robot lite   --save_path dataset/loong_lite_pkl/sprint1_subject2_200_277.pkl   --rate_limit   --start_frame 200   --end_frame 277 --render   // "human_height_assumption": 2.1
+
+python -m scripts.bvh_to_robot   --bvh_file dataset/lafan/run2_subject1.bvh   --robot lite   --save_path dataset/loong_lite_pkl/run2_subject1_5755_5850.pkl   --rate_limit   --start_frame 5755   --end_frame 5850 --render   //  "human_height_assumption": 1.92,
+
+python -m scripts.bvh_to_robot  --bvh_file dataset/lafan/walk1_subject5.bvh --robot lite --save_path dataset/loong_lite_pkl/walk1_subject5_6615_6678.pkl --rate_limit --start_frame 6615 --end_frame 6678 --render   //  "human_height_assumption": 1.92,
+
+python -m scripts.bvh_to_robot  --bvh_file dataset/lafan/run1_subject2.bvh --robot lite --save_path dataset/loong_lite_pkl/run1_subject2_3750_3800.pkl --rate_limit --start_frame 3750 --end_frame 3800 --render   //"human_height_assumption": 2.02,
+
+python -m scripts.bvh_to_robot  --bvh_file dataset/lafan/walk1_subject2.bvh --robot lite --save_path dataset/loong_lite_pkl/walk1_subject2_3168_3245.pkl --rate_limit --start_frame 3168 --end_frame 3245 --render   //"human_height_assumption": 2.02,
+
+python -m scripts.bvh_to_robot  --bvh_file dataset/lafan/walk1_subject2.bvh --robot lite --save_path dataset/loong_lite_pkl/walk1_subject2_3310_3366.pkl --rate_limit --start_frame 3310 --end_frame 3366 --render   //"human_height_assumption": 2.02,
+
+python -m scripts.bvh_to_robot  --bvh_file dataset/lafan/walk1_subject2.bvh --robot lite --save_path dataset/loong_lite_pkl/walk1_subject2_1715_1820.pkl --rate_limit --start_frame 1715 --end_frame 1820 --render   //"human_height_assumption": 2.02,
+
+看标签
+python - <<'PY'
+import sys, os, numpy as np
+path = "dataset/loong_lite_pkl/walk1_subject1_100_280.pkl"  # ? ???? pkl ??
+try:
+    import joblib
+    data = joblib.load(path)
+except Exception:
+    import pickle
+    with open(path, "rb") as f:
+        data = pickle.load(f)
+
+print(f"File: {os.path.abspath(path)}")
+print("Keys:", list(data.keys()), "\n")
+
+def count_elems(x):
+    if isinstance(x, np.ndarray):
+        n = int(np.prod(x.shape)) if x.size else 0
+        return n, f"ndarray{tuple(x.shape)}, dtype={x.dtype}"
+    if isinstance(x, (list, tuple)):
+        n = len(x)
+        s = f", elem_shape={tuple(x[0].shape)}, elem_dtype={x[0].dtype}" if n and isinstance(x[0], np.ndarray) else ""
+        return n, f"{type(x).__name__}(len={len(x)}{s})"
+    if isinstance(x, dict):
+        return len(x), f"dict(len={len(x)})"
+    if isinstance(x, (int, float, np.number)):
+        return 1, type(x).__name__
+    if x is None:
+        return 0, "None"
+    return 1, type(x).__name__
+
+for k in sorted(data.keys()):
+    v = data[k]
+    n, desc = count_elems(v)
+    print(f"{k:15s} -> elems={n:<10d} | {desc}")
+PY
+
+看名称
+python - <<'PY'
+import os, pickle
+path = "dataset/loong_lite_pkl/sprint1_subject2_200_277.pkl" # ? ???? pkl ??
+
+# ????? joblib????? pickle?
+try:
+    import joblib
+    data = joblib.load(path)
+except Exception:
+    with open(path, "rb") as f:
+        data = pickle.load(f)
+
+jl = data.get("joint_list", [])
+print(f"File: {os.path.abspath(path)}")
+print("len(joint_list) =", len(jl))
+for i, name in enumerate(jl):
+    print(f"{i:02d}: {name}")
+
+# ??????? dof_pos ??????? joint_list[0] ? base free ??????? 1 ??
+if "dof_pos" in data and len(jl) == data["dof_pos"].shape[1] + 1:
+    print("\nApprox. mapping to dof_pos columns (base free joint excluded):")
+    for i, name in enumerate(jl[1:], start=1):
+        print(f"{i:02d}: {name} -> dof_pos[:, {i-1}]")
+PY
+
+
+python util_func/loong_v3_pkl2json.py   --pkl dataset/loong_v3_pkl/walk1_subject1_100_280.pkl --out dataset/json/v3/walk_loong_motion.json 
+python util_func/loong_v3_pkl2json.py   --pkl dataset/loong_v3_pkl/sprint1_subject2_200_277.pkl --out dataset/json/v3/run_loong_motion.json 
+
+
+2.
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_lite_pkl/walk1_subject1_100_280.pkl --out dataset/json/lite/walk_lite_motion.json 
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_lite_pkl/sprint1_subject2_200_277.pkl --out dataset/json/lite/run_lite_motion.json 
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_lite_pkl/run2_subject1_5755_5850.pkl --out dataset/json/lite/walk2run_lite_motion.json 
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_lite_pkl/walk1_subject5_6615_6678.pkl --out dataset/json/lite/rotation_lite_motion.json 
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_lite_pkl/run1_subject2_3750_3800.pkl --out dataset/json/lite/slowrun_lite_motion.json
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_lite_pkl/walk1_subject2_3168_3245.pkl --out dataset/json/lite/slowwalk_lite_motion.json
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_lite_pkl/walk1_subject2_3310_3366.pkl --out dataset/json/lite/back_lite_motion.json
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_lite_pkl/walk1_subject2_1715_1820.pkl --out dataset/json/lite/walk2_lite_motion.json
+  
+python util_func/vis_mj.py --motion_file /home/bao/gmr/dataset/json/walkslow_loong_motion.json --xml /home/bao/gmr/dataset/v3_dataset/model/v3/v3.xml
+
+3.
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/walk_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/run_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/walk2run_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/rotation_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/slowrun_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/slowwalk_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/back_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/walk2_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+4.
+python util_func/loong_lite_json_mirror.py  -i /home/bao/gmr/dataset/json/lite/walk_lite_motion.json -o /home/bao/gmr/dataset/json/lite/walk_lite_motion_mirror.json
+python util_func/loong_lite_json_mirror.py  -i /home/bao/gmr/dataset/json/lite/run_lite_motion.json -o /home/bao/gmr/dataset/json/lite/run_lite_motion_mirror.json
+python util_func/loong_lite_json_mirror.py  -i /home/bao/gmr/dataset/json/lite/walk2run_lite_motion.json -o /home/bao/gmr/dataset/json/lite/walk2run_lite_motion_mirror.json
+python util_func/loong_lite_json_mirror.py  -i /home/bao/gmr/dataset/json/lite/rotation_lite_motion.json -o /home/bao/gmr/dataset/json/lite/rotation_lite_motion_mirror.json
+python util_func/loong_lite_json_mirror.py  -i /home/bao/gmr/dataset/json/lite/slowrun_lite_motion.json -o /home/bao/gmr/dataset/json/lite/slowrun_lite_motion_mirror.json
+python util_func/loong_lite_json_mirror.py  -i /home/bao/gmr/dataset/json/lite/slowwalk_lite_motion.json -o /home/bao/gmr/dataset/json/lite/slowwalk_lite_motion_mirror.json
+python util_func/loong_lite_json_mirror.py  -i /home/bao/gmr/dataset/json/lite/back_lite_motion.json -o /home/bao/gmr/dataset/json/lite/back_lite_motion_mirror.json
+python util_func/loong_lite_json_mirror.py  -i /home/bao/gmr/dataset/json/lite/walk2_lite_motion.json -o /home/bao/gmr/dataset/json/lite/walk2_lite_motion_mirror.json
+
+5.
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/walk_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/run_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/walk2run_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/rotation_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/slowrun_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/slowwalk_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/back_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/walk2_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+
+
+
+gmr_linglong
+1.
+python -m scripts.bvh_to_robot_linglong  --bvh_file dataset/lafan/walk1_subject1.bvh     --robot linglong   --save_path dataset/loong_linglong_pkl/walk1_subject1_100_280.pkl    --rate_limit --start_frame 100  --end_frame 280 --render   
+
+python -m scripts.bvh_to_robot_linglong  --bvh_file dataset/lafan/sprint1_subject2.bvh   --robot linglong   --save_path dataset/loong_linglong_pkl/sprint1_subject2_200_277.pkl  --rate_limit --start_frame 200  --end_frame 277 --render    
+
+python -m scripts.bvh_to_robot_linglong  --bvh_file dataset/lafan/run2_subject1.bvh      --robot linglong   --save_path dataset/loong_linglong_pkl/run2_subject1_5755_5850.pkl   --rate_limit --start_frame 5755 --end_frame 5850 --render   
+
+python -m scripts.bvh_to_robot_linglong  --bvh_file dataset/lafan/walk1_subject5.bvh     --robot linglong   --save_path dataset/loong_linglong_pkl/walk1_subject5_6615_6678.pkl  --rate_limit --start_frame 6615 --end_frame 6678 --render  
+
+python -m scripts.bvh_to_robot_linglong  --bvh_file dataset/lafan/run1_subject2.bvh      --robot linglong   --save_path dataset/loong_linglong_pkl/run1_subject2_3750_3800.pkl   --rate_limit --start_frame 3750 --end_frame 3800 --render  
+
+python -m scripts.bvh_to_robot_linglong  --bvh_file dataset/lafan/walk1_subject2.bvh     --robot linglong   --save_path dataset/loong_linglong_pkl/walk1_subject2_3168_3245.pkl  --rate_limit --start_frame 3168 --end_frame 3245 --render  
+
+python -m scripts.bvh_to_robot_linglong  --bvh_file dataset/lafan/walk1_subject2.bvh     --robot linglong   --save_path dataset/loong_linglong_pkl/walk1_subject2_3280_3366.pkl  --rate_limit --start_frame 3280 --end_frame 3366 --render  
+
+python -m scripts.bvh_to_robot_linglong  --bvh_file dataset/lafan/walk1_subject2.bvh     --robot linglong   --save_path dataset/loong_linglong_pkl/walk1_subject2_1715_1820.pkl  --rate_limit --start_frame 1715 --end_frame 1820 --render  
+2.
+
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_linglong_pkl/walk1_subject1_100_280.pkl --out dataset/json/linglong/walk_linglong_motion.json 
+
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_linglong_pkl/sprint1_subject2_200_277.pkl --out dataset/json/linglong/run_linglong_motion.json 
+
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_linglong_pkl/run2_subject1_5755_5850.pkl --out dataset/json/linglong/walk2run_linglong_motion.json 
+
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_linglong_pkl/walk1_subject5_6615_6678.pkl --out dataset/json/linglong/rotation_linglong_motion.json 
+
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_linglong_pkl/run1_subject2_3750_3800.pkl --out dataset/json/linglong/slowrun_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_linglong_pkl/walk1_subject2_3168_3245.pkl --out dataset/json/linglong/slowwalk_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_linglong_pkl/walk1_subject2_3280_3366.pkl --out dataset/json/linglong/back_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_linglong_pkl/walk1_subject2_1715_1820.pkl --out dataset/json/linglong/walk2_linglong_motion.json
+
+3.
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/walk_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/run_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/walk2run_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/rotation_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/slowrun_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/slowwalk_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/back_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/walk2_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+4.
+
+python util_func/loong_linglong_json_mirror.py  -i /home/bao/gmr/dataset/json/linglong/walk_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/walk_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py  -i /home/bao/gmr/dataset/json/linglong/run_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/run_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py  -i /home/bao/gmr/dataset/json/linglong/walk2run_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/walk2run_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py  -i /home/bao/gmr/dataset/json/linglong/rotation_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/rotation_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py  -i /home/bao/gmr/dataset/json/linglong/slowrun_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/slowrun_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py  -i /home/bao/gmr/dataset/json/linglong/slowwalk_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/slowwalk_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py  -i /home/bao/gmr/dataset/json/linglong/back_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/back_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py  -i /home/bao/gmr/dataset/json/linglong/walk2_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/walk2_linglong_motion_mirror.json
+
+5.
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/walk_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/run_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/walk2run_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/rotation_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/slowrun_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/slowwalk_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/back_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/walk2_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+
+
+余xsens录的数据linglong
+python -m scripts.bvh_yuhan_to_robot_linglong  --bvh_file dataset/yuhanbvh/New_Session-002.bvh     --robot linglong_xsens   --save_path dataset/loong_linglong_pkl/New_Session-002.pkl    --rate_limit --start_frame 100  --end_frame 280 --render 
+
+余涵track项目   政权csv可视化
+python util_func/vis_mj_linglong_csv_npz.py --motion_file /home/bao/humanoid-track/gmr/linglong_csv_1/walk4_subject1.csv  --xml /home/bao/gmr/assets/linglong_26dof/linglong_26dof.xml
+
+csv转npz
+python util_func/csv_to_npz_linglong_26dof.py   --csv /home/bao/humanoid-track/gmr/linglong_csv_1/walk4_subject1.csv   --xml /home/bao/gmr/assets/linglong_26dof/linglong_26dof.xml   --out /home/bao/humanoid-track/humanoidGym/datasets/mocap_motions/linglong/walk4_subject1.npz   --input_fps 30 --output_fps 50
+
+python util_func/csv_to_npz_linglong_26dof_1.py --csv /home/bao/humanoid-track/gmr/linglong_csv_1/sprint1_subject2.csv --xml /home/bao/gmr/assets/linglong_26dof/linglong_26dof.xml --out /home/bao/humanoid-track/humanoidGym/datasets/mocap_motions/linglong/sprint1_subject2_200_277.npz --input_fps 30 --output_fps 50 --start_frame 200 --end_frame 277
+
+看npz
+python util_func/vis_mj_linglong_csv_npz.py --motion_file /home/bao/humanoid-track/humanoidGym/datasets/mocap_motions/linglong/walk4_subject1.npz  --xml /home/bao/gmr/assets/linglong_26dof/linglong_26dof.xml
+
+政权转的npz
+python util_func/vis_mj_linglong_csv_npz.py --motion_file /home/bao/humanoid-track/gmr/linglong_lafan_1/walk4_subject1.npz  --xml /home/bao/gmr/assets/linglong_26dof/linglong_26dof.xml
+
+
+#######余xsens录的数据后可直接用loong_lite_pkl2json.py等等向后转化##########
+xsens录的数据lite
+python -m scripts.bvh_yuhan_to_robot_lite  --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh     --robot lite_xsens   --save_path dataset/loong_lite_pkl/NewSession-008bao.pkl    --rate_limit   --render
+
+
+
+
+
+
+
+
+
+lite_xsense 数据
+1.
+#007  json参数1.71
+python -m scripts.bvh_yuhan_to_robot_lite  --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh     --robot lite_xsens   --save_path dataset/loong_lite_pkl/NewSession-007bao_walk.pkl    --rate_limit  --start_frame 100  --end_frame 362 --render    
+
+python -m scripts.bvh_yuhan_to_robot_lite  --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh     --robot lite_xsens   --save_path dataset/loong_lite_pkl/NewSession-007bao_slowwalk.pkl    --rate_limit  --start_frame 1556  --end_frame 1923 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite  --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh     --robot lite_xsens   --save_path dataset/loong_lite_pkl/NewSession-007bao_quickwalk.pkl    --rate_limit  --start_frame 2365  --end_frame 2711 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite  --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh     --robot lite_xsens   --save_path dataset/loong_lite_pkl/NewSession-007bao_slowback.pkl    --rate_limit  --start_frame 3480  --end_frame 3768 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite  --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh     --robot lite_xsens   --save_path dataset/loong_lite_pkl/NewSession-007bao_back.pkl    --rate_limit  --start_frame 3838  --end_frame 4028 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite  --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh     --robot lite_xsens   --save_path dataset/loong_lite_pkl/NewSession-007bao_ywalk.pkl    --rate_limit  --start_frame 4690  --end_frame 4900 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite  --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh     --robot lite_xsens   --save_path dataset/loong_lite_pkl/NewSession-007bao_rotate.pkl    --rate_limit  --start_frame 5397  --end_frame 5888 --render
+
+#007  json参数1.74
+python -m scripts.bvh_yuhan_to_robot_lite  --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh     --robot lite_xsens   --save_path dataset/loong_lite_pkl/NewSession-008bao_slowrun.pkl    --rate_limit  --start_frame 100  --end_frame 357 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite  --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh     --robot lite_xsens   --save_path dataset/loong_lite_pkl/NewSession-008bao_run.pkl    --rate_limit  --start_frame 908  --end_frame 1162 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite  --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh     --robot lite_xsens   --save_path dataset/loong_lite_pkl/NewSession-008bao_quickrun.pkl    --rate_limit  --start_frame 1908  --end_frame 2100 --render
+
+2.
+
+python util_func/loong_lite_pkl2json.py   --pkl dataset/loong_lite_pkl/NewSession-007bao_walk.pkl --out dataset/json/lite/NewSession-007bao_walk_lite_motion.json 
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_lite_pkl/NewSession-007bao_slowwalk.pkl  --out dataset/json/lite/NewSession-007bao_slowwalk_lite_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_lite_pkl/NewSession-007bao_quickwalk.pkl --out dataset/json/lite/NewSession-007bao_quickwalk_lite_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_lite_pkl/NewSession-007bao_slowback.pkl  --out dataset/json/lite/NewSession-007bao_slowback_lite_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_lite_pkl/NewSession-007bao_back.pkl      --out dataset/json/lite/NewSession-007bao_back_lite_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_lite_pkl/NewSession-007bao_ywalk.pkl     --out dataset/json/lite/NewSession-007bao_ywalk_lite_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_lite_pkl/NewSession-007bao_rotate.pkl    --out dataset/json/lite/NewSession-007bao_rotate_lite_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_lite_pkl/NewSession-008bao_slowrun.pkl   --out dataset/json/lite/NewSession-008bao_slowrun_lite_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_lite_pkl/NewSession-008bao_run.pkl       --out dataset/json/lite/NewSession-008bao_run_lite_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_lite_pkl/NewSession-008bao_quickrun.pkl  --out dataset/json/lite/NewSession-008bao_quickrun_lite_motion.json
+
+3.
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_walk_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_slowwalk_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_quickwalk_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_slowback_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_back_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_ywalk_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_rotate_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-008bao_slowrun_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-008bao_run_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-008bao_quickrun_lite_motion.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+4.
+
+
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/lite/NewSession-007bao_walk_lite_motion.json -o /home/bao/gmr/dataset/json/lite/NewSession-007bao_walk_lite_motion_mirror.json
+
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/lite/NewSession-007bao_slowwalk_lite_motion.json -o /home/bao/gmr/dataset/json/lite/NewSession-007bao_slowwalk_lite_motion_mirror.json
+
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/lite/NewSession-007bao_quickwalk_lite_motion.json -o /home/bao/gmr/dataset/json/lite/NewSession-007bao_quickwalk_lite_motion_mirror.json
+
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/lite/NewSession-007bao_slowback_lite_motion.json -o /home/bao/gmr/dataset/json/lite/NewSession-007bao_slowback_lite_motion_mirror.json
+
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/lite/NewSession-007bao_back_lite_motion.json -o /home/bao/gmr/dataset/json/lite/NewSession-007bao_back_lite_motion_mirror.json
+
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/lite/NewSession-007bao_ywalk_lite_motion.json -o /home/bao/gmr/dataset/json/lite/NewSession-007bao_ywalk_lite_motion_mirror.json
+
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/lite/NewSession-007bao_rotate_lite_motion.json -o /home/bao/gmr/dataset/json/lite/NewSession-007bao_rotate_lite_motion_mirror.json
+
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/lite/NewSession-008bao_slowrun_lite_motion.json -o /home/bao/gmr/dataset/json/lite/NewSession-008bao_slowrun_lite_motion_mirror.json
+
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/lite/NewSession-008bao_run_lite_motion.json -o /home/bao/gmr/dataset/json/lite/NewSession-008bao_run_lite_motion_mirror.json
+
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/lite/NewSession-008bao_quickrun_lite_motion.json -o /home/bao/gmr/dataset/json/lite/NewSession-008bao_quickrun_lite_motion_mirror.json
+
+5.
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/walk_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_walk_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_slowwalk_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_quickwalk_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_slowback_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_back_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_ywalk_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-007bao_rotate_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-008bao_slowrun_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-008bao_run_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/lite/NewSession-008bao_quickrun_lite_motion_mirror.json --xml /home/bao/gmr/assets/lite/lite.xml
+
+
+
+
+
+
+
+
+linglong_xsens
+1.
+python -m scripts.bvh_yuhan_to_robot_linglong --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot linglong_xsens --save_path dataset/loong_linglong_pkl/NewSession-007bao_walk.pkl --rate_limit --start_frame 100 --end_frame 362 --render
+
+python -m scripts.bvh_yuhan_to_robot_linglong --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot linglong_xsens --save_path dataset/loong_linglong_pkl/NewSession-007bao_slowwalk.pkl --rate_limit --start_frame 1556 --end_frame 1923 --render
+
+python -m scripts.bvh_yuhan_to_robot_linglong --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot linglong_xsens --save_path dataset/loong_linglong_pkl/NewSession-007bao_quickwalk.pkl --rate_limit --start_frame 2365 --end_frame 2711 --render
+
+python -m scripts.bvh_yuhan_to_robot_linglong --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot linglong_xsens --save_path dataset/loong_linglong_pkl/NewSession-007bao_slowback.pkl --rate_limit --start_frame 3480 --end_frame 3768 --render
+
+python -m scripts.bvh_yuhan_to_robot_linglong --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot linglong_xsens --save_path dataset/loong_linglong_pkl/NewSession-007bao_back.pkl --rate_limit --start_frame 3838 --end_frame 4028 --render
+
+python -m scripts.bvh_yuhan_to_robot_linglong --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot linglong_xsens --save_path dataset/loong_linglong_pkl/NewSession-007bao_ywalk.pkl --rate_limit --start_frame 4690 --end_frame 4900 --render
+
+python -m scripts.bvh_yuhan_to_robot_linglong --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot linglong_xsens --save_path dataset/loong_linglong_pkl/NewSession-007bao_rotate.pkl --rate_limit --start_frame 5397 --end_frame 5888 --render
+
+# 007 json??1.74
+python -m scripts.bvh_yuhan_to_robot_linglong --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot linglong_xsens --save_path dataset/loong_linglong_pkl/NewSession-008bao_slowrun.pkl --rate_limit --start_frame 100 --end_frame 357 --render
+
+python -m scripts.bvh_yuhan_to_robot_linglong --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot linglong_xsens --save_path dataset/loong_linglong_pkl/NewSession-008bao_run.pkl --rate_limit --start_frame 908 --end_frame 1162 --render
+
+python -m scripts.bvh_yuhan_to_robot_linglong --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot linglong_xsens --save_path dataset/loong_linglong_pkl/NewSession-008bao_quickrun.pkl --rate_limit --start_frame 1908 --end_frame 2100 --render
+
+2.
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong_pkl/NewSession-007bao_walk.pkl      --out dataset/json/linglong/NewSession-007bao_walk_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong_pkl/NewSession-007bao_slowwalk.pkl  --out dataset/json/linglong/NewSession-007bao_slowwalk_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong_pkl/NewSession-007bao_quickwalk.pkl --out dataset/json/linglong/NewSession-007bao_quickwalk_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong_pkl/NewSession-007bao_slowback.pkl  --out dataset/json/linglong/NewSession-007bao_slowback_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong_pkl/NewSession-007bao_back.pkl      --out dataset/json/linglong/NewSession-007bao_back_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong_pkl/NewSession-007bao_ywalk.pkl     --out dataset/json/linglong/NewSession-007bao_ywalk_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong_pkl/NewSession-007bao_rotate.pkl    --out dataset/json/linglong/NewSession-007bao_rotate_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong_pkl/NewSession-008bao_slowrun.pkl   --out dataset/json/linglong/NewSession-008bao_slowrun_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong_pkl/NewSession-008bao_run.pkl       --out dataset/json/linglong/NewSession-008bao_run_linglong_motion.json
+
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong_pkl/NewSession-008bao_quickrun.pkl  --out dataset/json/linglong/NewSession-008bao_quickrun_linglong_motion.json
+
+3.
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_walk_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_slowwalk_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_quickwalk_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_slowback_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_back_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_ywalk_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_rotate_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-008bao_slowrun_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-008bao_run_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-008bao_quickrun_linglong_motion.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+
+4.
+python util_func/loong_linglong_json_mirror.py -i /home/bao/gmr/dataset/json/linglong/NewSession-007bao_walk_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/NewSession-007bao_walk_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py -i /home/bao/gmr/dataset/json/linglong/NewSession-007bao_slowwalk_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/NewSession-007bao_slowwalk_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py -i /home/bao/gmr/dataset/json/linglong/NewSession-007bao_quickwalk_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/NewSession-007bao_quickwalk_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py -i /home/bao/gmr/dataset/json/linglong/NewSession-007bao_slowback_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/NewSession-007bao_slowback_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py -i /home/bao/gmr/dataset/json/linglong/NewSession-007bao_back_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/NewSession-007bao_back_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py -i /home/bao/gmr/dataset/json/linglong/NewSession-007bao_ywalk_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/NewSession-007bao_ywalk_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py -i /home/bao/gmr/dataset/json/linglong/NewSession-007bao_rotate_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/NewSession-007bao_rotate_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py -i /home/bao/gmr/dataset/json/linglong/NewSession-008bao_slowrun_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/NewSession-008bao_slowrun_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py -i /home/bao/gmr/dataset/json/linglong/NewSession-008bao_run_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/NewSession-008bao_run_linglong_motion_mirror.json
+
+python util_func/loong_linglong_json_mirror.py -i /home/bao/gmr/dataset/json/linglong/NewSession-008bao_quickrun_linglong_motion.json -o /home/bao/gmr/dataset/json/linglong/NewSession-008bao_quickrun_linglong_motion_mirror.json
+
+5.
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_walk_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_slowwalk_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_quickwalk_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_slowback_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_back_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_ywalk_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-007bao_rotate_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-008bao_slowrun_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-008bao_run_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+python util_func/vis_mj_linglong.py --motion_file /home/bao/gmr/dataset/json/linglong/NewSession-008bao_quickrun_linglong_motion_mirror.json --xml /home/bao/gmr/assets/linglong/linglong.xml
+
+
+
+
+
+ecos_xsens
+1.
+python -m scripts.bvh_yuhan_to_robot_encos --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot encos --save_path dataset/encos/NewSession-007bao_walk.pkl --rate_limit --start_frame 100 --end_frame 362 --render
+
+python -m scripts.bvh_yuhan_to_robot_encos --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot encos --save_path dataset/encos/NewSession-007bao_slowwalk.pkl --rate_limit --start_frame 1556 --end_frame 1923 --render
+
+python -m scripts.bvh_yuhan_to_robot_encos --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot encos --save_path dataset/encos/NewSession-007bao_quickwalk.pkl --rate_limit --start_frame 2365 --end_frame 2711 --render
+
+python -m scripts.bvh_yuhan_to_robot_encos --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot encos --save_path dataset/encos/NewSession-007bao_slowback.pkl --rate_limit --start_frame 3480 --end_frame 3768 --render
+
+python -m scripts.bvh_yuhan_to_robot_encos --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot encos --save_path dataset/encos/NewSession-007bao_back.pkl --rate_limit --start_frame 3838 --end_frame 4028 --render
+
+python -m scripts.bvh_yuhan_to_robot_encos --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot encos --save_path dataset/encos/NewSession-007bao_ywalk.pkl --rate_limit --start_frame 4690 --end_frame 4900 --render
+
+python -m scripts.bvh_yuhan_to_robot_encos --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot encos --save_path dataset/encos/NewSession-007bao_rotate.pkl --rate_limit --start_frame 5397 --end_frame 5888 --render
+
+
+python -m scripts.bvh_yuhan_to_robot_encos --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot encos --save_path dataset/encos/NewSession-008bao_slowrun.pkl --rate_limit --start_frame 100 --end_frame 357 --render
+
+python -m scripts.bvh_yuhan_to_robot_encos --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot encos --save_path dataset/encos/NewSession-008bao_run.pkl --rate_limit --start_frame 908 --end_frame 1162 --render
+
+python -m scripts.bvh_yuhan_to_robot_encos --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot encos --save_path dataset/encos/NewSession-008bao_quickrun.pkl --rate_limit --start_frame 1908 --end_frame 2100 --render
+
+2.
+python util_func/loong_encos_pkl2json.py --pkl dataset/encos/NewSession-007bao_walk.pkl      --out dataset/json/encos/NewSession-007bao_walk_encos_motion.json
+python util_func/loong_encos_pkl2json.py --pkl dataset/encos/NewSession-007bao_slowwalk.pkl  --out dataset/json/encos/NewSession-007bao_slowwalk_encos_motion.json
+python util_func/loong_encos_pkl2json.py --pkl dataset/encos/NewSession-007bao_quickwalk.pkl --out dataset/json/encos/NewSession-007bao_quickwalk_encos_motion.json
+python util_func/loong_encos_pkl2json.py --pkl dataset/encos/NewSession-007bao_slowback.pkl  --out dataset/json/encos/NewSession-007bao_slowback_encos_motion.json
+python util_func/loong_encos_pkl2json.py --pkl dataset/encos/NewSession-007bao_back.pkl      --out dataset/json/encos/NewSession-007bao_back_encos_motion.json
+python util_func/loong_encos_pkl2json.py --pkl dataset/encos/NewSession-007bao_ywalk.pkl     --out dataset/json/encos/NewSession-007bao_ywalk_encos_motion.json
+python util_func/loong_encos_pkl2json.py --pkl dataset/encos/NewSession-007bao_rotate.pkl    --out dataset/json/encos/NewSession-007bao_rotate_encos_motion.json
+python util_func/loong_encos_pkl2json.py --pkl dataset/encos/NewSession-008bao_slowrun.pkl   --out dataset/json/encos/NewSession-008bao_slowrun_encos_motion.json
+python util_func/loong_encos_pkl2json.py --pkl dataset/encos/NewSession-008bao_run.pkl       --out dataset/json/encos/NewSession-008bao_run_encos_motion.json
+python util_func/loong_encos_pkl2json.py --pkl dataset/encos/NewSession-008bao_quickrun.pkl  --out dataset/json/encos/NewSession-008bao_quickrun_encos_motion.json
+
+
+
+
+3.
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_walk_encos_motion.json      --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_slowwalk_encos_motion.json  --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_quickwalk_encos_motion.json --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_slowback_encos_motion.json  --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_back_encos_motion.json      --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_ywalk_encos_motion.json     --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_rotate_encos_motion.json    --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-008bao_slowrun_encos_motion.json   --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-008bao_run_encos_motion.json       --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-008bao_quickrun_encos_motion.json  --xml /home/bao/gmr/assets/encos/encos.xml
+
+4.
+python util_func/loong_encos_json_mirror.py -i /home/bao/gmr/dataset/json/encos/NewSession-007bao_walk_encos_motion.json      -o /home/bao/gmr/dataset/json/encos/NewSession-007bao_walk_encos_motion_mirror.json
+python util_func/loong_encos_json_mirror.py -i /home/bao/gmr/dataset/json/encos/NewSession-007bao_slowwalk_encos_motion.json  -o /home/bao/gmr/dataset/json/encos/NewSession-007bao_slowwalk_encos_motion_mirror.json
+python util_func/loong_encos_json_mirror.py -i /home/bao/gmr/dataset/json/encos/NewSession-007bao_quickwalk_encos_motion.json -o /home/bao/gmr/dataset/json/encos/NewSession-007bao_quickwalk_encos_motion_mirror.json
+python util_func/loong_encos_json_mirror.py -i /home/bao/gmr/dataset/json/encos/NewSession-007bao_slowback_encos_motion.json  -o /home/bao/gmr/dataset/json/encos/NewSession-007bao_slowback_encos_motion_mirror.json
+python util_func/loong_encos_json_mirror.py -i /home/bao/gmr/dataset/json/encos/NewSession-007bao_back_encos_motion.json      -o /home/bao/gmr/dataset/json/encos/NewSession-007bao_back_encos_motion_mirror.json
+python util_func/loong_encos_json_mirror.py -i /home/bao/gmr/dataset/json/encos/NewSession-007bao_ywalk_encos_motion.json     -o /home/bao/gmr/dataset/json/encos/NewSession-007bao_ywalk_encos_motion_mirror.json
+python util_func/loong_encos_json_mirror.py -i /home/bao/gmr/dataset/json/encos/NewSession-007bao_rotate_encos_motion.json    -o /home/bao/gmr/dataset/json/encos/NewSession-007bao_rotate_encos_motion_mirror.json
+python util_func/loong_encos_json_mirror.py -i /home/bao/gmr/dataset/json/encos/NewSession-008bao_slowrun_encos_motion.json   -o /home/bao/gmr/dataset/json/encos/NewSession-008bao_slowrun_encos_motion_mirror.json
+python util_func/loong_encos_json_mirror.py -i /home/bao/gmr/dataset/json/encos/NewSession-008bao_run_encos_motion.json       -o /home/bao/gmr/dataset/json/encos/NewSession-008bao_run_encos_motion_mirror.json
+python util_func/loong_encos_json_mirror.py -i /home/bao/gmr/dataset/json/encos/NewSession-008bao_quickrun_encos_motion.json  -o /home/bao/gmr/dataset/json/encos/NewSession-008bao_quickrun_encos_motion_mirror.json
+
+5.
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_walk_encos_motion_mirror.json      --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_slowwalk_encos_motion_mirror.json  --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_quickwalk_encos_motion_mirror.json --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_slowback_encos_motion_mirror.json  --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_back_encos_motion_mirror.json      --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_ywalk_encos_motion_mirror.json     --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-007bao_rotate_encos_motion_mirror.json    --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-008bao_slowrun_encos_motion_mirror.json   --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-008bao_run_encos_motion_mirror.json       --xml /home/bao/gmr/assets/encos/encos.xml
+python util_func/vis_mj_encos.py --motion_file /home/bao/gmr/dataset/json/encos/NewSession-008bao_quickrun_encos_motion_mirror.json  --xml /home/bao/gmr/assets/encos/encos.xml
+
+
+lite18dof  xsens
+1.
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_walk.pkl --rate_limit --start_frame 100 --end_frame 362 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk.pkl --rate_limit --start_frame 1556 --end_frame 1923 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk.pkl --rate_limit --start_frame 2365 --end_frame 2711 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_slowback.pkl --rate_limit --start_frame 3480 --end_frame 3768 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_back.pkl --rate_limit --start_frame 3838 --end_frame 4028 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk.pkl --rate_limit --start_frame 4690 --end_frame 4900 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_rotate.pkl --rate_limit --start_frame 5397 --end_frame 5888 --render
+
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun.pkl --rate_limit --start_frame 100 --end_frame 357 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-008bao_run.pkl --rate_limit --start_frame 908 --end_frame 1162 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun.pkl --rate_limit --start_frame 1908 --end_frame 2100 --render
+
+2.
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_walk.pkl      --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_walk_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk.pkl  --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk.pkl --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_slowback.pkl  --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowback_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_back.pkl      --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_back_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk.pkl     --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_rotate.pkl    --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_rotate_lite18dof_motion.json
+
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun.pkl   --out dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-008bao_run.pkl       --out dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_run_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun.pkl  --out dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun_lite18dof_motion.json
+
+3.
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_walk_lite18dof_motion.json      --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk_lite18dof_motion.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk_lite18dof_motion.json --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowback_lite18dof_motion.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_back_lite18dof_motion.json      --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk_lite18dof_motion.json     --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_rotate_lite18dof_motion.json    --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun_lite18dof_motion.json   --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_run_lite18dof_motion.json       --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun_lite18dof_motion.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+
+4.
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_walk_lite18dof_motion.json      -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_walk_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk_lite18dof_motion.json  -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk_lite18dof_motion.json -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowback_lite18dof_motion.json  -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowback_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_back_lite18dof_motion.json      -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_back_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk_lite18dof_motion.json     -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_rotate_lite18dof_motion.json    -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_rotate_lite18dof_motion_mirror.json
+
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun_lite18dof_motion.json   -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_run_lite18dof_motion.json       -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_run_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun_lite18dof_motion.json  -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun_lite18dof_motion_mirror.json
+5.
+
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_walk_lite18dof_motion_mirror.json      --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk_lite18dof_motion_mirror.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk_lite18dof_motion_mirror.json --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowback_lite18dof_motion_mirror.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_back_lite18dof_motion_mirror.json      --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk_lite18dof_motion_mirror.json     --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_rotate_lite18dof_motion_mirror.json    --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun_lite18dof_motion_mirror.json   --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_run_lite18dof_motion_mirror.json       --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun_lite18dof_motion_mirror.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+
+
+
+
+
+linglong18dof xsens
+1.
+python -m scripts.bvh_yuhan_to_robot_linglong_18dof.py --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot linglong1.5-18dof_xsense --save_path dataset/linglong1.5-18dof_xsense/NewSession-007bao_walk.pkl --rate_limit --start_frame 100 --end_frame 362 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk.pkl --rate_limit --start_frame 1556 --end_frame 1923 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk.pkl --rate_limit --start_frame 2365 --end_frame 2711 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_slowback.pkl --rate_limit --start_frame 3480 --end_frame 3768 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_back.pkl --rate_limit --start_frame 3838 --end_frame 4028 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk.pkl --rate_limit --start_frame 4690 --end_frame 4900 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-007bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-007bao_rotate.pkl --rate_limit --start_frame 5397 --end_frame 5888 --render
+
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun.pkl --rate_limit --start_frame 100 --end_frame 357 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-008bao_run.pkl --rate_limit --start_frame 908 --end_frame 1162 --render
+
+python -m scripts.bvh_yuhan_to_robot_lite_18dof --bvh_file dataset/yuhanbvh/NewSession-008bao.bvh --robot lite1.2-20260302-2_xsense --save_path dataset/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun.pkl --rate_limit --start_frame 1908 --end_frame 2100 --render
+
+2.
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_walk.pkl      --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_walk_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk.pkl  --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk.pkl --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_slowback.pkl  --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowback_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_back.pkl      --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_back_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk.pkl     --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-007bao_rotate.pkl    --out dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_rotate_lite18dof_motion.json
+
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun.pkl   --out dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-008bao_run.pkl       --out dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_run_lite18dof_motion.json
+python util_func/loong_lite18dof_pkl2json.py --pkl dataset/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun.pkl  --out dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun_lite18dof_motion.json
+
+3.
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_walk_lite18dof_motion.json      --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk_lite18dof_motion.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk_lite18dof_motion.json --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowback_lite18dof_motion.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_back_lite18dof_motion.json      --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk_lite18dof_motion.json     --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_rotate_lite18dof_motion.json    --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun_lite18dof_motion.json   --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_run_lite18dof_motion.json       --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun_lite18dof_motion.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+
+4.
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_walk_lite18dof_motion.json      -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_walk_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk_lite18dof_motion.json  -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk_lite18dof_motion.json -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowback_lite18dof_motion.json  -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowback_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_back_lite18dof_motion.json      -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_back_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk_lite18dof_motion.json     -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_rotate_lite18dof_motion.json    -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_rotate_lite18dof_motion_mirror.json
+
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun_lite18dof_motion.json   -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_run_lite18dof_motion.json       -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_run_lite18dof_motion_mirror.json
+python util_func/loong_lite18dof_json_mirror.py -i /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun_lite18dof_motion.json  -o /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun_lite18dof_motion_mirror.json
+5.
+
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_walk_lite18dof_motion_mirror.json      --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowwalk_lite18dof_motion_mirror.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_quickwalk_lite18dof_motion_mirror.json --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_slowback_lite18dof_motion_mirror.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_back_lite18dof_motion_mirror.json      --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_ywalk_lite18dof_motion_mirror.json     --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-007bao_rotate_lite18dof_motion_mirror.json    --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_slowrun_lite18dof_motion_mirror.json   --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_run_lite18dof_motion_mirror.json       --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+python util_func/vis_mj_lite18dof.py --motion_file /home/bao/gmr/dataset/json/lite1.2-20260302-2_xsense/NewSession-008bao_quickrun_lite18dof_motion_mirror.json  --xml /home/bao/gmr/assets/lite1.2-20260302-2/lite1.2-20260302-2.xml
+ 
+linglong14dof  lafan
+1.
+python -m scripts.bvh_to_robot --bvh_file dataset/lafan/walk1_subject1.bvh --robot linglong1.5-14dof --save_path dataset/loong_linglong14dof_pkl/walk1_subject1_100_280.pkl --rate_limit --start_frame 100 --end_frame 280 --render   // "human_height_assumption": 1.88
+
+python -m scripts.bvh_to_robot --bvh_file dataset/lafan/sprint1_subject2.bvh --robot linglong1.5-14dof --save_path dataset/loong_linglong14dof_pkl/sprint1_subject2_200_277.pkl --rate_limit --start_frame 200 --end_frame 277 --render   // "human_height_assumption": 2.1
+
+python -m scripts.bvh_to_robot --bvh_file dataset/lafan/run2_subject1.bvh --robot linglong1.5-14dof --save_path dataset/loong_linglong14dof_pkl/run2_subject1_5755_5850.pkl --rate_limit --start_frame 5755 --end_frame 5850 --render   // "human_height_assumption": 1.92
+
+python -m scripts.bvh_to_robot --bvh_file dataset/lafan/walk1_subject5.bvh --robot linglong1.5-14dof --save_path dataset/loong_linglong14dof_pkl/walk1_subject5_6615_6678.pkl --rate_limit --start_frame 6615 --end_frame 6678 --render   // "human_height_assumption": 1.92
+
+python -m scripts.bvh_to_robot --bvh_file dataset/lafan/run1_subject2.bvh --robot linglong1.5-14dof --save_path dataset/loong_linglong14dof_pkl/run1_subject2_3750_3800.pkl --rate_limit --start_frame 3750 --end_frame 3800 --render   // "human_height_assumption": 2.02
+
+python -m scripts.bvh_to_robot --bvh_file dataset/lafan/walk1_subject2.bvh --robot linglong1.5-14dof --save_path dataset/loong_linglong14dof_pkl/walk1_subject2_3168_3245.pkl --rate_limit --start_frame 3168 --end_frame 3245 --render   // "human_height_assumption": 2.02
+
+python -m scripts.bvh_to_robot --bvh_file dataset/lafan/walk1_subject2.bvh --robot linglong1.5-14dof --save_path dataset/loong_linglong14dof_pkl/walk1_subject2_3310_3366.pkl --rate_limit --start_frame 3310 --end_frame 3366 --render   // "human_height_assumption": 2.02
+
+python -m scripts.bvh_to_robot --bvh_file dataset/lafan/walk1_subject2.bvh --robot linglong1.5-14dof --save_path dataset/loong_linglong14dof_pkl/walk1_subject2_1715_1820.pkl --rate_limit --start_frame 1715 --end_frame 1820 --render   // "human_height_assumption": 2.02
+
+2
+2.
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong14dof_pkl/walk1_subject1_100_280.pkl --out dataset/json/loong_linglong14dof_pkl/walk_linglong14dof_motion.json
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong14dof_pkl/sprint1_subject2_200_277.pkl --out dataset/json/loong_linglong14dof_pkl/run_linglong14dof_motion.json
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong14dof_pkl/run2_subject1_5755_5850.pkl --out dataset/json/loong_linglong14dof_pkl/walk2run_linglong14dof_motion.json
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong14dof_pkl/walk1_subject5_6615_6678.pkl --out dataset/json/loong_linglong14dof_pkl/rotation_linglong14dof_motion.json
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong14dof_pkl/run1_subject2_3750_3800.pkl --out dataset/json/loong_linglong14dof_pkl/slowrun_linglong14dof_motion.json
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong14dof_pkl/walk1_subject2_3168_3245.pkl --out dataset/json/loong_linglong14dof_pkl/slowwalk_linglong14dof_motion.json
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong14dof_pkl/walk1_subject2_3310_3366.pkl --out dataset/json/loong_linglong14dof_pkl/back_linglong14dof_motion.json
+python util_func/loong_lite_pkl2json.py --pkl dataset/loong_linglong14dof_pkl/walk1_subject2_1715_1820.pkl --out dataset/json/loong_linglong14dof_pkl/walk2_linglong14dof_motion.json
+
+
+3.python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk_linglong14dof_motion.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/run_linglong14dof_motion.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk2run_linglong14dof_motion.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/rotation_linglong14dof_motion.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/slowrun_linglong14dof_motion.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/slowwalk_linglong14dof_motion.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/back_linglong14dof_motion.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk2_linglong14dof_motion.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+
+4.python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk_linglong14dof_motion.json -o /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk_linglong14dof_motion_mirror.json
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/run_linglong14dof_motion.json -o /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/run_linglong14dof_motion_mirror.json
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk2run_linglong14dof_motion.json -o /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk2run_linglong14dof_motion_mirror.json
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/rotation_linglong14dof_motion.json -o /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/rotation_linglong14dof_motion_mirror.json
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/slowrun_linglong14dof_motion.json -o /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/slowrun_linglong14dof_motion_mirror.json
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/slowwalk_linglong14dof_motion.json -o /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/slowwalk_linglong14dof_motion_mirror.json
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/back_linglong14dof_motion.json -o /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/back_linglong14dof_motion_mirror.json
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk2_linglong14dof_motion.json -o /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk2_linglong14dof_motion_mirror.json
+
+5.
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk_linglong14dof_motion_mirror.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/run_linglong14dof_motion_mirror.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk2run_linglong14dof_motion_mirror.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/rotation_linglong14dof_motion_mirror.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/slowrun_linglong14dof_motion_mirror.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/slowwalk_linglong14dof_motion_mirror.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/back_linglong14dof_motion_mirror.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/walk2_linglong14dof_motion_mirror.json --xml /home/bao/gmr/assets/FeiYueDui_20260320/FeiYueDui_20260320.xml
+
+linglong14dof  xsense
+
+python -m scripts.bvh_yuhan_to_robot_linglong_14dof --bvh_file dataset/yuhanbvh/NewSession-020bao40hz.bvh --robot linglong1.5-14dof_xsense --save_path dataset/linglong1.5-14dof_xsense/NewSession-020bao40hz_quick.pkl --rate_limit  --start_frame 600 --end_frame 720 --render
+
+python util_func/loong_lite_pkl2json.py   --pkl dataset/linglong1.5-14dof_xsense/NewSession-020bao40hz_quick.pkl --out dataset/json/loong_linglong14dof_pkl/NewSession-020bao40hz_quick.json 
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/NewSession-020bao40hz_quick.json --xml /home/bao/gmr/assets/LingLong1.5-20260306-02-14dof/LingLong-20260306.xml
+
+
+python util_func/loong_lite_json_mirror.py -i /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/NewSession-020bao40hz_quick.json -o /home/bao/gmr/dataset/json/LingLong1.5-20260306-02-14dof/NewSession-020bao40hz_quick_mirror.json
+
+python util_func/vis_mj_lite.py --motion_file /home/bao/gmr/dataset/json/loong_linglong14dof_pkl/NewSession-020bao40hz_quick_mirror.json --xml /home/bao/gmr/assets/LingLong1.5-20260306-02-14dof/LingLong-20260306.xml
+
+
+
+
+
+g1  gmr   lafan
+PYTHONPATH=. python scripts/bvh_to_robot_g1.py --bvh_file dataset/lafan/run2_subject4.bvh --robot unitree_g1_with_hands --save_path dataset/test.pkl --rate_limit --start_frame 100 --end_frame 200 --render
+python util_func/vis_mj_v3.py --motion_file dataset/test.pkl --xml assets/unitree_g1/g1_mocap_29dof_with_hands.xml
+
+
+

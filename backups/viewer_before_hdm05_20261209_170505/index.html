@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>灵龙 2.1 · 策略仿真回放</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-mark"></div>
+      <div>
+        <h1>灵龙 2.1 <span>策略回放</span></h1>
+        <p class="sub" id="run-name">读取中…</p>
+      </div>
+      <button id="sidebar-toggle" class="icon-btn" title="收起动作栏">‹</button>
+    </div>
+
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
+      <input id="search" type="search" placeholder="搜索路径 / 名称…" autocomplete="off" spellcheck="false">
+    </div>
+
+    <div id="chips" class="chips"></div>
+
+    <div class="list-head">
+      <span id="list-count">— 个动作</span>
+      <select id="sort" class="sort-select" title="列表顺序">
+        <option value="problem" selected>问题优先</option>
+        <option value="index">原顺序</option>
+      </select>
+      <span class="list-total" id="list-total"></span>
+    </div>
+    <div id="clip-list" class="clip-list" role="listbox" aria-label="动作列表"></div>
+
+    <div class="sidebar-foot">
+      <span class="status-dot"></span>
+      <span id="data-status">正在加载…</span>
+    </div>
+  </aside>
+
+  <main id="stage">
+    <div id="viewport"></div>
+
+    <header class="overlay-info">
+      <div class="info-main">
+        <div class="info-kicker">当前动作</div>
+        <h2 id="clip-title">正在加载…</h2>
+        <div class="info-meta">
+          <span id="clip-meta"></span>
+          <span id="clip-source"></span>
+        </div>
+        <div id="clip-flags"></div>
+      </div>
+      <div class="info-side">
+        <a id="mapping-audit" href="cmu69-compare.html" target="_blank" rel="noopener" hidden>映射前后对比 ↗</a>
+        <span id="quality-badge" class="badge">—</span>
+        <button id="reset-view" class="icon-btn wide" title="重置视角 (R)">重置视角</button>
+      </div>
+    </header>
+
+    <div id="loading" class="loading">
+      <div class="loader-ring"></div>
+      <div class="loading-title">正在读取仿真回放</div>
+      <div class="loading-sub" id="loading-sub">读取模型与动作索引…</div>
+      <div class="loading-bar"><span id="loading-bar-fill"></span></div>
+    </div>
+
+    <div id="contact-banner" class="fall-banner contact hidden">此刻机器人脚以外的部位碰到地面（参考动作没有）</div>
+    <div id="fall-banner" class="fall-banner hidden">已判定摔倒 · 机器人停在最后一帧，蓝色参考继续播放</div>
+
+    <div id="hint" class="hint">
+      左键拖动旋转 · 右键平移 · 滚轮缩放 · 实色：仿真里的策略 · <span class="legend-ghost">蓝色半透明：参考动作</span>
+    </div>
+
+    <footer class="transport">
+      <div class="transport-row">
+        <div class="transport-left">
+          <button id="prev-clip" class="icon-btn" title="上一个动作 (↑)">⏮</button>
+          <button id="play" class="play-btn" title="播放 / 暂停 (空格)">
+            <svg id="icon-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>
+            <svg id="icon-pause" viewBox="0 0 24 24" class="hidden"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
+          </button>
+          <button id="next-clip" class="icon-btn" title="下一个动作 (↓)">⏭</button>
+          <button id="step-back" class="icon-btn small" title="上一帧 (←)">−1</button>
+          <button id="step-forward" class="icon-btn small" title="下一帧 (→)">+1</button>
+        </div>
+
+        <div class="timeline-wrap">
+          <input id="timeline" type="range" min="0" max="1" step="1" value="0" aria-label="播放进度">
+          <div class="timeline-labels">
+            <span id="time-current">0:00.00</span>
+            <span id="time-total">0:00.00</span>
+          </div>
+        </div>
+
+        <div class="transport-right">
+          <label class="select-label" title="播放速度">
+            <span>速度</span>
+            <select id="speed">
+              <option value="0.25">0.25×</option>
+              <option value="0.5">0.5×</option>
+              <option value="1" selected>1×</option>
+              <option value="1.5">1.5×</option>
+              <option value="2">2×</option>
+            </select>
+          </label>
+          <button id="loop" class="toggle active" title="循环播放">循环</button>
+          <button id="ghost" class="toggle active" title="显示参考动作 (G)">参考</button>
+          <button id="align" class="toggle active" title="把参考动作平移到机器人的位置上，只比较姿态 (A)">对齐</button>
+          <button id="side" class="toggle" title="参考动作放在旁边，而不是重叠 (S)">并排</button>
+          <button id="follow" class="toggle active" title="镜头跟随机器人 (F)">跟随</button>
+        </div>
+      </div>
+      <div class="transport-hint">
+        <span>↑ / ↓ 切换动作</span>
+        <span>空格 播放/暂停</span>
+        <span>← / → 逐帧</span>
+        <span>Shift + ← / → 跳 1 秒</span>
+        <span>G 参考动作</span>
+        <span>A 对齐位置</span>
+        <span>S 并排 / 重叠</span>
+        <span>R 重置视角</span>
+        <span>F 镜头跟随</span>
+      </div>
+    </footer>
+  </main>
+</div>
+<script src="data/index.js?v=100style_neutral_v1_5edabad9d784"></script>
+<script src="offline.js?v=100style_neutral_v1_5edabad9d784"></script>
+<script src="local-walking.js?v=100style_neutral_v1_5edabad9d784"></script>
+<script src="app.js?v=100style-neutral-speed1"></script>
+</body>
+</html>

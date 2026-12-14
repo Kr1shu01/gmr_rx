@@ -1,0 +1,236 @@
+{
+  "source": "CMU Graphics Lab Motion Capture Database",
+  "catalog": "https://mocap.cs.cmu.edu/search.php",
+  "fps": 120,
+  "selected_motion_count": 37,
+  "files": [
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69.asf",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69.asf",
+      "bytes": 7266,
+      "sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_01.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_01.amc",
+      "bytes": 374486,
+      "sha256": "db7976c321c0a637049ca28e2f663caead4ab23e11930837d986150b4c2b6d75"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_02.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_02.amc",
+      "bytes": 273962,
+      "sha256": "7e3e411c0523faf5637432d18878efa308df96d5e3c3e36170968c85cc537dc0"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_03.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_03.amc",
+      "bytes": 343252,
+      "sha256": "7ebfe0c8c6d7b2debc72bad35d6117bda52f875fe2ce1a2d3ac2c9bcd503da15"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_04.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_04.amc",
+      "bytes": 340319,
+      "sha256": "451209a8ae6e80e1efa4bfbef64e98be0392a8a6605f4691055634e2fdb9d9b7"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_05.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_05.amc",
+      "bytes": 361924,
+      "sha256": "b9ba3c6c2ff1c87782251ca23e09bdcdc25713ce5ae8b171f5068e8b91f1dea2"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_06.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_06.amc",
+      "bytes": 4161577,
+      "sha256": "73014ee63a0923674b97ae978fdfb69f5ea7e54ea5d656bccc4e11d2b01cef5b"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_07.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_07.amc",
+      "bytes": 4181759,
+      "sha256": "e9856d30165233cb5165c3edc2d49f52ecdc5f799f08725eaef2edf193a0d272"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_08.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_08.amc",
+      "bytes": 4242174,
+      "sha256": "cdfbe24c944f648db31c42a44fc3ed3fb54dcb4e1afbd0b783e297df6380a30d"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_09.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_09.amc",
+      "bytes": 4079971,
+      "sha256": "029e34e11c2b02375b38e05512fd42e25db2b68567cbb0e0acb9207c34f0d5f7"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_10.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_10.amc",
+      "bytes": 4586602,
+      "sha256": "feda71c1842fb443d20c1b07caca2bf0a29c68d7a4bed36d85e85bb91080d83b"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_11.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_11.amc",
+      "bytes": 3959061,
+      "sha256": "d27955cd36491c2cecd765a35789673f865e85619b51dd4675b02806de2bcb8d"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_12.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_12.amc",
+      "bytes": 3849279,
+      "sha256": "00c253ced9296e007dfb9a95ed9756998e39df58624cb03c794c20f1cc2b16d5"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_16.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_16.amc",
+      "bytes": 902133,
+      "sha256": "2d9848b05cb7b69e7abe65f5405ec25f4971cfd764707560a3cb8bddad2afe91"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_17.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_17.amc",
+      "bytes": 798868,
+      "sha256": "f933b7f0a2ed924991fac43abaf089dbf5f412e7e9a0ccbcc1b89a54b500c333"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_18.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_18.amc",
+      "bytes": 845843,
+      "sha256": "ab26d17f420194b74a0434ad1a9ac400f364f839298bb3a10f37e15b98e81429"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_19.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_19.amc",
+      "bytes": 895928,
+      "sha256": "4d8cf38071d570f50097ed6aa4960bbe6fa3264c6f70586ad5cbfa7e1b9d1b22"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_30.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_30.amc",
+      "bytes": 310659,
+      "sha256": "05f66b55e44c921a508d8b7c587fd85c20bc40d1fc89f9d3f43161d99266f83c"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_31.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_31.amc",
+      "bytes": 296257,
+      "sha256": "ed06e2dfbe783ff29f90737e3ef907f5b581f9ff46b6db26a78296871c6fb817"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_32.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_32.amc",
+      "bytes": 308329,
+      "sha256": "778a8aec8ffdf9cf9dd548e0f896459d951503dfaae6420db30cbab73b571657"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_33.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_33.amc",
+      "bytes": 319846,
+      "sha256": "eb70eb54d144ff01453c8a1403aebb15ddbb90026db97e822ac7c3c037faacf0"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_34.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_34.amc",
+      "bytes": 3789112,
+      "sha256": "fd1f088508d732471285ddbf49af55721bddac64306f46246e84891ab4295ea3"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_35.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_35.amc",
+      "bytes": 3255763,
+      "sha256": "21045cd65eb72e92658105779cc53fc449066cda87dc80938790aa0119e4adc5"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_36.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_36.amc",
+      "bytes": 3656739,
+      "sha256": "eccb599c88de8569dfbf3302fc87515f9d953e8e8fd51af1e94f7dc1fe5b33dc"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_37.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_37.amc",
+      "bytes": 3447794,
+      "sha256": "c5faf456843aeab03168066c683e2c66388e2933fa5ef4dc3db7611728ca960d"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_38.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_38.amc",
+      "bytes": 3921768,
+      "sha256": "ee677d381a3ff365deeadce95a3cba31cc351491a7fb1e676683c23d635e8380"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_39.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_39.amc",
+      "bytes": 3568340,
+      "sha256": "cfaace2e17cd5d0132f2889c8237fa8f855b6fe50ca1f585f9717eb8b845ca8f"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_40.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_40.amc",
+      "bytes": 3700179,
+      "sha256": "757995020a109bad3e46000c6c071e9272788be8f478c9eee1d1a38c0b5d1407"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_41.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_41.amc",
+      "bytes": 3742342,
+      "sha256": "e9fc087910af50625c577235007234a8457f487a1b9590cd8426292550e6ec61"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_42.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_42.amc",
+      "bytes": 4070761,
+      "sha256": "c02813b88a0c34a61ab978d8cedd8909aa0f67422d558a21541083534c811f7a"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_43.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_43.amc",
+      "bytes": 3968499,
+      "sha256": "210007a0eb4623dabb0e6c3a2322a7bfb871e73da0ed14fb491024631b84b7b9"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_44.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_44.amc",
+      "bytes": 4504783,
+      "sha256": "4d5ba619a28fcfae761e0521bb45d7d4ed48ee6b6c0797abbbd247d7f7d0eca0"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_45.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_45.amc",
+      "bytes": 3794201,
+      "sha256": "4ec50e5e3da7d6b720b14d91410c3783dfb934d338a911be634d380f7d164d04"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_46.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_46.amc",
+      "bytes": 4533791,
+      "sha256": "1decc5b0ea83dd155012e8c0bb8aae26b10e715eabb1f9511b0a273f56514339"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_47.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_47.amc",
+      "bytes": 4207437,
+      "sha256": "d339d1e54defd174058bbfb5326902c89f37872957c2d153932e88f2b65a8c38"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_48.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_48.amc",
+      "bytes": 4022054,
+      "sha256": "1cd218c7e52c4b01b4c625d8987f40b3292435632b4db8bc360ad1d08579186e"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_49.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_49.amc",
+      "bytes": 4555767,
+      "sha256": "499326a3875471c1f32ffc331ffbf3a577a5ad43ffc1a792d4ffa506d5fc3ad3"
+    },
+    {
+      "file": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_50.amc",
+      "url": "https://mocap.cs.cmu.edu/subjects/69/69_50.amc",
+      "bytes": 417511,
+      "sha256": "0535b27382a04f4d8de6d9f9b6d385212c1c9d8d63688d42b6199cd9c14c472e"
+    }
+  ]
+}
