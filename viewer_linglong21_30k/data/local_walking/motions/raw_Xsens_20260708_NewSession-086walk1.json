@@ -1,0 +1,27 @@
+{
+  "source_sha256": "845d237046c8481eece380d2bf5c55292fc7fa05e65319b274b1fc5af2d21775",
+  "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+  "key": "raw_Xsens_20260708_NewSession-086walk1",
+  "source_path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-086walk1.bvh",
+  "dataset": "Xsens 20260708",
+  "name": "NewSession-086walk1",
+  "fps": 40.0,
+  "frames": 757,
+  "duration_s": 18.9,
+  "selection": "labelled_walk_capture",
+  "active_dof": 23,
+  "display_dof": 31,
+  "source_start": 31,
+  "source_end_exclusive": 788,
+  "checks": {
+    "joint_limit_violation_rad": 0.0,
+    "lowest_foot_collision_z_m": -0.04612382330112253,
+    "median_lowest_foot_collision_z_m": -0.03055828451163741,
+    "waist_roll_range_degrees": [
+      -5.025723691618962,
+      13.122746898966229
+    ],
+    "max_joint_step_rad": 0.4505406658456236
+  },
+  "motion_sha256": "9876e9effb59ecbf416d6f2017cb8958559f72d44b9dcf3dde81f02695b8d883"
+}

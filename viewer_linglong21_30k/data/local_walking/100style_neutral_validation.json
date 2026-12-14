@@ -1,0 +1,69 @@
+{
+  "clips": [
+    {
+      "name": "Neutral_FW · 前走",
+      "frames": 4745,
+      "duration_s": 118.6,
+      "packed_minimum_foot_envelope_gap_cm": 3.806592434762711,
+      "packed_minimum_mesh_and_sole_floor_clearance_cm": 0.49893410694468593,
+      "ankle_target_rmse_cm": 0.7177606300276049,
+      "maximum_root_xy_error_cm": 5.822102093166816,
+      "maximum_root_orientation_error_degrees": 6.742115312236348,
+      "maximum_joint_step_rad": 0.20000000000000007,
+      "contains_mixed_transitions": false
+    },
+    {
+      "name": "Neutral_BW · 后退",
+      "frames": 5237,
+      "duration_s": 130.9,
+      "packed_minimum_foot_envelope_gap_cm": 2.996720755244542,
+      "packed_minimum_mesh_and_sole_floor_clearance_cm": 0.5049758091502228,
+      "ankle_target_rmse_cm": 0.6769999746321904,
+      "maximum_root_xy_error_cm": 3.927651369541238,
+      "maximum_root_orientation_error_degrees": 7.399789936926842,
+      "maximum_joint_step_rad": 0.20000000000000004,
+      "contains_mixed_transitions": false
+    },
+    {
+      "name": "Neutral_SW · 侧移",
+      "frames": 3584,
+      "duration_s": 89.575,
+      "packed_minimum_foot_envelope_gap_cm": 5.975048318589662,
+      "packed_minimum_mesh_and_sole_floor_clearance_cm": 0.4997744199941839,
+      "ankle_target_rmse_cm": 0.6456886095660102,
+      "maximum_root_xy_error_cm": 3.450069848569786,
+      "maximum_root_orientation_error_degrees": 2.5671423861735296,
+      "maximum_joint_step_rad": 0.20000000000000004,
+      "contains_mixed_transitions": false
+    },
+    {
+      "name": "Neutral_ID · 站立",
+      "frames": 600,
+      "duration_s": 14.975,
+      "packed_minimum_foot_envelope_gap_cm": 17.242351983878745,
+      "packed_minimum_mesh_and_sole_floor_clearance_cm": 0.6973775413140725,
+      "ankle_target_rmse_cm": 0.5168486462161612,
+      "maximum_root_xy_error_cm": 3.190234386408475,
+      "maximum_root_orientation_error_degrees": 0.27691810622699947,
+      "maximum_joint_step_rad": 0.004231477133889938,
+      "contains_mixed_transitions": false
+    },
+    {
+      "name": "Neutral_TR1 · 混合过渡",
+      "frames": 4314,
+      "duration_s": 107.825,
+      "packed_minimum_foot_envelope_gap_cm": 3.9228331526553557,
+      "packed_minimum_mesh_and_sole_floor_clearance_cm": 0.5015576626404821,
+      "ankle_target_rmse_cm": 0.6422490586435234,
+      "maximum_root_xy_error_cm": 7.367610170766967,
+      "maximum_root_orientation_error_degrees": 3.9812148446862055,
+      "maximum_joint_step_rad": 0.20000000000000018,
+      "contains_mixed_transitions": true
+    }
+  ],
+  "total_seconds": 461.875,
+  "previous_packed_clips_verified_unchanged": 548,
+  "head_and_wrists_locked": true,
+  "all_joint_limits_and_geometry_checks_passed": true,
+  "policy_tracking_evaluated": false
+}

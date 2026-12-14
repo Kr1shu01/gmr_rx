@@ -1,0 +1,1963 @@
+[
+  {
+    "source_sha256": "db7976c321c0a637049ca28e2f663caead4ab23e11930837d986150b4c2b6d75",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_01",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_01.amc",
+    "dataset": "CMU 69",
+    "name": "69_01 · 前走",
+    "fps": 40.0,
+    "frames": 157,
+    "duration_s": 3.9,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 9.263363731821189e-18,
+      "lowest_foot_collision_z_m": 0.007144939530473515,
+      "median_lowest_foot_collision_z_m": 0.022514086105393967,
+      "waist_roll_range_degrees": [
+        -6.076492918067782,
+        6.085044254908246
+      ],
+      "max_joint_step_rad": 0.1480770099717716
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276753,
+      "target_outward_shift_per_leg_m": 0.05555213814162409
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.06071507208507101,
+      "median_foot_envelope_clearance_m": 0.100527459684742,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.007144939530473529,
+      "maximum_absolute_hip_roll_degrees": 14.701230280021386
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 469,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5957857529744015,
+      "min_toe_z_m": 0.026850336825728523,
+      "max_root_height_m": 1.0267526666666666
+    },
+    "motion_sha256": "81625f0b335a9cf6bda10013ef739c2debc79121d4fa3dc714a33caa1b2936d0"
+  },
+  {
+    "source_sha256": "7e3e411c0523faf5637432d18878efa308df96d5e3c3e36170968c85cc537dc0",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_02",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_02.amc",
+    "dataset": "CMU 69",
+    "name": "69_02 · 前走",
+    "fps": 40.0,
+    "frames": 115,
+    "duration_s": 2.85,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 8.362432774528611e-18,
+      "lowest_foot_collision_z_m": 0.007014360215737606,
+      "median_lowest_foot_collision_z_m": 0.011592893939110144,
+      "waist_roll_range_degrees": [
+        -6.005877985022077,
+        5.748423807629626
+      ],
+      "max_joint_step_rad": 0.2
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767526,
+      "target_outward_shift_per_leg_m": 0.055552138141624116
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.04028454629952216,
+      "median_foot_envelope_clearance_m": 0.11969673065110026,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.007014360215737606,
+      "maximum_absolute_hip_roll_degrees": 15.941745680559412
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 343,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.59690801732225,
+      "min_toe_z_m": 0.014744182230666196,
+      "max_root_height_m": 1.0274356444444444
+    },
+    "motion_sha256": "e73090caa59bf6074c99f94b7a5f21428911b558e771c291a7ebfed597cb91b6"
+  },
+  {
+    "source_sha256": "7ebfe0c8c6d7b2debc72bad35d6117bda52f875fe2ce1a2d3ac2c9bcd503da15",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_03",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_03.amc",
+    "dataset": "CMU 69",
+    "name": "69_03 · 前走",
+    "fps": 40.0,
+    "frames": 144,
+    "duration_s": 3.575,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 3.927705907028845e-18,
+      "lowest_foot_collision_z_m": 0.0070167137274628755,
+      "median_lowest_foot_collision_z_m": 0.011286625461670446,
+      "waist_roll_range_degrees": [
+        -6.7543358795218875,
+        7.249713995098532
+      ],
+      "max_joint_step_rad": 0.2
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276752,
+      "target_outward_shift_per_leg_m": 0.055552138141624144
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.055093342827024494,
+      "median_foot_envelope_clearance_m": 0.08826930795791564,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.0070167137274628755,
+      "maximum_absolute_hip_roll_degrees": 14.969552274229263
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 430,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5956031937281558,
+      "min_toe_z_m": 0.03137786380581254,
+      "max_root_height_m": 1.0259398666666668
+    },
+    "motion_sha256": "929033d39bcb2b7143c77870661a1aa2cca7993f9f0d588d21f8d26f89a5634a"
+  },
+  {
+    "source_sha256": "451209a8ae6e80e1efa4bfbef64e98be0392a8a6605f4691055634e2fdb9d9b7",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_04",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_04.amc",
+    "dataset": "CMU 69",
+    "name": "69_04 · 前走",
+    "fps": 40.0,
+    "frames": 142,
+    "duration_s": 3.525,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 6.8427038447214285e-18,
+      "lowest_foot_collision_z_m": 0.007014252093029416,
+      "median_lowest_foot_collision_z_m": 0.008824084162292328,
+      "waist_roll_range_degrees": [
+        -6.432589522366162,
+        6.3671547846814915
+      ],
+      "max_joint_step_rad": 0.1742422511640968
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767529,
+      "target_outward_shift_per_leg_m": 0.0555521381416241
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.05381532921205952,
+      "median_foot_envelope_clearance_m": 0.09431114142866333,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.007014252093029416,
+      "maximum_absolute_hip_roll_degrees": 14.767216633695949
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 426,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.6000891078897967,
+      "min_toe_z_m": 0.01842632729929176,
+      "max_root_height_m": 1.0220564888888888
+    },
+    "motion_sha256": "b404c8fe255ece38258619fb87306a668e0195e6e76e1b8af132c71243fce573"
+  },
+  {
+    "source_sha256": "b9ba3c6c2ff1c87782251ca23e09bdcdc25713ce5ae8b171f5068e8b91f1dea2",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_05",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_05.amc",
+    "dataset": "CMU 69",
+    "name": "69_05 · 前走",
+    "fps": 40.0,
+    "frames": 151,
+    "duration_s": 3.75,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 0.0,
+      "lowest_foot_collision_z_m": 0.007014454613255852,
+      "median_lowest_foot_collision_z_m": 0.007441902231221452,
+      "waist_roll_range_degrees": [
+        -8.38671762835524,
+        6.955338573512626
+      ],
+      "max_joint_step_rad": 0.18847431183554564
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767523,
+      "target_outward_shift_per_leg_m": 0.05555213814162413
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.06671491309284991,
+      "median_foot_envelope_clearance_m": 0.10333682433229091,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.007014454613255852,
+      "maximum_absolute_hip_roll_degrees": 15.359754099762352
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 453,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5887400480468659,
+      "min_toe_z_m": 0.021012438713759032,
+      "max_root_height_m": 1.0185512888888888
+    },
+    "motion_sha256": "26e03ef6dfde0bd0ff3984fbb3df4c94a17c1aa65d0a3845793a8ae4009aa102"
+  },
+  {
+    "source_sha256": "73014ee63a0923674b97ae978fdfb69f5ea7e54ea5d656bccc4e11d2b01cef5b",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_06",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_06.amc",
+    "dataset": "CMU 69",
+    "name": "69_06 · 行走转弯",
+    "fps": 40.0,
+    "frames": 1738,
+    "duration_s": 43.425,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.2374347745825722e-17,
+      "lowest_foot_collision_z_m": 0.00698401625701647,
+      "median_lowest_foot_collision_z_m": 0.008304621988047576,
+      "waist_roll_range_degrees": [
+        -8.608356959793763,
+        7.831575887841081
+      ],
+      "max_joint_step_rad": 0.2
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276752,
+      "target_outward_shift_per_leg_m": 0.055552138141624144
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02990602270862576,
+      "median_foot_envelope_clearance_m": 0.11817520000675133,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.00698401625701647,
+      "maximum_absolute_hip_roll_degrees": 21.636101281240197
+    },
+    "backtracked_ik_steps": 1,
+    "source_checks": {
+      "frames": 5213,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5897962616358055,
+      "min_toe_z_m": -0.023824733059078743,
+      "max_root_height_m": 1.0249633777777776
+    },
+    "motion_sha256": "56e50a08df8fadfd2cb72d351e3ec36f2c498489446604e19a3d04873895aa14"
+  },
+  {
+    "source_sha256": "e9856d30165233cb5165c3edc2d49f52ecdc5f799f08725eaef2edf193a0d272",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_07",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_07.amc",
+    "dataset": "CMU 69",
+    "name": "69_07 · 行走转弯",
+    "fps": 40.0,
+    "frames": 1747,
+    "duration_s": 43.65,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 5.621957435044723e-18,
+      "lowest_foot_collision_z_m": 0.006730471962916793,
+      "median_lowest_foot_collision_z_m": 0.008228279148035377,
+      "waist_roll_range_degrees": [
+        -8.463582165093467,
+        8.717174961404304
+      ],
+      "max_joint_step_rad": 0.2000000000000001
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767515,
+      "target_outward_shift_per_leg_m": 0.05555213814162417
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02996838470854632,
+      "median_foot_envelope_clearance_m": 0.11008060648329221,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006730471962916793,
+      "maximum_absolute_hip_roll_degrees": 19.152333167710726
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 5240,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5951530157463907,
+      "min_toe_z_m": -0.02173822307227536,
+      "max_root_height_m": 1.0325664444444445
+    },
+    "motion_sha256": "97446a835f49a25903db8a65fd2905b9382dc05540d438ec23c696501961051f"
+  },
+  {
+    "source_sha256": "cdfbe24c944f648db31c42a44fc3ed3fb54dcb4e1afbd0b783e297df6380a30d",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_08",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_08.amc",
+    "dataset": "CMU 69",
+    "name": "69_08 · 行走转弯",
+    "fps": 40.0,
+    "frames": 1770,
+    "duration_s": 44.225,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.0396693853008311e-17,
+      "lowest_foot_collision_z_m": 0.007007038585492401,
+      "median_lowest_foot_collision_z_m": 0.008277579907104675,
+      "waist_roll_range_degrees": [
+        -7.366054100554689,
+        7.43720623170567
+      ],
+      "max_joint_step_rad": 0.20000000000000007
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767523,
+      "target_outward_shift_per_leg_m": 0.05555213814162413
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02944619039156675,
+      "median_foot_envelope_clearance_m": 0.11572659827240447,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.007007038585492401,
+      "maximum_absolute_hip_roll_degrees": 21.537593973448555
+    },
+    "backtracked_ik_steps": 1,
+    "source_checks": {
+      "frames": 5309,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5954940308733518,
+      "min_toe_z_m": -0.02237032332247863,
+      "max_root_height_m": 1.028474222222222
+    },
+    "motion_sha256": "351662ffa982c5f8f84b3a02fd90ed345f6d7ecacf688d719f0c248ecf4db7dd"
+  },
+  {
+    "source_sha256": "029e34e11c2b02375b38e05512fd42e25db2b68567cbb0e0acb9207c34f0d5f7",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_09",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_09.amc",
+    "dataset": "CMU 69",
+    "name": "69_09 · 行走转弯",
+    "fps": 40.0,
+    "frames": 1702,
+    "duration_s": 42.525,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 8.939656800192173e-18,
+      "lowest_foot_collision_z_m": 0.007007307839299499,
+      "median_lowest_foot_collision_z_m": 0.00793137470523432,
+      "waist_roll_range_degrees": [
+        -7.363596086735199,
+        8.447451367784321
+      ],
+      "max_joint_step_rad": 0.20000000000000007
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767529,
+      "target_outward_shift_per_leg_m": 0.0555521381416241
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02647716123667146,
+      "median_foot_envelope_clearance_m": 0.11391972500636136,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.007007307839299499,
+      "maximum_absolute_hip_roll_degrees": 19.107769668665448
+    },
+    "backtracked_ik_steps": 1,
+    "source_checks": {
+      "frames": 5106,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.595529300309341,
+      "min_toe_z_m": -0.025322914829115035,
+      "max_root_height_m": 1.0285080888888887
+    },
+    "motion_sha256": "de6ca320cbd8e60b5cb3df81cbcb2d82d9f8bda2d608ca75db65f92b43706719"
+  },
+  {
+    "source_sha256": "feda71c1842fb443d20c1b07caca2bf0a29c68d7a4bed36d85e85bb91080d83b",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_10",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_10.amc",
+    "dataset": "CMU 69",
+    "name": "69_10 · 行走转弯",
+    "fps": 40.0,
+    "frames": 1915,
+    "duration_s": 47.85,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.2344150433734152e-17,
+      "lowest_foot_collision_z_m": 0.006999401507820219,
+      "median_lowest_foot_collision_z_m": 0.0090807108667115,
+      "waist_roll_range_degrees": [
+        -7.6274017178858475,
+        7.132641846456197
+      ],
+      "max_joint_step_rad": 0.2
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767517,
+      "target_outward_shift_per_leg_m": 0.05555213814162416
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.026393634625517137,
+      "median_foot_envelope_clearance_m": 0.11168918500756775,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.0069994015078202205,
+      "maximum_absolute_hip_roll_degrees": 22.279682428774183
+    },
+    "backtracked_ik_steps": 5,
+    "source_checks": {
+      "frames": 5745,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5876199300951075,
+      "min_toe_z_m": -0.01981228090242316,
+      "max_root_height_m": 1.028920133333333
+    },
+    "motion_sha256": "9e1e28777ab9b97229793ae1a247c5f9117bc792884f084cdbc1300f38acc336"
+  },
+  {
+    "source_sha256": "d27955cd36491c2cecd765a35789673f865e85619b51dd4675b02806de2bcb8d",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_11",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_11.amc",
+    "dataset": "CMU 69",
+    "name": "69_11 · 行走转弯",
+    "fps": 40.0,
+    "frames": 1654,
+    "duration_s": 41.325,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.3132398814230672e-17,
+      "lowest_foot_collision_z_m": 0.006994686867995533,
+      "median_lowest_foot_collision_z_m": 0.009133568951579789,
+      "waist_roll_range_degrees": [
+        -7.413842534859329,
+        7.704650339882696
+      ],
+      "max_joint_step_rad": 0.20000000000000007
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767517,
+      "target_outward_shift_per_leg_m": 0.05555213814162416
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.025302522632399127,
+      "median_foot_envelope_clearance_m": 0.1103265687838818,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006994686867995533,
+      "maximum_absolute_hip_roll_degrees": 18.97746139550591
+    },
+    "backtracked_ik_steps": 35,
+    "source_checks": {
+      "frames": 4960,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5927353876224806,
+      "min_toe_z_m": -0.02107114263937828,
+      "max_root_height_m": 1.0292136444444444
+    },
+    "motion_sha256": "64c954182463ba49b7c30c61759d6491e2f2d64390506aa1c8e27709a30ab83a"
+  },
+  {
+    "source_sha256": "00c253ced9296e007dfb9a95ed9756998e39df58624cb03c794c20f1cc2b16d5",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_12",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_12.amc",
+    "dataset": "CMU 69",
+    "name": "69_12 · 行走转弯",
+    "fps": 40.0,
+    "frames": 1607,
+    "duration_s": 40.15,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 8.888633135730472e-18,
+      "lowest_foot_collision_z_m": 0.006985164770352423,
+      "median_lowest_foot_collision_z_m": 0.00830081475869122,
+      "waist_roll_range_degrees": [
+        -9.200533490800892,
+        6.471500379496838
+      ],
+      "max_joint_step_rad": 0.20000000000000004
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276753,
+      "target_outward_shift_per_leg_m": 0.05555213814162409
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02759379472286695,
+      "median_foot_envelope_clearance_m": 0.12349836289785868,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006985164770352423,
+      "maximum_absolute_hip_roll_degrees": 22.214508508447974
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 4821,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5891372290151573,
+      "min_toe_z_m": -0.02331338949749473,
+      "max_root_height_m": 1.029755511111111
+    },
+    "motion_sha256": "8edbdd3d013e5dd4c9eea4cd7915c7a594bb17057f835469d3ebd0565ae2b562"
+  },
+  {
+    "source_sha256": "2d9848b05cb7b69e7abe65f5405ec25f4971cfd764707560a3cb8bddad2afe91",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_16",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_16.amc",
+    "dataset": "CMU 69",
+    "name": "69_16 · 原地转向",
+    "fps": 40.0,
+    "frames": 376,
+    "duration_s": 9.375,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.2050077914657097e-17,
+      "lowest_foot_collision_z_m": 0.007000124827151431,
+      "median_lowest_foot_collision_z_m": 0.008323334625645865,
+      "waist_roll_range_degrees": [
+        -1.59302204925597,
+        3.9505519275140104
+      ],
+      "max_joint_step_rad": 0.09368873481006762
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767526,
+      "target_outward_shift_per_leg_m": 0.055552138141624116
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.025361787178714207,
+      "median_foot_envelope_clearance_m": 0.09151040766686357,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.007000124827151431,
+      "maximum_absolute_hip_roll_degrees": 17.184285799041024
+    },
+    "backtracked_ik_steps": 7,
+    "source_checks": {
+      "frames": 1128,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.6174193315734082,
+      "min_toe_z_m": 0.01430037577143304,
+      "max_root_height_m": 1.036461111111111
+    },
+    "motion_sha256": "ade0a7f1c9344ba89ace12dd849f2e518f701a2106e7de0aa6b251092d8299b8"
+  },
+  {
+    "source_sha256": "f933b7f0a2ed924991fac43abaf089dbf5f412e7e9a0ccbcc1b89a54b500c333",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_17",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_17.amc",
+    "dataset": "CMU 69",
+    "name": "69_17 · 原地转向",
+    "fps": 40.0,
+    "frames": 333,
+    "duration_s": 8.3,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 9.703609443745265e-18,
+      "lowest_foot_collision_z_m": 0.006999950302612239,
+      "median_lowest_foot_collision_z_m": 0.007929126718892374,
+      "waist_roll_range_degrees": [
+        -1.199493689773037,
+        3.415302415868159
+      ],
+      "max_joint_step_rad": 0.10222566087411775
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767529,
+      "target_outward_shift_per_leg_m": 0.0555521381416241
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.025185904626237612,
+      "median_foot_envelope_clearance_m": 0.08377932743398186,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006999950302612242,
+      "maximum_absolute_hip_roll_degrees": 17.618843251048002
+    },
+    "backtracked_ik_steps": 42,
+    "source_checks": {
+      "frames": 999,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.6172857968835601,
+      "min_toe_z_m": 0.010465723314959527,
+      "max_root_height_m": 1.0334300444444444
+    },
+    "motion_sha256": "57d32b12ce1d2d0570ae3b775cbfedc3a9e9f8eb1bd5d621d4d7aed300ea2df9"
+  },
+  {
+    "source_sha256": "ab26d17f420194b74a0434ad1a9ac400f364f839298bb3a10f37e15b98e81429",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_18",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_18.amc",
+    "dataset": "CMU 69",
+    "name": "69_18 · 原地转向",
+    "fps": 40.0,
+    "frames": 352,
+    "duration_s": 8.775,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.7026084977290237e-17,
+      "lowest_foot_collision_z_m": 0.006999999999999805,
+      "median_lowest_foot_collision_z_m": 0.007377000718497492,
+      "waist_roll_range_degrees": [
+        -3.0269469293803017,
+        2.154403473165258
+      ],
+      "max_joint_step_rad": 0.10784305907224212
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276753,
+      "target_outward_shift_per_leg_m": 0.05555213814162409
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.025076949239612678,
+      "median_foot_envelope_clearance_m": 0.0898156914148936,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006999999999999805,
+      "maximum_absolute_hip_roll_degrees": 14.376631586581311
+    },
+    "backtracked_ik_steps": 112,
+    "source_checks": {
+      "frames": 1054,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.6206310695744162,
+      "min_toe_z_m": 0.0207684760692975,
+      "max_root_height_m": 1.0379738222222221
+    },
+    "motion_sha256": "c486fe93c61f697f2b1b5a262eb5430f21a1425bf207549e55ab0a6f8b28c2da"
+  },
+  {
+    "source_sha256": "4d8cf38071d570f50097ed6aa4960bbe6fa3264c6f70586ad5cbfa7e1b9d1b22",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_19",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_19.amc",
+    "dataset": "CMU 69",
+    "name": "69_19 · 原地转向",
+    "fps": 40.0,
+    "frames": 373,
+    "duration_s": 9.3,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.146543797403421e-17,
+      "lowest_foot_collision_z_m": 0.006999999999999645,
+      "median_lowest_foot_collision_z_m": 0.007921603664362141,
+      "waist_roll_range_degrees": [
+        -4.0157788530301985,
+        2.188886763732827
+      ],
+      "max_joint_step_rad": 0.09962754981143132
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276752,
+      "target_outward_shift_per_leg_m": 0.055552138141624144
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.025003704921361496,
+      "median_foot_envelope_clearance_m": 0.08741670058556512,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006999999999999642,
+      "maximum_absolute_hip_roll_degrees": 14.108541507190083
+    },
+    "backtracked_ik_steps": 168,
+    "source_checks": {
+      "frames": 1119,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.6233352271395771,
+      "min_toe_z_m": 0.01864090164237667,
+      "max_root_height_m": 1.0326736888888888
+    },
+    "motion_sha256": "d7b15061726fd61ac56839bb2f4133d3e9187574bc7fc38251e1339b770e08a5"
+  },
+  {
+    "source_sha256": "05f66b55e44c921a508d8b7c587fd85c20bc40d1fc89f9d3f43161d99266f83c",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_30",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_30.amc",
+    "dataset": "CMU 69",
+    "name": "69_30 · 右转90度",
+    "fps": 40.0,
+    "frames": 130,
+    "duration_s": 3.225,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.6891232714380638e-17,
+      "lowest_foot_collision_z_m": 0.006999999999999992,
+      "median_lowest_foot_collision_z_m": 0.007690313619335974,
+      "waist_roll_range_degrees": [
+        -5.532098121540424,
+        4.734355973451816
+      ],
+      "max_joint_step_rad": 0.2
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276752,
+      "target_outward_shift_per_leg_m": 0.055552138141624144
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.045871179230090195,
+      "median_foot_envelope_clearance_m": 0.11616627386941883,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006999999999999992,
+      "maximum_absolute_hip_roll_degrees": 12.217935050384853
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 389,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.6019585988629204,
+      "min_toe_z_m": 0.014433875471974385,
+      "max_root_height_m": 1.0277347999999997
+    },
+    "motion_sha256": "39cced8eb4ea596cefbf0d0a3e6f17e3ed111ac2de109cf411c0ff97d1cb37bc"
+  },
+  {
+    "source_sha256": "ed06e2dfbe783ff29f90737e3ef907f5b581f9ff46b6db26a78296871c6fb817",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_31",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_31.amc",
+    "dataset": "CMU 69",
+    "name": "69_31 · 左转90度",
+    "fps": 40.0,
+    "frames": 124,
+    "duration_s": 3.075,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.632348018723244e-17,
+      "lowest_foot_collision_z_m": 0.006999999999999701,
+      "median_lowest_foot_collision_z_m": 0.008727106751091552,
+      "waist_roll_range_degrees": [
+        -5.9808726903438565,
+        4.975369993034632
+      ],
+      "max_joint_step_rad": 0.19999999999999998
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767534,
+      "target_outward_shift_per_leg_m": 0.055552138141624074
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.05925454964760629,
+      "median_foot_envelope_clearance_m": 0.12949392995215525,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006999999999999701,
+      "maximum_absolute_hip_roll_degrees": 17.466116293824474
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 372,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5984864320216507,
+      "min_toe_z_m": 0.0019645762010837148,
+      "max_root_height_m": 1.0276614222222222
+    },
+    "motion_sha256": "f73a440f2409ca13d3f75cbc7381f4c3119d7c8cb605d47bb7829b41805064df"
+  },
+  {
+    "source_sha256": "778a8aec8ffdf9cf9dd548e0f896459d951503dfaae6420db30cbab73b571657",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_32",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_32.amc",
+    "dataset": "CMU 69",
+    "name": "69_32 · 左转90度",
+    "fps": 40.0,
+    "frames": 129,
+    "duration_s": 3.2,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.8315197736359506e-17,
+      "lowest_foot_collision_z_m": 0.006999999999999923,
+      "median_lowest_foot_collision_z_m": 0.008249600612301983,
+      "waist_roll_range_degrees": [
+        -5.520982200705417,
+        4.515677632629148
+      ],
+      "max_joint_step_rad": 0.2
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767526,
+      "target_outward_shift_per_leg_m": 0.055552138141624116
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.058498407019278637,
+      "median_foot_envelope_clearance_m": 0.1232023673227889,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006999999999999923,
+      "maximum_absolute_hip_roll_degrees": 17.536521765547064
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 387,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.6009666384093761,
+      "min_toe_z_m": -0.011619857923164022,
+      "max_root_height_m": 1.0300264444444445
+    },
+    "motion_sha256": "7b415a06e967f22eb1db16644fbe0ed3d60eadce54f1fe85d97beabcb60da1d2"
+  },
+  {
+    "source_sha256": "eb70eb54d144ff01453c8a1403aebb15ddbb90026db97e822ac7c3c037faacf0",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_33",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_33.amc",
+    "dataset": "CMU 69",
+    "name": "69_33 · 左转90度",
+    "fps": 40.0,
+    "frames": 134,
+    "duration_s": 3.325,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 9.682757014655387e-18,
+      "lowest_foot_collision_z_m": 0.006999999999999881,
+      "median_lowest_foot_collision_z_m": 0.008468316356244506,
+      "waist_roll_range_degrees": [
+        -3.951362994410594,
+        5.003658756029735
+      ],
+      "max_joint_step_rad": 0.18439116321658341
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767529,
+      "target_outward_shift_per_leg_m": 0.0555521381416241
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.05395038462932478,
+      "median_foot_envelope_clearance_m": 0.12842323264766792,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006999999999999881,
+      "maximum_absolute_hip_roll_degrees": 15.247745810791832
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 401,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.6020642527752382,
+      "min_toe_z_m": 0.011682349877787067,
+      "max_root_height_m": 1.0280847555555555
+    },
+    "motion_sha256": "5a87286df334478104be27cae3546a1a8744f6d3427f652ced72e95beeaa7626"
+  },
+  {
+    "source_sha256": "fd1f088508d732471285ddbf49af55721bddac64306f46246e84891ab4295ea3",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_34",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_34.amc",
+    "dataset": "CMU 69",
+    "name": "69_34 · 后退转弯",
+    "fps": 40.0,
+    "frames": 1591,
+    "duration_s": 39.75,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.4676115072948934e-17,
+      "lowest_foot_collision_z_m": 0.006975376106530275,
+      "median_lowest_foot_collision_z_m": 0.007500080446592547,
+      "waist_roll_range_degrees": [
+        -7.857933033210458,
+        15.257565253407073
+      ],
+      "max_joint_step_rad": 0.2
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276752,
+      "target_outward_shift_per_leg_m": 0.055552138141624144
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.025749867396474016,
+      "median_foot_envelope_clearance_m": 0.10777232652684482,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006975376106530275,
+      "maximum_absolute_hip_roll_degrees": 23.446594088284883
+    },
+    "backtracked_ik_steps": 2,
+    "source_checks": {
+      "frames": 4771,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5460148211424585,
+      "min_toe_z_m": -0.051245723120831276,
+      "max_root_height_m": 1.025922933333333
+    },
+    "motion_sha256": "42667d2a6de6998d2d7b516b7b22a49e17fcc29ad01e6db209e5e4f40d3330f5"
+  },
+  {
+    "source_sha256": "21045cd65eb72e92658105779cc53fc449066cda87dc80938790aa0119e4adc5",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_35",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_35.amc",
+    "dataset": "CMU 69",
+    "name": "69_35 · 后退转弯",
+    "fps": 40.0,
+    "frames": 1368,
+    "duration_s": 34.175,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.3660947373317356e-17,
+      "lowest_foot_collision_z_m": 0.006524088709671821,
+      "median_lowest_foot_collision_z_m": 0.007061600736624931,
+      "waist_roll_range_degrees": [
+        -13.428710974891908,
+        13.016879098379711
+      ],
+      "max_joint_step_rad": 0.2
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767526,
+      "target_outward_shift_per_leg_m": 0.055552138141624116
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02974558733480985,
+      "median_foot_envelope_clearance_m": 0.13176570061960619,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006521047121429278,
+      "maximum_absolute_hip_roll_degrees": 22.973196436766816
+    },
+    "backtracked_ik_steps": 3,
+    "source_checks": {
+      "frames": 4103,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5288410480947552,
+      "min_toe_z_m": -0.031353798011555765,
+      "max_root_height_m": 1.0291176888888887
+    },
+    "motion_sha256": "78af6b370c56b6772e2cdee3e5780962c1d0606ccdf2ec363a614c481b933eb6"
+  },
+  {
+    "source_sha256": "eccb599c88de8569dfbf3302fc87515f9d953e8e8fd51af1e94f7dc1fe5b33dc",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_36",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_36.amc",
+    "dataset": "CMU 69",
+    "name": "69_36 · 后退转弯",
+    "fps": 40.0,
+    "frames": 1533,
+    "duration_s": 38.3,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.2411238342728967e-17,
+      "lowest_foot_collision_z_m": 0.006892523982251323,
+      "median_lowest_foot_collision_z_m": 0.00732535900476303,
+      "waist_roll_range_degrees": [
+        -8.002222633780878,
+        13.64971990784676
+      ],
+      "max_joint_step_rad": 0.2
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767529,
+      "target_outward_shift_per_leg_m": 0.0555521381416241
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02551870800749463,
+      "median_foot_envelope_clearance_m": 0.1316653257403937,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006892523982251325,
+      "maximum_absolute_hip_roll_degrees": 19.925250695708172
+    },
+    "backtracked_ik_steps": 2,
+    "source_checks": {
+      "frames": 4599,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5360897055629386,
+      "min_toe_z_m": -0.02885185325162782,
+      "max_root_height_m": 1.0305965333333333
+    },
+    "motion_sha256": "44653a8ea4a3be73b979d6ae5e1ea4ed67fb7cc6a8c9ef263ef442ec22876266"
+  },
+  {
+    "source_sha256": "c5faf456843aeab03168066c683e2c66388e2933fa5ef4dc3db7611728ca960d",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_37",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_37.amc",
+    "dataset": "CMU 69",
+    "name": "69_37 · 后退转弯",
+    "fps": 40.0,
+    "frames": 1445,
+    "duration_s": 36.1,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 9.705721070497556e-18,
+      "lowest_foot_collision_z_m": 0.006993961383740619,
+      "median_lowest_foot_collision_z_m": 0.007226491173151231,
+      "waist_roll_range_degrees": [
+        -8.690591114212667,
+        6.385421167937245
+      ],
+      "max_joint_step_rad": 0.20000000000000007
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276753,
+      "target_outward_shift_per_leg_m": 0.05555213814162409
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02508689872581634,
+      "median_foot_envelope_clearance_m": 0.11580643975605959,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006993961383740619,
+      "maximum_absolute_hip_roll_degrees": 18.370774874164272
+    },
+    "backtracked_ik_steps": 78,
+    "source_checks": {
+      "frames": 4335,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5427222962450757,
+      "min_toe_z_m": -0.08964791342996242,
+      "max_root_height_m": 1.0348637333333333
+    },
+    "motion_sha256": "b9cd7c21009b901c0687efcca0b017c09023debdfcab90c5cc7a3a048bb0dadc"
+  },
+  {
+    "source_sha256": "ee677d381a3ff365deeadce95a3cba31cc351491a7fb1e676683c23d635e8380",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_38",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_38.amc",
+    "dataset": "CMU 69",
+    "name": "69_38 · 后退转弯",
+    "fps": 40.0,
+    "frames": 1641,
+    "duration_s": 41.0,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 2.7417814904959113e-17,
+      "lowest_foot_collision_z_m": 0.00656754215898986,
+      "median_lowest_foot_collision_z_m": 0.007264588789819126,
+      "waist_roll_range_degrees": [
+        -9.735864978238613,
+        8.006067862846102
+      ],
+      "max_joint_step_rad": 0.20000000000000007
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767526,
+      "target_outward_shift_per_leg_m": 0.055552138141624116
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.025065812396205228,
+      "median_foot_envelope_clearance_m": 0.11490523849216948,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.00656754215898986,
+      "maximum_absolute_hip_roll_degrees": 22.5345255571522
+    },
+    "backtracked_ik_steps": 31,
+    "source_checks": {
+      "frames": 4921,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.546414592279417,
+      "min_toe_z_m": -0.09161871738305033,
+      "max_root_height_m": 1.0407452444444445
+    },
+    "motion_sha256": "cc03d1e664f69f8c9fe615cd13ed15c03c6e54f6ff54afdc1058b42f4ef1f7d6"
+  },
+  {
+    "source_sha256": "cfaace2e17cd5d0132f2889c8237fa8f855b6fe50ca1f585f9717eb8b845ca8f",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_39",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_39.amc",
+    "dataset": "CMU 69",
+    "name": "69_39 · 后退原地转向",
+    "fps": 40.0,
+    "frames": 1494,
+    "duration_s": 37.325,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 2.3685252361399605e-17,
+      "lowest_foot_collision_z_m": 0.006995090423578754,
+      "median_lowest_foot_collision_z_m": 0.007269873291942917,
+      "waist_roll_range_degrees": [
+        -10.366359071125258,
+        9.31244030518756
+      ],
+      "max_joint_step_rad": 0.2
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767526,
+      "target_outward_shift_per_leg_m": 0.055552138141624116
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02953474211623197,
+      "median_foot_envelope_clearance_m": 0.11476237137865272,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006995090423578754,
+      "maximum_absolute_hip_roll_degrees": 19.971600091383742
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 4480,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5584819104498369,
+      "min_toe_z_m": -0.05937490780868077,
+      "max_root_height_m": 1.0512156888888888
+    },
+    "motion_sha256": "61c1e14d21c3ad0241f1d1ae9b48c444dc0340263ee759c80789ac6d2a928cd7"
+  },
+  {
+    "source_sha256": "757995020a109bad3e46000c6c071e9272788be8f478c9eee1d1a38c0b5d1407",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_40",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_40.amc",
+    "dataset": "CMU 69",
+    "name": "69_40 · 后退原地转向",
+    "fps": 40.0,
+    "frames": 1550,
+    "duration_s": 38.725,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 2.3695533291949744e-17,
+      "lowest_foot_collision_z_m": 0.0067097554528883965,
+      "median_lowest_foot_collision_z_m": 0.007258748412297997,
+      "waist_roll_range_degrees": [
+        -8.606847765590036,
+        9.070950646725999
+      ],
+      "max_joint_step_rad": 0.20000000000000004
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767529,
+      "target_outward_shift_per_leg_m": 0.0555521381416241
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.026131440455688798,
+      "median_foot_envelope_clearance_m": 0.11307802905944156,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.0067097554528883965,
+      "maximum_absolute_hip_roll_degrees": 20.063536262351565
+    },
+    "backtracked_ik_steps": 1,
+    "source_checks": {
+      "frames": 4649,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5491072825169703,
+      "min_toe_z_m": -0.061388276290182016,
+      "max_root_height_m": 1.0455825333333333
+    },
+    "motion_sha256": "958760d7a004607e0080f82ff1b36619023e63ecced3af130d36cfb89abdb8f4"
+  },
+  {
+    "source_sha256": "e9fc087910af50625c577235007234a8457f487a1b9590cd8426292550e6ec61",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_41",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_41.amc",
+    "dataset": "CMU 69",
+    "name": "69_41 · 后退原地转向",
+    "fps": 40.0,
+    "frames": 1567,
+    "duration_s": 39.15,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 2.4393300726158038e-17,
+      "lowest_foot_collision_z_m": 0.006996320228387578,
+      "median_lowest_foot_collision_z_m": 0.008122164508928957,
+      "waist_roll_range_degrees": [
+        -9.720784696119631,
+        7.678956455593915
+      ],
+      "max_joint_step_rad": 0.2
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767523,
+      "target_outward_shift_per_leg_m": 0.05555213814162413
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.025179631160903652,
+      "median_foot_envelope_clearance_m": 0.10743564157455761,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006996320228387578,
+      "maximum_absolute_hip_roll_degrees": 16.92039360438799
+    },
+    "backtracked_ik_steps": 66,
+    "source_checks": {
+      "frames": 4700,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5504100896995037,
+      "min_toe_z_m": -0.031113628078280192,
+      "max_root_height_m": 1.0527227555555556
+    },
+    "motion_sha256": "0cec29ec542d2267febe4b9a9e395d86fb6fc0e0dd43452e9fcb860abd023884"
+  },
+  {
+    "source_sha256": "c02813b88a0c34a61ab978d8cedd8909aa0f67422d558a21541083534c811f7a",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_42",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_42.amc",
+    "dataset": "CMU 69",
+    "name": "69_42 · 侧移转向",
+    "fps": 40.0,
+    "frames": 1705,
+    "duration_s": 42.6,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 8.523734589833759e-18,
+      "lowest_foot_collision_z_m": 0.006999999999999628,
+      "median_lowest_foot_collision_z_m": 0.008596789167053046,
+      "waist_roll_range_degrees": [
+        -4.336182715972948,
+        7.471408156155869
+      ],
+      "max_joint_step_rad": 0.11303502539544746
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276752,
+      "target_outward_shift_per_leg_m": 0.055552138141624144
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.029909565178074166,
+      "median_foot_envelope_clearance_m": 0.2910760098567062,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006999999999999625,
+      "maximum_absolute_hip_roll_degrees": 26.43668153383784
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 5113,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5655268476922695,
+      "min_toe_z_m": 0.011092588628115567,
+      "max_root_height_m": 1.0200075555555554
+    },
+    "motion_sha256": "709d7356375e0f5659078bef0f19759f1957fb80d49e03355854d8ac319e298a"
+  },
+  {
+    "source_sha256": "210007a0eb4623dabb0e6c3a2322a7bfb871e73da0ed14fb491024631b84b7b9",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_43",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_43.amc",
+    "dataset": "CMU 69",
+    "name": "69_43 · 侧移转向",
+    "fps": 40.0,
+    "frames": 1656,
+    "duration_s": 41.375,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 5.688747061396027e-18,
+      "lowest_foot_collision_z_m": 0.006999999999999815,
+      "median_lowest_foot_collision_z_m": 0.00919750645378195,
+      "waist_roll_range_degrees": [
+        -4.179932139874348,
+        6.586921797612921
+      ],
+      "max_joint_step_rad": 0.09012416037844162
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767526,
+      "target_outward_shift_per_leg_m": 0.055552138141624116
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.029760070725045606,
+      "median_foot_envelope_clearance_m": 0.2851451408910002,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006999999999999815,
+      "maximum_absolute_hip_roll_degrees": 26.62404515641054
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 4966,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5896662211458097,
+      "min_toe_z_m": -0.004410269013591733,
+      "max_root_height_m": 1.0226209333333334
+    },
+    "motion_sha256": "23a79016e7ecb89277c73d41e01cdbd74d05802c78f0f6e643bd3715bfc6b62c"
+  },
+  {
+    "source_sha256": "4d5ba619a28fcfae761e0521bb45d7d4ed48ee6b6c0797abbbd247d7f7d0eca0",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_44",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_44.amc",
+    "dataset": "CMU 69",
+    "name": "69_44 · 侧移转向",
+    "fps": 40.0,
+    "frames": 1884,
+    "duration_s": 47.075,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.5013679913892276e-17,
+      "lowest_foot_collision_z_m": 0.006732680537182158,
+      "median_lowest_foot_collision_z_m": 0.0074168633318935015,
+      "waist_roll_range_degrees": [
+        -5.89351817490961,
+        6.630326810405714
+      ],
+      "max_joint_step_rad": 0.16567210694926324
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767523,
+      "target_outward_shift_per_leg_m": 0.05555213814162413
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02736406300714704,
+      "median_foot_envelope_clearance_m": 0.28770941904708985,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006732680537182159,
+      "maximum_absolute_hip_roll_degrees": 25.536885170022398
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 5651,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5873953969782986,
+      "min_toe_z_m": -0.05335207980709426,
+      "max_root_height_m": 1.0248053333333333
+    },
+    "motion_sha256": "daa0c03053a87b6569ffb1f3ec2263fb4b707b3e890084faafbacde4eeb97f0a"
+  },
+  {
+    "source_sha256": "4ec50e5e3da7d6b720b14d91410c3783dfb934d338a911be634d380f7d164d04",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_45",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_45.amc",
+    "dataset": "CMU 69",
+    "name": "69_45 · 侧移转向",
+    "fps": 40.0,
+    "frames": 1586,
+    "duration_s": 39.625,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.5687050183149642e-17,
+      "lowest_foot_collision_z_m": 0.007000000000000048,
+      "median_lowest_foot_collision_z_m": 0.007287747559221852,
+      "waist_roll_range_degrees": [
+        -4.52123647897133,
+        5.649090104266043
+      ],
+      "max_joint_step_rad": 0.14512625309440386
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276752,
+      "target_outward_shift_per_leg_m": 0.055552138141624144
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.0293478844669533,
+      "median_foot_envelope_clearance_m": 0.268445564122178,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.007000000000000048,
+      "maximum_absolute_hip_roll_degrees": 25.90435482344453
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 4756,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.577092428428939,
+      "min_toe_z_m": -0.019917639218536724,
+      "max_root_height_m": 1.0289031999999998
+    },
+    "motion_sha256": "2aa14a084b78794140bfcadd36928fb162d0a421d8fe67cb89258eb86c862c38"
+  },
+  {
+    "source_sha256": "1decc5b0ea83dd155012e8c0bb8aae26b10e715eabb1f9511b0a273f56514339",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_46",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_46.amc",
+    "dataset": "CMU 69",
+    "name": "69_46 · 侧移转向",
+    "fps": 40.0,
+    "frames": 1899,
+    "duration_s": 47.45,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 7.846913223363838e-18,
+      "lowest_foot_collision_z_m": 0.006994897587829316,
+      "median_lowest_foot_collision_z_m": 0.010024044530071125,
+      "waist_roll_range_degrees": [
+        -4.469730780551266,
+        7.195739741363264
+      ],
+      "max_joint_step_rad": 0.137186760987331
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276752,
+      "target_outward_shift_per_leg_m": 0.055552138141624144
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02567348424789187,
+      "median_foot_envelope_clearance_m": 0.22058453522682128,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006994897587829315,
+      "maximum_absolute_hip_roll_degrees": 25.978583209830795
+    },
+    "backtracked_ik_steps": 1,
+    "source_checks": {
+      "frames": 5697,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5783193035220604,
+      "min_toe_z_m": -0.03059674854311486,
+      "max_root_height_m": 1.0234280888888887
+    },
+    "motion_sha256": "bb6392c75b14fbe997eae93e33c20eb06883ad92c3ac3ab9d3b1219a28ebbc8c"
+  },
+  {
+    "source_sha256": "d339d1e54defd174058bbfb5326902c89f37872957c2d153932e88f2b65a8c38",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_47",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_47.amc",
+    "dataset": "CMU 69",
+    "name": "69_47 · 侧移转向",
+    "fps": 40.0,
+    "frames": 1765,
+    "duration_s": 44.1,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.771722266864915e-17,
+      "lowest_foot_collision_z_m": 0.006955618309237488,
+      "median_lowest_foot_collision_z_m": 0.008505526166833137,
+      "waist_roll_range_degrees": [
+        -4.402415283477033,
+        6.401490300269714
+      ],
+      "max_joint_step_rad": 0.14005991437536247
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767526,
+      "target_outward_shift_per_leg_m": 0.055552138141624116
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.02919371055713678,
+      "median_foot_envelope_clearance_m": 0.24715441432676688,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006955618309237488,
+      "maximum_absolute_hip_roll_degrees": 25.02247958416012
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 5293,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5667410867225935,
+      "min_toe_z_m": -0.022202072346144394,
+      "max_root_height_m": 1.0214017333333334
+    },
+    "motion_sha256": "dea0715cabd5c49c07624b65e820bbe934fad5023cd09239009f5e8edd36d096"
+  },
+  {
+    "source_sha256": "1cd218c7e52c4b01b4c625d8987f40b3292435632b4db8bc360ad1d08579186e",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_48",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_48.amc",
+    "dataset": "CMU 69",
+    "name": "69_48 · 侧移转向",
+    "fps": 40.0,
+    "frames": 1674,
+    "duration_s": 41.825,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.6936000263876108e-17,
+      "lowest_foot_collision_z_m": 0.006992179597351003,
+      "median_lowest_foot_collision_z_m": 0.007063469152300803,
+      "waist_roll_range_degrees": [
+        -5.799903924244794,
+        5.830731384314273
+      ],
+      "max_joint_step_rad": 0.10984257988635418
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767517,
+      "target_outward_shift_per_leg_m": 0.05555213814162416
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.029440884006774568,
+      "median_foot_envelope_clearance_m": 0.24453137651163798,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006992179597351003,
+      "maximum_absolute_hip_roll_degrees": 23.197636380461542
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 5021,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5767087448677324,
+      "min_toe_z_m": 0.010895654992477799,
+      "max_root_height_m": 1.0201204444444443
+    },
+    "motion_sha256": "dbcba80f6fbc3d2affb614912d789e90c5c940e3a3f531ee940f6162bc63c761"
+  },
+  {
+    "source_sha256": "499326a3875471c1f32ffc331ffbf3a577a5ad43ffc1a792d4ffa506d5fc3ad3",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_49",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_49.amc",
+    "dataset": "CMU 69",
+    "name": "69_49 · 侧移转向",
+    "fps": 40.0,
+    "frames": 1897,
+    "duration_s": 47.4,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 1.6595318651854326e-17,
+      "lowest_foot_collision_z_m": 0.006972245996679803,
+      "median_lowest_foot_collision_z_m": 0.007064442014603673,
+      "waist_roll_range_degrees": [
+        -8.076108181520297,
+        6.102322541905371
+      ],
+      "max_joint_step_rad": 0.1281976873286546
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.1655293797276752,
+      "target_outward_shift_per_leg_m": 0.055552138141624144
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.025607665889458633,
+      "median_foot_envelope_clearance_m": 0.2090755710879301,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.006972245996679803,
+      "maximum_absolute_hip_roll_degrees": 22.998414109741287
+    },
+    "backtracked_ik_steps": 2,
+    "source_checks": {
+      "frames": 5690,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.585161480263748,
+      "min_toe_z_m": -0.05951659795962916,
+      "max_root_height_m": 1.022107288888889
+    },
+    "motion_sha256": "3eb2a19808ebfbaab899bf0cbbb7ae144471e32ef5f9e32346a1d4bd6e422d5d"
+  },
+  {
+    "source_sha256": "0535b27382a04f4d8de6d9f9b6d385212c1c9d8d63688d42b6199cd9c14c472e",
+    "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+    "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+    "converter_version": 5,
+    "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+    "heading_initialized": true,
+    "foot_collision_avoidance": true,
+    "key": "cmu69_50",
+    "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_50.amc",
+    "dataset": "CMU 69",
+    "name": "69_50 · 侧移后退",
+    "fps": 40.0,
+    "frames": 176,
+    "duration_s": 4.375,
+    "selection": "user_selected_official_human_mocap",
+    "active_dof": 23,
+    "display_dof": 31,
+    "checks": {
+      "joint_limit_violation_rad": 6.9017771295856195e-18,
+      "lowest_foot_collision_z_m": 0.007009126342455443,
+      "median_lowest_foot_collision_z_m": 0.007194656796472576,
+      "waist_roll_range_degrees": [
+        -8.290010897467356,
+        4.486107170660266
+      ],
+      "max_joint_step_rad": 0.20000000000000004
+    },
+    "hip_adaptation": {
+      "robot_rest_hip_span_m": 0.26008071803815597,
+      "human_hip_span_m": 0.16552937972767515,
+      "target_outward_shift_per_leg_m": 0.05555213814162417
+    },
+    "geometry_checks": {
+      "minimum_foot_envelope_clearance_m": 0.04547412960050073,
+      "median_foot_envelope_clearance_m": 0.11486367881225035,
+      "minimum_mesh_and_sole_floor_clearance_m": 0.007009126342455447,
+      "maximum_absolute_hip_roll_degrees": 15.21632940132772
+    },
+    "backtracked_ik_steps": 0,
+    "source_checks": {
+      "frames": 526,
+      "fps": 120,
+      "unit_to_m": 0.05644444444444444,
+      "height_m": 1.5553340763882728,
+      "min_toe_z_m": -0.01034167915450044,
+      "max_root_height_m": 1.0415523999999998
+    },
+    "motion_sha256": "a0654678afff986beb23435e056ff1d2bac18ae4bf5b5f51a2769369f2bfba1f"
+  }
+]

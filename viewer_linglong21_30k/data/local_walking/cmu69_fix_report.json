@@ -1,0 +1,13 @@
+{
+  "revision": "foot_safe_v5_eea1e18438f2",
+  "original_motion_backup": "/home/rx01204/codeme/gmr/backups/cmu69_before_foot_fix_20261209_105647",
+  "clips": 37,
+  "frame_rate": 40,
+  "active_dof": 23,
+  "minimum_envelope_clearance_m": 0.025003704921361496,
+  "minimum_mesh_and_sole_floor_clearance_m": 0.006521047121429278,
+  "maximum_joint_step_rad": 0.2000000000000001,
+  "maximum_absolute_hip_roll_degrees": 26.62404515641054,
+  "ik_only_model": "/home/rx01204/codeme/gmr/assets/LingLong2.1_20261126/LingLong2_1imu_23dof_cmu_foot_safe_ik.xml",
+  "robot_display_and_training_model_unchanged": true
+}

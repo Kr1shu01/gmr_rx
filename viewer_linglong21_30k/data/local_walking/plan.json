@@ -1,0 +1,943 @@
+[
+  {
+    "key": "raw_Bao_NewSession-001bao",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-001bao.bvh",
+    "source_sha256": "babeb22483d1e59ebd79007c050c5386319367839adb35366f5414d77edf852a",
+    "dataset": "Bao / Xsens",
+    "name": "NewSession-001bao",
+    "start": 172,
+    "end_exclusive": 7003,
+    "source_fps": 60.0,
+    "header_frame_duration": 0.016667,
+    "fps": 50.0,
+    "selection": "screened_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-001bao.bvh",
+      "sha256": "babeb22483d1e59ebd79007c050c5386319367839adb35366f5414d77edf852a",
+      "copies": [
+        "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/yuhanbvh/NewSession-001bao.bvh",
+        "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-001bao.bvh"
+      ],
+      "frames": 7099,
+      "fps": 59.998800023999515,
+      "duration_s": 118.32,
+      "travel_m": 50.87,
+      "speed_median": 0.29,
+      "foot_height_p99": 0.17,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        85,
+        83
+      ],
+      "walking_fraction": 0.78,
+      "walking_runs": [
+        [
+          172,
+          680,
+          8.47
+        ],
+        [
+          785,
+          1463,
+          11.3
+        ],
+        [
+          1485,
+          1899,
+          6.9
+        ],
+        [
+          1948,
+          2801,
+          14.22
+        ],
+        [
+          2879,
+          3556,
+          11.28
+        ],
+        [
+          4844,
+          5053,
+          3.48
+        ],
+        [
+          5461,
+          5914,
+          7.55
+        ],
+        [
+          6036,
+          6439,
+          6.72
+        ],
+        [
+          6497,
+          7003,
+          8.43
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Bao_NewSession-004bao",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-004bao.bvh",
+    "source_sha256": "94c88331443f2e34a9c1ee78a7981eaa0814dd01133ed7ebd6ae2b57ba603021",
+    "dataset": "Bao / Xsens",
+    "name": "NewSession-004bao",
+    "start": 191,
+    "end_exclusive": 6216,
+    "source_fps": 60.0,
+    "header_frame_duration": 0.016667,
+    "fps": 50.0,
+    "selection": "screened_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-004bao.bvh",
+      "sha256": "94c88331443f2e34a9c1ee78a7981eaa0814dd01133ed7ebd6ae2b57ba603021",
+      "copies": [
+        "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/yuhanbvh/NewSession-004bao.bvh",
+        "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-004bao.bvh"
+      ],
+      "frames": 6312,
+      "fps": 59.998800023999515,
+      "duration_s": 105.2,
+      "travel_m": 50.62,
+      "speed_median": 0.33,
+      "foot_height_p99": 0.17,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        81,
+        76
+      ],
+      "walking_fraction": 0.79,
+      "walking_runs": [
+        [
+          191,
+          1107,
+          15.27
+        ],
+        [
+          1202,
+          2120,
+          15.3
+        ],
+        [
+          2196,
+          2587,
+          6.52
+        ],
+        [
+          2639,
+          4140,
+          25.02
+        ],
+        [
+          5583,
+          5900,
+          5.28
+        ],
+        [
+          5979,
+          6216,
+          3.95
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Bao_NewSession-062",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-062.bvh",
+    "source_sha256": "b49d9c48790d9c6a6b701b5105152e7f6e0ab2a80b176760ac4caa4d1c8d3ae7",
+    "dataset": "Bao / Xsens",
+    "name": "NewSession-062",
+    "start": 77,
+    "end_exclusive": 2451,
+    "source_fps": 40.0,
+    "header_frame_duration": 0.025,
+    "fps": 40.0,
+    "selection": "screened_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-062.bvh",
+      "sha256": "b49d9c48790d9c6a6b701b5105152e7f6e0ab2a80b176760ac4caa4d1c8d3ae7",
+      "copies": [
+        "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-062.bvh"
+      ],
+      "frames": 2504,
+      "fps": 40.0,
+      "duration_s": 62.6,
+      "travel_m": 29.43,
+      "speed_median": 0.51,
+      "foot_height_p99": 0.14,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        33,
+        30
+      ],
+      "walking_fraction": 0.88,
+      "walking_runs": [
+        [
+          77,
+          1497,
+          35.5
+        ],
+        [
+          1994,
+          2451,
+          11.42
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Bao_NewSession-063",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-063.bvh",
+    "source_sha256": "a1c4e938cd3c430518dcada8adeb5dc35de5cad20794271ff287a39addb2b20a",
+    "dataset": "Bao / Xsens",
+    "name": "NewSession-063",
+    "start": 87,
+    "end_exclusive": 1778,
+    "source_fps": 40.0,
+    "header_frame_duration": 0.025,
+    "fps": 40.0,
+    "selection": "screened_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-063.bvh",
+      "sha256": "a1c4e938cd3c430518dcada8adeb5dc35de5cad20794271ff287a39addb2b20a",
+      "copies": [
+        "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-063.bvh"
+      ],
+      "frames": 1778,
+      "fps": 40.0,
+      "duration_s": 44.45,
+      "travel_m": 24.93,
+      "speed_median": 0.58,
+      "foot_height_p99": 0.14,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        26,
+        24
+      ],
+      "walking_fraction": 0.91,
+      "walking_runs": [
+        [
+          87,
+          916,
+          20.72
+        ],
+        [
+          1065,
+          1778,
+          17.82
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Bao_NewSession-064",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-064.bvh",
+    "source_sha256": "985e85c2d49e6bb825f2898c36529b64673d00ed34a1aeb97e23010901640f67",
+    "dataset": "Bao / Xsens",
+    "name": "NewSession-064",
+    "start": 66,
+    "end_exclusive": 1974,
+    "source_fps": 40.0,
+    "header_frame_duration": 0.025,
+    "fps": 40.0,
+    "selection": "screened_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-064.bvh",
+      "sha256": "985e85c2d49e6bb825f2898c36529b64673d00ed34a1aeb97e23010901640f67",
+      "copies": [
+        "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-064.bvh"
+      ],
+      "frames": 2011,
+      "fps": 40.0,
+      "duration_s": 50.28,
+      "travel_m": 29.29,
+      "speed_median": 0.63,
+      "foot_height_p99": 0.14,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        28,
+        25
+      ],
+      "walking_fraction": 0.9,
+      "walking_runs": [
+        [
+          66,
+          889,
+          20.58
+        ],
+        [
+          1061,
+          1974,
+          22.82
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xing_New_Session_001",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_001.bvh",
+    "source_sha256": "960c184807e7354d67919ecbafc707b883b84d182d5d95e74a20f08c1477b9e6",
+    "dataset": "Xing / Xsens",
+    "name": "New_Session_001",
+    "start": 192,
+    "end_exclusive": 4272,
+    "source_fps": 240.0,
+    "header_frame_duration": 0.004167,
+    "fps": 50.0,
+    "selection": "walking_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_001.bvh",
+      "sha256": "960c184807e7354d67919ecbafc707b883b84d182d5d95e74a20f08c1477b9e6",
+      "copies": [
+        "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_001.bvh",
+        "/home/rx01204/下载/action/New Session-001.bvh"
+      ],
+      "frames": 4384,
+      "fps": 239.98080153587713,
+      "duration_s": 18.27,
+      "travel_m": 17.28,
+      "speed_median": 0.92,
+      "foot_height_p99": 0.18,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        14,
+        14
+      ],
+      "walking_fraction": 0.93,
+      "walking_runs": [
+        [
+          192,
+          4272,
+          17.0
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xing_New_Session_002",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_002.bvh",
+    "source_sha256": "d3701a375579cd03d0c565ab134a5c6ea70c8062dd0e323f14e6d7087c4ccbdf",
+    "dataset": "Xing / Xsens",
+    "name": "New_Session_002",
+    "start": 198,
+    "end_exclusive": 3888,
+    "source_fps": 240.0,
+    "header_frame_duration": 0.004167,
+    "fps": 50.0,
+    "selection": "walking_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_002.bvh",
+      "sha256": "d3701a375579cd03d0c565ab134a5c6ea70c8062dd0e323f14e6d7087c4ccbdf",
+      "copies": [
+        "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_002.bvh",
+        "/home/rx01204/下载/action/New Session-002.bvh"
+      ],
+      "frames": 4314,
+      "fps": 239.98080153587713,
+      "duration_s": 17.98,
+      "travel_m": 15.19,
+      "speed_median": 0.92,
+      "foot_height_p99": 0.18,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        12,
+        12
+      ],
+      "walking_fraction": 0.86,
+      "walking_runs": [
+        [
+          198,
+          3888,
+          15.38
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xing_New_Session_003",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_003.bvh",
+    "source_sha256": "41104ddf9544fb2da71d02dce0a328bea323ed553b3acdd3bc6e77916dd07085",
+    "dataset": "Xing / Xsens",
+    "name": "New_Session_003",
+    "start": 312,
+    "end_exclusive": 4128,
+    "source_fps": 240.0,
+    "header_frame_duration": 0.004167,
+    "fps": 50.0,
+    "selection": "walking_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_003.bvh",
+      "sha256": "41104ddf9544fb2da71d02dce0a328bea323ed553b3acdd3bc6e77916dd07085",
+      "copies": [
+        "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_003.bvh",
+        "/home/rx01204/下载/action/New Session-003.bvh"
+      ],
+      "frames": 4297,
+      "fps": 239.98080153587713,
+      "duration_s": 17.91,
+      "travel_m": 16.85,
+      "speed_median": 1.03,
+      "foot_height_p99": 0.18,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        13,
+        13
+      ],
+      "walking_fraction": 0.89,
+      "walking_runs": [
+        [
+          312,
+          4128,
+          15.9
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xing_New_Session_004",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_004.bvh",
+    "source_sha256": "b03f8bee4eec483f06e49ff4a1bbdd5bd8570557db68c26660cd113b4f2cbcf6",
+    "dataset": "Xing / Xsens",
+    "name": "New_Session_004",
+    "start": 270,
+    "end_exclusive": 4158,
+    "source_fps": 240.0,
+    "header_frame_duration": 0.004167,
+    "fps": 50.0,
+    "selection": "walking_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_004.bvh",
+      "sha256": "b03f8bee4eec483f06e49ff4a1bbdd5bd8570557db68c26660cd113b4f2cbcf6",
+      "copies": [
+        "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_004.bvh",
+        "/home/rx01204/下载/action/New Session-004.bvh"
+      ],
+      "frames": 4510,
+      "fps": 239.98080153587713,
+      "duration_s": 18.79,
+      "travel_m": 16.38,
+      "speed_median": 1.03,
+      "foot_height_p99": 0.18,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        13,
+        13
+      ],
+      "walking_fraction": 0.86,
+      "walking_runs": [
+        [
+          270,
+          4158,
+          16.2
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xing_New_Session_005",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_005.bvh",
+    "source_sha256": "46900c4e5e470e3c8ca1e6c85ecced692d42659cf32589ea53adbbc8103d17f4",
+    "dataset": "Xing / Xsens",
+    "name": "New_Session_005",
+    "start": 20,
+    "end_exclusive": 1674,
+    "source_fps": 40.0,
+    "header_frame_duration": 0.025,
+    "fps": 40.0,
+    "selection": "walking_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_005.bvh",
+      "sha256": "46900c4e5e470e3c8ca1e6c85ecced692d42659cf32589ea53adbbc8103d17f4",
+      "copies": [
+        "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_005.bvh",
+        "/home/rx01204/下载/action/New Session-005.bvh"
+      ],
+      "frames": 1694,
+      "fps": 40.0,
+      "duration_s": 42.35,
+      "travel_m": 10.71,
+      "speed_median": 0.19,
+      "foot_height_p99": 0.13,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        31,
+        30
+      ],
+      "walking_fraction": 0.63,
+      "walking_runs": [
+        [
+          1200,
+          1448,
+          6.2
+        ],
+        [
+          1480,
+          1665,
+          4.62
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xing_New_Session_006",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_006.bvh",
+    "source_sha256": "90206b8f4ed8ddf561f5429508788df12046db25256ec2d423c731f1a820e430",
+    "dataset": "Xing / Xsens",
+    "name": "New_Session_006",
+    "start": 20,
+    "end_exclusive": 1698,
+    "source_fps": 40.0,
+    "header_frame_duration": 0.025,
+    "fps": 40.0,
+    "selection": "walking_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_006.bvh",
+      "sha256": "90206b8f4ed8ddf561f5429508788df12046db25256ec2d423c731f1a820e430",
+      "copies": [
+        "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_006.bvh",
+        "/home/rx01204/下载/action/New Session-006.bvh"
+      ],
+      "frames": 1718,
+      "fps": 40.0,
+      "duration_s": 42.95,
+      "travel_m": 13.6,
+      "speed_median": 0.23,
+      "foot_height_p99": 0.11,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        33,
+        32
+      ],
+      "walking_fraction": 0.72,
+      "walking_runs": [
+        [
+          1151,
+          1674,
+          13.08
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xing_New_Session_009",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_009.bvh",
+    "source_sha256": "e8d2f1c1fa9c5cbce7f369232d26e565623001d8a4454b4f13f87381180cd8d8",
+    "dataset": "Xing / Xsens",
+    "name": "New_Session_009",
+    "start": 46,
+    "end_exclusive": 1312,
+    "source_fps": 40.0,
+    "header_frame_duration": 0.025,
+    "fps": 40.0,
+    "selection": "walking_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_009.bvh",
+      "sha256": "e8d2f1c1fa9c5cbce7f369232d26e565623001d8a4454b4f13f87381180cd8d8",
+      "copies": [
+        "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_009.bvh",
+        "/home/rx01204/下载/action/New Session-009.bvh"
+      ],
+      "frames": 1333,
+      "fps": 40.0,
+      "duration_s": 33.33,
+      "travel_m": 32.54,
+      "speed_median": 1.04,
+      "foot_height_p99": 0.18,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        28,
+        28
+      ],
+      "walking_fraction": 0.95,
+      "walking_runs": [
+        [
+          46,
+          1312,
+          31.65
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xsens_20260708_NewSession-086walk1",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-086walk1.bvh",
+    "source_sha256": "845d237046c8481eece380d2bf5c55292fc7fa05e65319b274b1fc5af2d21775",
+    "dataset": "Xsens 20260708",
+    "name": "NewSession-086walk1",
+    "start": 31,
+    "end_exclusive": 788,
+    "source_fps": 40.0,
+    "header_frame_duration": 0.025,
+    "fps": 40.0,
+    "selection": "labelled_walk_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-086walk1.bvh",
+      "sha256": "845d237046c8481eece380d2bf5c55292fc7fa05e65319b274b1fc5af2d21775",
+      "copies": [
+        "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-086walk1.bvh"
+      ],
+      "frames": 798,
+      "fps": 40.0,
+      "duration_s": 19.95,
+      "travel_m": 14.64,
+      "speed_median": 0.86,
+      "foot_height_p99": 0.19,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        16,
+        16
+      ],
+      "walking_fraction": 0.95,
+      "walking_runs": [
+        [
+          31,
+          788,
+          18.92
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xsens_20260708_NewSession-087walk2",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-087walk2.bvh",
+    "source_sha256": "32341b4ea46724cd1881e7122d5045802fc29ca8f3874e55231e7b828b22babf",
+    "dataset": "Xsens 20260708",
+    "name": "NewSession-087walk2",
+    "start": 0,
+    "end_exclusive": 1254,
+    "source_fps": 40.0,
+    "header_frame_duration": 0.025,
+    "fps": 40.0,
+    "selection": "labelled_walk_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-087walk2.bvh",
+      "sha256": "32341b4ea46724cd1881e7122d5045802fc29ca8f3874e55231e7b828b22babf",
+      "copies": [
+        "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-087walk2.bvh"
+      ],
+      "frames": 1278,
+      "fps": 40.0,
+      "duration_s": 31.95,
+      "travel_m": 25.9,
+      "speed_median": 0.84,
+      "foot_height_p99": 0.2,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        28,
+        29
+      ],
+      "walking_fraction": 0.98,
+      "walking_runs": [
+        [
+          0,
+          1254,
+          31.35
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xsens_20260708_NewSession-088leftright1",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-088leftright1.bvh",
+    "source_sha256": "e1e70fe19053474d68509f8a3075ae1f092b092a970b588b1f010f4704b9e26b",
+    "dataset": "Xsens 20260708",
+    "name": "NewSession-088leftright1",
+    "start": 13,
+    "end_exclusive": 749,
+    "source_fps": 40.0,
+    "header_frame_duration": 0.025,
+    "fps": 40.0,
+    "selection": "labelled_walk_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-088leftright1.bvh",
+      "sha256": "e1e70fe19053474d68509f8a3075ae1f092b092a970b588b1f010f4704b9e26b",
+      "copies": [
+        "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-088leftright1.bvh"
+      ],
+      "frames": 778,
+      "fps": 40.0,
+      "duration_s": 19.45,
+      "travel_m": 10.18,
+      "speed_median": 0.41,
+      "foot_height_p99": 0.06,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        16,
+        18
+      ],
+      "walking_fraction": 0.95,
+      "walking_runs": [
+        [
+          13,
+          749,
+          18.4
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xsens_20260708_NewSession-089leftright2",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-089leftright2.bvh",
+    "source_sha256": "681430a46ae0465089cb98f5f99e2cee64055f2ef27b32389f2e1e9e55b3d02f",
+    "dataset": "Xsens 20260708",
+    "name": "NewSession-089leftright2",
+    "start": 17,
+    "end_exclusive": 828,
+    "source_fps": 40.0,
+    "header_frame_duration": 0.025,
+    "fps": 40.0,
+    "selection": "labelled_walk_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-089leftright2.bvh",
+      "sha256": "681430a46ae0465089cb98f5f99e2cee64055f2ef27b32389f2e1e9e55b3d02f",
+      "copies": [
+        "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-089leftright2.bvh"
+      ],
+      "frames": 868,
+      "fps": 40.0,
+      "duration_s": 21.7,
+      "travel_m": 10.29,
+      "speed_median": 0.35,
+      "foot_height_p99": 0.06,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        17,
+        18
+      ],
+      "walking_fraction": 0.92,
+      "walking_runs": [
+        [
+          17,
+          437,
+          10.5
+        ],
+        [
+          447,
+          828,
+          9.52
+        ]
+      ]
+    }
+  },
+  {
+    "key": "raw_Xsens_20260708_NewSession-091turn",
+    "kind": "bvh",
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-091turn.bvh",
+    "source_sha256": "5db66fe9dd6c81f63fdc0d5b3dda9c75c0afc9af946b9a06d34db0b0a92ac3be",
+    "dataset": "Xsens 20260708",
+    "name": "NewSession-091turn",
+    "start": 10,
+    "end_exclusive": 1224,
+    "source_fps": 40.0,
+    "header_frame_duration": 0.025,
+    "fps": 40.0,
+    "selection": "labelled_walk_capture",
+    "source_metrics": {
+      "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-091turn.bvh",
+      "sha256": "5db66fe9dd6c81f63fdc0d5b3dda9c75c0afc9af946b9a06d34db0b0a92ac3be",
+      "copies": [
+        "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-091turn.bvh"
+      ],
+      "frames": 1415,
+      "fps": 40.0,
+      "duration_s": 35.38,
+      "travel_m": 20.1,
+      "speed_median": 0.57,
+      "foot_height_p99": 0.19,
+      "root_clearance_ratio": 0.57,
+      "upright_fraction": 1.0,
+      "step_peaks": [
+        29,
+        30
+      ],
+      "walking_fraction": 0.89,
+      "walking_runs": [
+        [
+          10,
+          828,
+          20.45
+        ],
+        [
+          868,
+          1224,
+          8.9
+        ]
+      ]
+    }
+  },
+  {
+    "key": "bao007_slowwalk",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_slowwalk.json",
+    "source_sha256": "889e0c53c005b7bf6aeb3363c35c36bf372afb3975e3ed56c0fbeca9e4ae0a91",
+    "dataset": "Bao 007",
+    "name": "slowwalk",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_slowwalk_mirror",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_slowwalk_mirror.json",
+    "source_sha256": "2d27f05d3a7ccb9cf0511f55f842e69c09e17e3407dcf580caa440efa69dba28",
+    "dataset": "Bao 007",
+    "name": "slowwalk_mirror",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_walk",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_walk.json",
+    "source_sha256": "b7e7e815efabb575efefd97f620c22e8644d936276af0ead208749bbf897fe28",
+    "dataset": "Bao 007",
+    "name": "walk",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_walk_mirror",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_walk_mirror.json",
+    "source_sha256": "42979a231ed33747116ad4883f510db9d6732ed40654deba84f9e18998a7d12b",
+    "dataset": "Bao 007",
+    "name": "walk_mirror",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_quickwalk",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_quickwalk.json",
+    "source_sha256": "7c3290e892412bf63db540cad81978c01e844a32175f5dae05c0633b62f3c7d2",
+    "dataset": "Bao 007",
+    "name": "quickwalk",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_quickwalk_mirror",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_quickwalk_mirror.json",
+    "source_sha256": "9dcdd1dfa211492a38355eefd5763123a5b34af8fbb97bf58ea83db8a38a1c6c",
+    "dataset": "Bao 007",
+    "name": "quickwalk_mirror",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_back",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_back.json",
+    "source_sha256": "1ae72d005c72befcac49603d10da158b650a456657edf979be661be65c289bdd",
+    "dataset": "Bao 007",
+    "name": "back",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_back_mirror",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_back_mirror.json",
+    "source_sha256": "1bcbe0bbdd24803f422336fefbc67d3580da5c79223ddf1d647d0d22db51bb94",
+    "dataset": "Bao 007",
+    "name": "back_mirror",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_slowback",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_slowback.json",
+    "source_sha256": "c2144598953ca744d08487efb8c7cc562abf4cbbe81645f04a1025111c8bbe97",
+    "dataset": "Bao 007",
+    "name": "slowback",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_slowback_mirror",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_slowback_mirror.json",
+    "source_sha256": "10b5290e844e533e0b51ee0241102706cd30c14e1a3765a9c7f3eb0655b88e1f",
+    "dataset": "Bao 007",
+    "name": "slowback_mirror",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_ywalk",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_ywalk.json",
+    "source_sha256": "005f322fc7994278eea42974eeacf946c350c20844be6f8eee45dca8f40d5cef",
+    "dataset": "Bao 007",
+    "name": "ywalk",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_ywalk_mirror",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_ywalk_mirror.json",
+    "source_sha256": "7a310baf4cf7e5f1b816b5f44a8f14737d00afbce80523fb43e1a8f6ee694783",
+    "dataset": "Bao 007",
+    "name": "ywalk_mirror",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_rotate",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_rotate.json",
+    "source_sha256": "617f7fa2803b6aaac28a960d81c1e093fdcfe5f88f39bafdd16afe6fb5aa1f00",
+    "dataset": "Bao 007",
+    "name": "rotate",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  },
+  {
+    "key": "bao007_rotate_mirror",
+    "kind": "amp_json",
+    "path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_rotate_mirror.json",
+    "source_sha256": "439415d28ef095414657b7e00f69aa252263ec3a87e73ec1ffe198a9a8873095",
+    "dataset": "Bao 007",
+    "name": "rotate_mirror",
+    "selection": "existing_1126_retarget",
+    "fps": 40.0
+  }
+]

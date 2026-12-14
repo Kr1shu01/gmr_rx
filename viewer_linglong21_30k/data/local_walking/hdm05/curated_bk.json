@@ -1,0 +1,486 @@
+{
+  "actor": "bk",
+  "actor_original_count": 59,
+  "strict_containment_counts": {
+    "bd": 17,
+    "bk": 15,
+    "dg": 21,
+    "mm": 12,
+    "tr": 15
+  },
+  "original_clips": 309,
+  "selection": [
+    {
+      "signature": {
+        "robot23": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+        "robot31": "e3390d13f98c2811add2d1dbc6a69615527254ed242113fab3098bf1d39d7ce2",
+        "guard_model": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+        "safety_code": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+        "ik_config": "19c5ea64f12fc6c082698229e60b4dea2c6009d61cdc78fec9596dec9d50431f",
+        "calibration": "4dfa19b37aede66028651e79c1903e6f70221b0da9d5d9f7d75cbb5bd32c03ef",
+        "profile": "hdm05_v2",
+        "source_sha256": "aa7b4ee7a20e9714fb94b91f321d52d24d91f9f826aedfb0c1f8812b9701f794"
+      },
+      "source_path": "/home/rx01204/codeme/gmr/dataset/HDM05/curated/bk/HDM_bk_walk5Steps_contiguous_120.bvh",
+      "key": "HDM_bk_walk5Steps_contiguous_120",
+      "dataset": "HDM05",
+      "group": "forward",
+      "motion_class": "walk5StepsContiguous",
+      "actor": "bk",
+      "source_frames": 470,
+      "source_fps": 120,
+      "frames": 157,
+      "fps": 40.0,
+      "duration_s": 3.9,
+      "checks": {
+        "joint_limit_violation_rad": 0.0,
+        "lowest_foot_collision_z_m": 0.005216138659553308,
+        "median_lowest_foot_collision_z_m": 0.0071702528501466824,
+        "waist_roll_range_degrees": [
+          -7.6214557650929065,
+          10.474030932183316
+        ],
+        "max_joint_step_rad": 0.16000000000000014
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.12146608708754977,
+        "median_foot_envelope_clearance_m": 0.21524154216619623,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.005216138659553308,
+        "maximum_absolute_hip_roll_degrees": 11.544837696043837
+      },
+      "tracking": {
+        "ankle_rmse_m": 0.008273381931431867,
+        "ankle_error_p95_m": 0.015454839336707264,
+        "root_xy_error_max_m": 0.024547029420834195,
+        "source_yaw_change_deg": 7.000365898687712,
+        "robot_yaw_change_deg": 7.516770362029097,
+        "root_pitch_median_deg": -0.9784645010305886,
+        "chest_pitch_median_deg": 1.5040955977510726,
+        "source_minimum_signed_lateral_ankle_gap_m": 0.13177694575736051,
+        "robot_minimum_signed_lateral_ankle_gap_m": 0.2458163566976418,
+        "maximum_arm_step_deg": 3.2503324593984186,
+        "maximum_wrist_change_in_frame_displacement_m": 0.005966372933931169,
+        "maximum_root_step_m": 0.030323589977087975
+      },
+      "ground_offset_m": 0.009924977083828236,
+      "motion_sha256": "9c7dcb9ed516f03b0b08b3112ff8832dcd794076fa05c1b6489cc51deb84d8ef",
+      "solve_direction": "reverse",
+      "reviewed": true,
+      "active_dof": 23,
+      "display_dof": 31,
+      "title": "前向直走 · 连续五步"
+    },
+    {
+      "signature": {
+        "robot23": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+        "robot31": "e3390d13f98c2811add2d1dbc6a69615527254ed242113fab3098bf1d39d7ce2",
+        "guard_model": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+        "safety_code": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+        "ik_config": "19c5ea64f12fc6c082698229e60b4dea2c6009d61cdc78fec9596dec9d50431f",
+        "calibration": "4dfa19b37aede66028651e79c1903e6f70221b0da9d5d9f7d75cbb5bd32c03ef",
+        "profile": "hdm05_v2",
+        "source_sha256": "1d936d26466589100bf779f0e97496d813089304064b8409eb151fc289809b5a"
+      },
+      "source_path": "/home/rx01204/codeme/gmr/dataset/HDM05/bvh/backward/walkBackwards4StepsRstart/HDM_bk_walkBackwards4StepsRstart_006_120.bvh",
+      "key": "HDM_bk_walkBackwards4StepsRstart_006_120",
+      "dataset": "HDM05",
+      "group": "backward",
+      "motion_class": "walkBackwards4StepsRstart",
+      "actor": "bk",
+      "source_frames": 433,
+      "source_fps": 120,
+      "frames": 145,
+      "fps": 40.0,
+      "duration_s": 3.6,
+      "checks": {
+        "joint_limit_violation_rad": 0.0,
+        "lowest_foot_collision_z_m": 0.007017863738864816,
+        "median_lowest_foot_collision_z_m": 0.009567554920887449,
+        "waist_roll_range_degrees": [
+          -8.160489306230371,
+          6.66807189201697
+        ],
+        "max_joint_step_rad": 0.1540716591398683
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.15505736789205732,
+        "median_foot_envelope_clearance_m": 0.21982365327164968,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.007017863738864816,
+        "maximum_absolute_hip_roll_degrees": 6.627618572748826
+      },
+      "tracking": {
+        "ankle_rmse_m": 0.008817867309272314,
+        "ankle_error_p95_m": 0.015091521908211163,
+        "root_xy_error_max_m": 0.02145183678238407,
+        "source_yaw_change_deg": -5.268986481939033,
+        "robot_yaw_change_deg": -5.881594778705236,
+        "root_pitch_median_deg": -0.7729470372890158,
+        "chest_pitch_median_deg": 1.4707066655039718,
+        "source_minimum_signed_lateral_ankle_gap_m": 0.16201816669862545,
+        "robot_minimum_signed_lateral_ankle_gap_m": 0.272396216371544,
+        "maximum_arm_step_deg": 1.731567325992654,
+        "maximum_wrist_change_in_frame_displacement_m": 0.005810466102798271
+      },
+      "ground_offset_m": 0.012143132990682077,
+      "motion_sha256": "a67b1805a8856441a8e149470d9d34e81b02cdfd38759c45ce24cfdad128c81f",
+      "active_dof": 23,
+      "display_dof": 31,
+      "title": "后退 · 四步"
+    },
+    {
+      "signature": {
+        "robot23": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+        "robot31": "e3390d13f98c2811add2d1dbc6a69615527254ed242113fab3098bf1d39d7ce2",
+        "guard_model": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+        "safety_code": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+        "ik_config": "19c5ea64f12fc6c082698229e60b4dea2c6009d61cdc78fec9596dec9d50431f",
+        "calibration": "4dfa19b37aede66028651e79c1903e6f70221b0da9d5d9f7d75cbb5bd32c03ef",
+        "profile": "hdm05_v2",
+        "source_sha256": "d72f23422b1bb800b0c57308e7fc8418f15fcea4acae887e6542f0cad273aac6"
+      },
+      "source_path": "/home/rx01204/codeme/gmr/dataset/HDM05/bvh/walk_turn/walkLeftCircle6StepsRstart/HDM_bk_walkLeftCircle6StepsRstart_005_120.bvh",
+      "key": "HDM_bk_walkLeftCircle6StepsRstart_005_120",
+      "dataset": "HDM05",
+      "group": "walk_turn",
+      "motion_class": "walkLeftCircle6StepsRstart",
+      "actor": "bk",
+      "source_frames": 557,
+      "source_fps": 120,
+      "frames": 186,
+      "fps": 40.0,
+      "duration_s": 4.625,
+      "checks": {
+        "joint_limit_violation_rad": 0.0,
+        "lowest_foot_collision_z_m": 0.006999551995066941,
+        "median_lowest_foot_collision_z_m": 0.007534639866483924,
+        "waist_roll_range_degrees": [
+          -7.323157841651136,
+          5.86000855760587
+        ],
+        "max_joint_step_rad": 0.20000000000000007
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.09485936030658479,
+        "median_foot_envelope_clearance_m": 0.18546632312038946,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.0069857308827208815,
+        "maximum_absolute_hip_roll_degrees": 17.451656154870047
+      },
+      "tracking": {
+        "ankle_rmse_m": 0.00900047259885623,
+        "ankle_error_p95_m": 0.015358233557806328,
+        "root_xy_error_max_m": 0.030321215940961987,
+        "source_yaw_change_deg": 187.4127881653417,
+        "robot_yaw_change_deg": 187.6724711920202,
+        "root_pitch_median_deg": -1.6231651996711487,
+        "chest_pitch_median_deg": 2.0091915660378685,
+        "source_minimum_signed_lateral_ankle_gap_m": 0.06412230982154415,
+        "robot_minimum_signed_lateral_ankle_gap_m": 0.18361887634232865,
+        "maximum_arm_step_deg": 2.4243211751278815,
+        "maximum_wrist_change_in_frame_displacement_m": 0.014006523988019727
+      },
+      "ground_offset_m": 0.00469287423681406,
+      "motion_sha256": "353d62bf1c0e8100afc7d2d513c75feeadc011f92f710ff731a1eeda1f9b0c53",
+      "active_dof": 23,
+      "display_dof": 31,
+      "title": "向左弧线走 · 六步"
+    },
+    {
+      "signature": {
+        "robot23": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+        "robot31": "e3390d13f98c2811add2d1dbc6a69615527254ed242113fab3098bf1d39d7ce2",
+        "guard_model": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+        "safety_code": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+        "ik_config": "19c5ea64f12fc6c082698229e60b4dea2c6009d61cdc78fec9596dec9d50431f",
+        "calibration": "4dfa19b37aede66028651e79c1903e6f70221b0da9d5d9f7d75cbb5bd32c03ef",
+        "profile": "hdm05_v2",
+        "source_sha256": "cf1dbd567409a715d727dd1016fbce82e230d18fd2e36a50f1ee3fd34d3802a1"
+      },
+      "source_path": "/home/rx01204/codeme/gmr/dataset/HDM05/bvh/walk_turn/walkRightCircle6StepsRstart/HDM_bk_walkRightCircle6StepsRstart_001_120.bvh",
+      "key": "HDM_bk_walkRightCircle6StepsRstart_001_120",
+      "dataset": "HDM05",
+      "group": "walk_turn",
+      "motion_class": "walkRightCircle6StepsRstart",
+      "actor": "bk",
+      "source_frames": 542,
+      "source_fps": 120,
+      "frames": 181,
+      "fps": 40.0,
+      "duration_s": 4.5,
+      "checks": {
+        "joint_limit_violation_rad": 2.84587383863835e-18,
+        "lowest_foot_collision_z_m": 0.007000000335771094,
+        "median_lowest_foot_collision_z_m": 0.007886931010401124,
+        "waist_roll_range_degrees": [
+          -10.091454683510868,
+          4.938385909017121
+        ],
+        "max_joint_step_rad": 0.20000000000000007
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.11632106372921014,
+        "median_foot_envelope_clearance_m": 0.22445518855244886,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.007000000335771094,
+        "maximum_absolute_hip_roll_degrees": 17.544777665057097
+      },
+      "tracking": {
+        "ankle_rmse_m": 0.009870161522783626,
+        "ankle_error_p95_m": 0.01736410113299474,
+        "root_xy_error_max_m": 0.02977341477791762,
+        "source_yaw_change_deg": -182.5916002979797,
+        "robot_yaw_change_deg": -182.60307656713059,
+        "root_pitch_median_deg": 0.1286683907497474,
+        "chest_pitch_median_deg": 3.800854015317346,
+        "source_minimum_signed_lateral_ankle_gap_m": 0.12143088949216947,
+        "robot_minimum_signed_lateral_ankle_gap_m": 0.23326340711659038,
+        "maximum_arm_step_deg": 3.4700569155332617,
+        "maximum_wrist_change_in_frame_displacement_m": 0.027745925211550247
+      },
+      "ground_offset_m": -0.11133041860395292,
+      "motion_sha256": "4b003797d3effb63dd26d54b79bb0d2f2e3ba82fc1135bbf8b312d01cbad4b60",
+      "active_dof": 23,
+      "display_dof": 31,
+      "title": "向右弧线走 · 六步"
+    },
+    {
+      "signature": {
+        "robot23": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+        "robot31": "e3390d13f98c2811add2d1dbc6a69615527254ed242113fab3098bf1d39d7ce2",
+        "guard_model": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+        "safety_code": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+        "ik_config": "19c5ea64f12fc6c082698229e60b4dea2c6009d61cdc78fec9596dec9d50431f",
+        "calibration": "4dfa19b37aede66028651e79c1903e6f70221b0da9d5d9f7d75cbb5bd32c03ef",
+        "profile": "hdm05_v2",
+        "source_sha256": "84e5f19b1da71f80b04f09763330df014c36682405f84f4c533faf0508559e90"
+      },
+      "source_path": "/home/rx01204/codeme/gmr/dataset/HDM05/bvh/turn_in_place/turnLeft/HDM_bk_turnLeft_003_120.bvh",
+      "key": "HDM_bk_turnLeft_003_120",
+      "dataset": "HDM05",
+      "group": "turn_in_place",
+      "motion_class": "turnLeft",
+      "actor": "bk",
+      "source_frames": 267,
+      "source_fps": 120,
+      "frames": 89,
+      "fps": 40.0,
+      "duration_s": 2.2,
+      "checks": {
+        "joint_limit_violation_rad": 0.0,
+        "lowest_foot_collision_z_m": 0.0069931398861570356,
+        "median_lowest_foot_collision_z_m": 0.0070388778550752595,
+        "waist_roll_range_degrees": [
+          -9.997952558792857,
+          7.188053046703681
+        ],
+        "max_joint_step_rad": 0.11069593548507917
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.025286626362436934,
+        "median_foot_envelope_clearance_m": 0.09115645139914352,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.006943392556667018,
+        "maximum_absolute_hip_roll_degrees": 11.75905372566069
+      },
+      "tracking": {
+        "ankle_rmse_m": 0.01570547216895422,
+        "ankle_error_p95_m": 0.027898132419608795,
+        "root_xy_error_max_m": 0.014097745686775022,
+        "source_yaw_change_deg": 177.38051594214585,
+        "robot_yaw_change_deg": 177.63942369581216,
+        "root_pitch_median_deg": 3.937915660185022,
+        "chest_pitch_median_deg": 3.7067519428681592,
+        "source_minimum_signed_lateral_ankle_gap_m": 0.09450302964964497,
+        "robot_minimum_signed_lateral_ankle_gap_m": 0.11266860017525446,
+        "maximum_arm_step_deg": 1.4575978555384728,
+        "maximum_wrist_change_in_frame_displacement_m": 0.007212947078812343
+      },
+      "ground_offset_m": 0.012354236248066584,
+      "motion_sha256": "d6973f5d3ad71cf4deba20f70d8bd4e5691d5d80489820a39721f093ff2b5c80",
+      "active_dof": 23,
+      "display_dof": 31,
+      "title": "原地左转"
+    },
+    {
+      "signature": {
+        "robot23": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+        "robot31": "e3390d13f98c2811add2d1dbc6a69615527254ed242113fab3098bf1d39d7ce2",
+        "guard_model": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+        "safety_code": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+        "ik_config": "19c5ea64f12fc6c082698229e60b4dea2c6009d61cdc78fec9596dec9d50431f",
+        "calibration": "4dfa19b37aede66028651e79c1903e6f70221b0da9d5d9f7d75cbb5bd32c03ef",
+        "profile": "hdm05_v2",
+        "source_sha256": "0f22e7cf7fd28a84d12749bcf781db22066b240fefe9052ca93468a45dc71378"
+      },
+      "source_path": "/home/rx01204/codeme/gmr/dataset/HDM05/bvh/turn_in_place/turnRight/HDM_bk_turnRight_016_120.bvh",
+      "key": "HDM_bk_turnRight_016_120",
+      "dataset": "HDM05",
+      "group": "turn_in_place",
+      "motion_class": "turnRight",
+      "actor": "bk",
+      "source_frames": 241,
+      "source_fps": 120,
+      "frames": 81,
+      "fps": 40.0,
+      "duration_s": 2.0,
+      "checks": {
+        "joint_limit_violation_rad": 0.0,
+        "lowest_foot_collision_z_m": 0.007000013915369106,
+        "median_lowest_foot_collision_z_m": 0.023952141513750587,
+        "waist_roll_range_degrees": [
+          -5.413031297016497,
+          5.130060278260947
+        ],
+        "max_joint_step_rad": 0.10293269011473466
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.02528185752460451,
+        "median_foot_envelope_clearance_m": 0.16649508015775324,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.007000013915369106,
+        "maximum_absolute_hip_roll_degrees": 10.231536281184452
+      },
+      "tracking": {
+        "ankle_rmse_m": 0.010154344795764787,
+        "ankle_error_p95_m": 0.013721096721608445,
+        "root_xy_error_max_m": 0.010322497460794052,
+        "source_yaw_change_deg": -177.3366545965112,
+        "robot_yaw_change_deg": -177.18974641826097,
+        "root_pitch_median_deg": 1.2785091203019026,
+        "chest_pitch_median_deg": 5.236982122897185,
+        "source_minimum_signed_lateral_ankle_gap_m": 0.10160273174128727,
+        "robot_minimum_signed_lateral_ankle_gap_m": 0.1826699637561446,
+        "maximum_arm_step_deg": 1.0634890477231127,
+        "maximum_wrist_change_in_frame_displacement_m": 0.008768942655371958,
+        "maximum_root_step_m": 0.01244027241232403
+      },
+      "ground_offset_m": 0.030289636267396523,
+      "motion_sha256": "8ac1ffcf79581888500a7ed8defb210b3d7ffbff151934cdeffdb4bd4c389947",
+      "solve_direction": "forward_limited",
+      "reviewed": true,
+      "active_dof": 23,
+      "display_dof": 31,
+      "title": "原地右转"
+    },
+    {
+      "signature": {
+        "robot23": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+        "robot31": "e3390d13f98c2811add2d1dbc6a69615527254ed242113fab3098bf1d39d7ce2",
+        "guard_model": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+        "safety_code": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+        "ik_config": "19c5ea64f12fc6c082698229e60b4dea2c6009d61cdc78fec9596dec9d50431f",
+        "calibration": "4dfa19b37aede66028651e79c1903e6f70221b0da9d5d9f7d75cbb5bd32c03ef",
+        "profile": "hdm05_v2",
+        "source_sha256": "4af41181ced2715f647335a6ce88bdbe377edcd279359c1a6a867fad39af5103"
+      },
+      "source_path": "/home/rx01204/codeme/gmr/dataset/HDM05/bvh/side_non_cross_step/walkLeft3Steps/HDM_bk_walkLeft3Steps_004_120.bvh",
+      "key": "HDM_bk_walkLeft3Steps_004_120",
+      "dataset": "HDM05",
+      "group": "side_non_cross_step",
+      "motion_class": "walkLeft3Steps",
+      "actor": "bk",
+      "source_frames": 659,
+      "source_fps": 120,
+      "frames": 220,
+      "fps": 40.0,
+      "duration_s": 5.475,
+      "checks": {
+        "joint_limit_violation_rad": 0.0,
+        "lowest_foot_collision_z_m": 0.007000000026250973,
+        "median_lowest_foot_collision_z_m": 0.007137772959131469,
+        "waist_roll_range_degrees": [
+          -2.505601851663264,
+          8.005474711102083
+        ],
+        "max_joint_step_rad": 0.12061452196917732
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.11051140142615629,
+        "median_foot_envelope_clearance_m": 0.39626363280798177,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.007000000026250973,
+        "maximum_absolute_hip_roll_degrees": 30.24003826039509
+      },
+      "tracking": {
+        "ankle_rmse_m": 0.006058423684689327,
+        "ankle_error_p95_m": 0.009122842388426268,
+        "root_xy_error_max_m": 0.01412098922919177,
+        "source_yaw_change_deg": 15.165168161803315,
+        "robot_yaw_change_deg": 15.153726225454406,
+        "root_pitch_median_deg": -0.5323303418037801,
+        "chest_pitch_median_deg": 2.91783149503136,
+        "source_minimum_signed_lateral_ankle_gap_m": 0.10423347467888636,
+        "robot_minimum_signed_lateral_ankle_gap_m": 0.21752610963569338,
+        "maximum_arm_step_deg": 1.6906737905039775,
+        "maximum_wrist_change_in_frame_displacement_m": 0.007537713635780737
+      },
+      "ground_offset_m": -0.06113926403483861,
+      "motion_sha256": "e8a689eae5d503e5c67e66e7cd1f0e3d62b5d46cc6982e5139ec2da70080784c",
+      "active_dof": 23,
+      "display_dof": 31,
+      "title": "向左侧移 · 不交叉"
+    },
+    {
+      "signature": {
+        "robot23": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+        "robot31": "e3390d13f98c2811add2d1dbc6a69615527254ed242113fab3098bf1d39d7ce2",
+        "guard_model": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+        "safety_code": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+        "ik_config": "19c5ea64f12fc6c082698229e60b4dea2c6009d61cdc78fec9596dec9d50431f",
+        "calibration": "4dfa19b37aede66028651e79c1903e6f70221b0da9d5d9f7d75cbb5bd32c03ef",
+        "profile": "hdm05_v2",
+        "source_sha256": "bc7a789dd3e2ed7e622964f12093c25f75120be19d969a6a9b71bcda741fda84"
+      },
+      "source_path": "/home/rx01204/codeme/gmr/dataset/HDM05/bvh/side_cross_step/walkRightCrossFront3Steps/HDM_bk_walkRightCrossFront3Steps_005_120.bvh",
+      "key": "HDM_bk_walkRightCrossFront3Steps_005_120",
+      "dataset": "HDM05",
+      "group": "side_cross_step",
+      "motion_class": "walkRightCrossFront3Steps",
+      "actor": "bk",
+      "source_frames": 620,
+      "source_fps": 120,
+      "frames": 207,
+      "fps": 40.0,
+      "duration_s": 5.15,
+      "checks": {
+        "joint_limit_violation_rad": 0.0,
+        "lowest_foot_collision_z_m": 0.007000000261224659,
+        "median_lowest_foot_collision_z_m": 0.007063715224283569,
+        "waist_roll_range_degrees": [
+          -7.704404098674883,
+          9.198105539632765
+        ],
+        "max_joint_step_rad": 0.19726058660038592
+      },
+      "geometry_checks": {
+        "minimum_foot_envelope_clearance_m": 0.030726913255896507,
+        "median_foot_envelope_clearance_m": 0.09363340000067717,
+        "minimum_mesh_and_sole_floor_clearance_m": 0.007000000261224659,
+        "maximum_absolute_hip_roll_degrees": 21.09920068353389
+      },
+      "tracking": {
+        "ankle_rmse_m": 0.014700416763578115,
+        "ankle_error_p95_m": 0.02987085874903623,
+        "root_xy_error_max_m": 0.022517989193117007,
+        "source_yaw_change_deg": 1.985049135021003,
+        "robot_yaw_change_deg": 2.049368839456285,
+        "root_pitch_median_deg": 5.213056946520088,
+        "chest_pitch_median_deg": 7.12396344604105,
+        "source_minimum_signed_lateral_ankle_gap_m": -0.15916789931530123,
+        "robot_minimum_signed_lateral_ankle_gap_m": -0.12496889534665978,
+        "maximum_arm_step_deg": 2.8448810078872713,
+        "maximum_wrist_change_in_frame_displacement_m": 0.012179393012354411
+      },
+      "ground_offset_m": -0.04434996630067187,
+      "motion_sha256": "681733123204e5a7c77e9a4f71f814f8f036505c366af9f6f4eb7b6b01dc9ddf",
+      "active_dof": 23,
+      "display_dof": 31,
+      "title": "向右侧移 · 前交叉"
+    }
+  ],
+  "continuous_forward_recovery": {
+    "components": [
+      "bvh/forward/walk4StepsRstart/HDM_bk_walk4StepsRstart_006_120.bvh",
+      "bvh/forward/walk2StepsLstart/HDM_bk_walk2StepsLstart_012_120.bvh"
+    ],
+    "identical_overlap_frames": 78,
+    "native_fps": 120,
+    "recovered_source_frames": 470
+  },
+  "backup": "/home/rx01204/codeme/gmr/backups/viewer_before_hdm05_curated_20261209_171738"
+}

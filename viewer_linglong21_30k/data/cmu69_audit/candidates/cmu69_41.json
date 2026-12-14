@@ -1,0 +1,19 @@
+{
+  "key": "cmu69_41",
+  "kind": "heading_seed_only",
+  "experimental": true,
+  "installed_in_main_viewer": false,
+  "robot_rest_hip_span_cm": 26.008071803815596,
+  "human_hip_span_cm": 16.552937972767523,
+  "lateral_target_shift_per_leg_cm": 0.0,
+  "checks": {
+    "joint_limit_violation_rad": 2.717959321149599e-17,
+    "lowest_foot_collision_z_m": -0.04031742230455923,
+    "median_lowest_foot_collision_z_m": 0.008218659495080903,
+    "waist_roll_range_degrees": [
+      -9.740809898639373,
+      7.06927398519966
+    ],
+    "max_joint_step_rad": 0.20054693756606445
+  }
+}

@@ -1,0 +1,2329 @@
+[
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/shengli.bvh",
+    "sha256": "19fb216f9fc9158e5a6ba7de29cea3f1b04f15c481212c26749fc79b5049324e",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/shengli.bvh",
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/zhong_wanyao.bvh"
+    ],
+    "frames": 1105,
+    "fps": 40.0,
+    "duration_s": 27.62,
+    "travel_m": 5.58,
+    "speed_median": 0.15,
+    "foot_height_p99": 0.06,
+    "root_clearance_ratio": 0.56,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      2,
+      0
+    ],
+    "walking_fraction": 0.69,
+    "walking_runs": [
+      [
+        196,
+        339,
+        3.58
+      ],
+      [
+        385,
+        859,
+        11.85
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-004.bvh",
+    "sha256": "b986e3c7867a5ca5498fcbadcec30e662d40384003e89a2bebd0834515f06838",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-004.bvh"
+    ],
+    "frames": 995,
+    "fps": 40.0,
+    "duration_s": 24.88,
+    "travel_m": 4.24,
+    "speed_median": 0.1,
+    "foot_height_p99": 0.54,
+    "root_clearance_ratio": 0.55,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      3,
+      2
+    ],
+    "walking_fraction": 0.3,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/da.bvh",
+    "sha256": "8de43e9936d0d2b8c9b1c45d66fd628f045045249dedcdb2ab0cbccd25acf3c0",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/da.bvh",
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/shengli2.bvh"
+    ],
+    "frames": 1146,
+    "fps": 40.0,
+    "duration_s": 28.65,
+    "travel_m": 4.87,
+    "speed_median": 0.11,
+    "foot_height_p99": 0.08,
+    "root_clearance_ratio": 0.53,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      2,
+      0
+    ],
+    "walking_fraction": 0.36,
+    "walking_runs": [
+      [
+        261,
+        462,
+        5.03
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/3.bvh",
+    "sha256": "ca926fd2f9490d0cf8cb048c0a22bbf211f3ec208ba8a29d2112b8645f192063",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/3.bvh"
+    ],
+    "frames": 2797,
+    "fps": 40.0,
+    "duration_s": 69.92,
+    "travel_m": 7.46,
+    "speed_median": 0.07,
+    "foot_height_p99": 0.02,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      0,
+      0
+    ],
+    "walking_fraction": 0.29,
+    "walking_runs": [
+      [
+        1203,
+        1374,
+        4.28
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/xiao.bvh",
+    "sha256": "aa4b5769966152287628c326c5975cf54dd5d0f16d179d9cd77145be62b6ff08",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/xiao.bvh"
+    ],
+    "frames": 1102,
+    "fps": 40.0,
+    "duration_s": 27.55,
+    "travel_m": 7.23,
+    "speed_median": 0.24,
+    "foot_height_p99": 0.04,
+    "root_clearance_ratio": 0.56,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      2,
+      0
+    ],
+    "walking_fraction": 0.75,
+    "walking_runs": [
+      [
+        162,
+        911,
+        18.73
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-007.bvh",
+    "sha256": "3449169fa515e34f214d9e839b209b578738eeb69eb5e60465a053a0c872f0e8",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-007.bvh"
+    ],
+    "frames": 1151,
+    "fps": 40.0,
+    "duration_s": 28.78,
+    "travel_m": 5.93,
+    "speed_median": 0.12,
+    "foot_height_p99": 0.13,
+    "root_clearance_ratio": 0.55,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      6,
+      1
+    ],
+    "walking_fraction": 0.48,
+    "walking_runs": [
+      [
+        592,
+        876,
+        7.1
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-002.bvh",
+    "sha256": "b03e0a0cedd74cc199963634ea97bf055debf570d1fdd0a1c7a5608ed6eee870",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-002.bvh"
+    ],
+    "frames": 1212,
+    "fps": 40.0,
+    "duration_s": 30.3,
+    "travel_m": 5.71,
+    "speed_median": 0.1,
+    "foot_height_p99": 0.17,
+    "root_clearance_ratio": 0.5,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      4,
+      1
+    ],
+    "walking_fraction": 0.17,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/zhong.bvh",
+    "sha256": "cad3e067c1d1f130ca95b94c4cd8d81c2b21f81c65a7edcccdc94b6851434b25",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/shengli3.bvh",
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/zhong.bvh"
+    ],
+    "frames": 1220,
+    "fps": 40.0,
+    "duration_s": 30.5,
+    "travel_m": 5.89,
+    "speed_median": 0.15,
+    "foot_height_p99": 0.12,
+    "root_clearance_ratio": 0.55,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      2,
+      0
+    ],
+    "walking_fraction": 0.66,
+    "walking_runs": [
+      [
+        212,
+        776,
+        14.1
+      ],
+      [
+        788,
+        966,
+        4.45
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-009.bvh",
+    "sha256": "121e01bcd70fa87557a8cb0714ad0b7632aca01914414d1264f5414396bcbbd7",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-009.bvh"
+    ],
+    "frames": 905,
+    "fps": 40.0,
+    "duration_s": 22.62,
+    "travel_m": 5.27,
+    "speed_median": 0.1,
+    "foot_height_p99": 0.12,
+    "root_clearance_ratio": 0.54,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      4,
+      2
+    ],
+    "walking_fraction": 0.42,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-003.bvh",
+    "sha256": "2b76cc940d07dbea0a98b715840e8db45b5c7d34118c8df947fd0734be8b0cab",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-003.bvh"
+    ],
+    "frames": 1037,
+    "fps": 40.0,
+    "duration_s": 25.93,
+    "travel_m": 5.15,
+    "speed_median": 0.11,
+    "foot_height_p99": 0.58,
+    "root_clearance_ratio": 0.54,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      3,
+      2
+    ],
+    "walking_fraction": 0.26,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-006.bvh",
+    "sha256": "769efb18f9d2223c4e491c3a0c3582fadc56f1b2a2e5e316b033be40d227ad4e",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-006.bvh"
+    ],
+    "frames": 1010,
+    "fps": 40.0,
+    "duration_s": 25.25,
+    "travel_m": 3.7,
+    "speed_median": 0.09,
+    "foot_height_p99": 0.13,
+    "root_clearance_ratio": 0.55,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      2,
+      1
+    ],
+    "walking_fraction": 0.32,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/2.bvh",
+    "sha256": "82a32ca719bc4bcf0c4b00347a24d01681fcea49beac0a2f6207a1c2a3a8c36f",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/2.bvh"
+    ],
+    "frames": 1081,
+    "fps": 40.0,
+    "duration_s": 27.03,
+    "travel_m": 6.12,
+    "speed_median": 0.21,
+    "foot_height_p99": 0.01,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      0,
+      0
+    ],
+    "walking_fraction": 0.71,
+    "walking_runs": [
+      [
+        139,
+        905,
+        19.15
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-008.bvh",
+    "sha256": "3d7e283ca94a706c6fb23a5011c3b49b06e7eb72d4e66930af02f99d1540fbcc",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-008.bvh"
+    ],
+    "frames": 1268,
+    "fps": 40.0,
+    "duration_s": 31.7,
+    "travel_m": 10.64,
+    "speed_median": 0.22,
+    "foot_height_p99": 0.32,
+    "root_clearance_ratio": 0.54,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      14,
+      12
+    ],
+    "walking_fraction": 0.63,
+    "walking_runs": [
+      [
+        253,
+        482,
+        5.72
+      ],
+      [
+        821,
+        1014,
+        4.82
+      ],
+      [
+        1141,
+        1268,
+        3.18
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-005.bvh",
+    "sha256": "6395b0701f2296d2533be44d298cc4d185aef31ee8c7117297bb6d02ca377cfe",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-005.bvh"
+    ],
+    "frames": 1346,
+    "fps": 40.0,
+    "duration_s": 33.65,
+    "travel_m": 4.95,
+    "speed_median": 0.07,
+    "foot_height_p99": 0.11,
+    "root_clearance_ratio": 0.54,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      4,
+      2
+    ],
+    "walking_fraction": 0.29,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/1.bvh",
+    "sha256": "ef85fd628e93e1d064057510ae45489e91c146e809eaf21e126b8ac15f3f4433",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/1.bvh"
+    ],
+    "frames": 967,
+    "fps": 40.0,
+    "duration_s": 24.18,
+    "travel_m": 4.46,
+    "speed_median": 0.09,
+    "foot_height_p99": 0.01,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      0,
+      0
+    ],
+    "walking_fraction": 0.44,
+    "walking_runs": [
+      [
+        350,
+        704,
+        8.85
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-010.bvh",
+    "sha256": "22c331a66ab247b2ad932cb63c08de6d1abbece8845019def85b4cc43928bcc0",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/NewSession-010.bvh"
+    ],
+    "frames": 918,
+    "fps": 40.0,
+    "duration_s": 22.95,
+    "travel_m": 3.28,
+    "speed_median": 0.04,
+    "foot_height_p99": 0.08,
+    "root_clearance_ratio": 0.55,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      1,
+      0
+    ],
+    "walking_fraction": 0.25,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/old/NewSession-049.bvh",
+    "sha256": "9da721ffdd7435b33d4f670aae81dc2555b123780b9cc44f245b8f148dbddc28",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu/old/NewSession-049.bvh"
+    ],
+    "frames": 939,
+    "fps": 40.0,
+    "duration_s": 23.48,
+    "travel_m": 8.37,
+    "speed_median": 0.29,
+    "foot_height_p99": 0.36,
+    "root_clearance_ratio": 0.5,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      5,
+      6
+    ],
+    "walking_fraction": 0.59,
+    "walking_runs": [
+      [
+        223,
+        442,
+        5.48
+      ],
+      [
+        517,
+        669,
+        3.8
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/run_xsens/run_fast.bvh",
+    "sha256": "02c353567ae22f7567dd9392d79df31763c8cc3523fbbcddc0fb102942ca339f",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/run_xsens/run_fast.bvh",
+      "/home/rx01204/codeme/gmr/dataset/run_xsens/run_fast.bvh"
+    ],
+    "frames": 4640,
+    "fps": 239.98080153587713,
+    "duration_s": 19.33,
+    "travel_m": 45.3,
+    "speed_median": 1.82,
+    "foot_height_p99": 0.56,
+    "root_clearance_ratio": 0.58,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      18,
+      20
+    ],
+    "walking_fraction": 0.23,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/run_xsens/run_to_the_left.bvh",
+    "sha256": "603dd3d2744367e3e64dcf787532f6c4e30cd853d4177e8966f1b479d12861be",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/run_xsens/run_to_the_left.bvh",
+      "/home/rx01204/codeme/gmr/dataset/run_xsens/run_to_the_left.bvh"
+    ],
+    "frames": 4370,
+    "fps": 239.98080153587713,
+    "duration_s": 18.21,
+    "travel_m": 37.67,
+    "speed_median": 2.88,
+    "foot_height_p99": 0.4,
+    "root_clearance_ratio": 0.58,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      18,
+      18
+    ],
+    "walking_fraction": 0.17,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/run_xsens/run_to_the_right.bvh",
+    "sha256": "95d100b3c41855dd63161fdfb1a15d2e4c66d98be6a7a518b0679b1d2acd9e0c",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/run_xsens/run_to_the_right.bvh",
+      "/home/rx01204/codeme/gmr/dataset/run_xsens/run_to_the_right.bvh"
+    ],
+    "frames": 4257,
+    "fps": 239.98080153587713,
+    "duration_s": 17.74,
+    "travel_m": 37.78,
+    "speed_median": 2.86,
+    "foot_height_p99": 0.39,
+    "root_clearance_ratio": 0.58,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      18,
+      18
+    ],
+    "walking_fraction": 0.19,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/run_xsens/run_speed​_up.bvh",
+    "sha256": "56c754da2de0ab0a7a46313626bcd014629a647f623e93458abadbd144593c1b",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/run_xsens/run_speed​_up.bvh",
+      "/home/rx01204/codeme/gmr/dataset/run_xsens/run_speed​_up.bvh"
+    ],
+    "frames": 5133,
+    "fps": 239.98080153587713,
+    "duration_s": 21.39,
+    "travel_m": 45.46,
+    "speed_median": 1.82,
+    "foot_height_p99": 0.51,
+    "root_clearance_ratio": 0.58,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      19,
+      22
+    ],
+    "walking_fraction": 0.29,
+    "walking_runs": [
+      [
+        2268,
+        3126,
+        3.58
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/run_xsens/run_slowly.bvh",
+    "sha256": "1186f09881087477055fff96e53e33e9ce77830147a54a1a0af10fdcab875138",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/run_xsens/run_slowly.bvh",
+      "/home/rx01204/codeme/gmr/dataset/run_xsens/run_slowly.bvh"
+    ],
+    "frames": 4529,
+    "fps": 239.98080153587713,
+    "duration_s": 18.87,
+    "travel_m": 43.28,
+    "speed_median": 2.83,
+    "foot_height_p99": 0.52,
+    "root_clearance_ratio": 0.58,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      18,
+      18
+    ],
+    "walking_fraction": 0.27,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-001bao.bvh",
+    "sha256": "babeb22483d1e59ebd79007c050c5386319367839adb35366f5414d77edf852a",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/yuhanbvh/NewSession-001bao.bvh",
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-001bao.bvh"
+    ],
+    "frames": 7099,
+    "fps": 59.998800023999515,
+    "duration_s": 118.32,
+    "travel_m": 50.87,
+    "speed_median": 0.29,
+    "foot_height_p99": 0.17,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      85,
+      83
+    ],
+    "walking_fraction": 0.78,
+    "walking_runs": [
+      [
+        172,
+        680,
+        8.47
+      ],
+      [
+        785,
+        1463,
+        11.3
+      ],
+      [
+        1485,
+        1899,
+        6.9
+      ],
+      [
+        1948,
+        2801,
+        14.22
+      ],
+      [
+        2879,
+        3556,
+        11.28
+      ],
+      [
+        4844,
+        5053,
+        3.48
+      ],
+      [
+        5461,
+        5914,
+        7.55
+      ],
+      [
+        6036,
+        6439,
+        6.72
+      ],
+      [
+        6497,
+        7003,
+        8.43
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-003bao(candel).bvh",
+    "sha256": "b348114c67fc1c4673f7c346a7a9f77e2607de5a55c8ac3ab3533a1df5185fcb",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/yuhanbvh/NewSession-003bao(candel).bvh",
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-003bao(candel).bvh"
+    ],
+    "frames": 2381,
+    "fps": 59.998800023999515,
+    "duration_s": 39.68,
+    "travel_m": 57.25,
+    "speed_median": 1.24,
+    "foot_height_p99": 0.3,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      36,
+      36
+    ],
+    "walking_fraction": 0.86,
+    "walking_runs": [
+      [
+        94,
+        1266,
+        19.53
+      ],
+      [
+        1380,
+        1583,
+        3.38
+      ],
+      [
+        1665,
+        2330,
+        11.08
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-007bao.bvh",
+    "sha256": "1eca0c77d4b5ecb87a189c9eb91c6418adad27520030952e9ce340f866d699f8",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/yuhanbvh/NewSession-007bao.bvh",
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-007bao.bvh"
+    ],
+    "frames": 6692,
+    "fps": 59.998800023999515,
+    "duration_s": 111.54,
+    "travel_m": 70.92,
+    "speed_median": 0.45,
+    "foot_height_p99": 0.18,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      90,
+      88
+    ],
+    "walking_fraction": 0.88,
+    "walking_runs": [
+      [
+        94,
+        1498,
+        23.4
+      ],
+      [
+        1531,
+        2307,
+        12.93
+      ],
+      [
+        2335,
+        3333,
+        16.63
+      ],
+      [
+        3411,
+        4582,
+        19.52
+      ],
+      [
+        5070,
+        5340,
+        4.5
+      ],
+      [
+        5421,
+        5657,
+        3.93
+      ],
+      [
+        6048,
+        6341,
+        4.88
+      ],
+      [
+        6352,
+        6640,
+        4.8
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-010bao.bvh",
+    "sha256": "aa4a3285d4617e6cb81644e21b1a723ddeca3ffd89c144915a974c763b8ef357",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/yuhanbvh/NewSession-010bao.bvh",
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-010bao.bvh"
+    ],
+    "frames": 4598,
+    "fps": 59.998800023999515,
+    "duration_s": 76.63,
+    "travel_m": 128.32,
+    "speed_median": 1.36,
+    "foot_height_p99": 0.38,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      73,
+      74
+    ],
+    "walking_fraction": 0.69,
+    "walking_runs": [
+      [
+        120,
+        525,
+        6.75
+      ],
+      [
+        704,
+        945,
+        4.02
+      ],
+      [
+        2667,
+        4480,
+        30.22
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-002bao(candel).bvh",
+    "sha256": "61653f885f01e9a31d26cec005b96896f7e2d8fd30bb17ebcf22c78857aef8f9",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/yuhanbvh/NewSession-002bao(candel).bvh",
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-002bao(candel).bvh"
+    ],
+    "frames": 3498,
+    "fps": 59.998800023999515,
+    "duration_s": 58.3,
+    "travel_m": 105.11,
+    "speed_median": 1.45,
+    "foot_height_p99": 0.44,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      59,
+      55
+    ],
+    "walking_fraction": 0.59,
+    "walking_runs": [
+      [
+        107,
+        533,
+        7.1
+      ],
+      [
+        552,
+        1129,
+        9.62
+      ],
+      [
+        1264,
+        1478,
+        3.57
+      ],
+      [
+        1629,
+        1837,
+        3.47
+      ],
+      [
+        2261,
+        2444,
+        3.05
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-008bao.bvh",
+    "sha256": "6c831102913cf7b3100966063c998666e378a0ba71d9683efd1bb5a8412a76fe",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/yuhanbvh/NewSession-008bao.bvh",
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-008bao.bvh"
+    ],
+    "frames": 2982,
+    "fps": 59.998800023999515,
+    "duration_s": 49.7,
+    "travel_m": 79.01,
+    "speed_median": 1.51,
+    "foot_height_p99": 0.46,
+    "root_clearance_ratio": 0.58,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      42,
+      42
+    ],
+    "walking_fraction": 0.49,
+    "walking_runs": [
+      [
+        86,
+        460,
+        6.23
+      ],
+      [
+        471,
+        843,
+        6.2
+      ],
+      [
+        1160,
+        1347,
+        3.12
+      ],
+      [
+        2145,
+        2329,
+        3.07
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-004bao.bvh",
+    "sha256": "94c88331443f2e34a9c1ee78a7981eaa0814dd01133ed7ebd6ae2b57ba603021",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/yuhanbvh/NewSession-004bao.bvh",
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-004bao.bvh"
+    ],
+    "frames": 6312,
+    "fps": 59.998800023999515,
+    "duration_s": 105.2,
+    "travel_m": 50.62,
+    "speed_median": 0.33,
+    "foot_height_p99": 0.17,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      81,
+      76
+    ],
+    "walking_fraction": 0.79,
+    "walking_runs": [
+      [
+        191,
+        1107,
+        15.27
+      ],
+      [
+        1202,
+        2120,
+        15.3
+      ],
+      [
+        2196,
+        2587,
+        6.52
+      ],
+      [
+        2639,
+        4140,
+        25.02
+      ],
+      [
+        5583,
+        5900,
+        5.28
+      ],
+      [
+        5979,
+        6216,
+        3.95
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-005bao(candel).bvh",
+    "sha256": "93e93a5e118034958afe31b6bfafce36717f0a0325f6795c392056e8c283de44",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/yuhanbvh/NewSession-005bao(candel).bvh",
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-005bao(candel).bvh"
+    ],
+    "frames": 2726,
+    "fps": 59.998800023999515,
+    "duration_s": 45.43,
+    "travel_m": 68.81,
+    "speed_median": 1.38,
+    "foot_height_p99": 0.41,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      43,
+      41
+    ],
+    "walking_fraction": 0.63,
+    "walking_runs": [
+      [
+        98,
+        1034,
+        15.6
+      ],
+      [
+        1408,
+        1594,
+        3.1
+      ],
+      [
+        1745,
+        1953,
+        3.47
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-006bao(candel).bvh",
+    "sha256": "b36a9fcfe7a5b64d19aac488061fe489bb977e8a550980c982475b3b4a9e002e",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/yuhanbvh/NewSession-006bao(candel).bvh",
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-006bao(candel).bvh"
+    ],
+    "frames": 2747,
+    "fps": 59.998800023999515,
+    "duration_s": 45.78,
+    "travel_m": 65.24,
+    "speed_median": 1.31,
+    "foot_height_p99": 0.36,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      43,
+      43
+    ],
+    "walking_fraction": 0.81,
+    "walking_runs": [
+      [
+        110,
+        2027,
+        31.95
+      ],
+      [
+        2390,
+        2583,
+        3.22
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-086walk1.bvh",
+    "sha256": "845d237046c8481eece380d2bf5c55292fc7fa05e65319b274b1fc5af2d21775",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-086walk1.bvh"
+    ],
+    "frames": 798,
+    "fps": 40.0,
+    "duration_s": 19.95,
+    "travel_m": 14.64,
+    "speed_median": 0.86,
+    "foot_height_p99": 0.19,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      16,
+      16
+    ],
+    "walking_fraction": 0.95,
+    "walking_runs": [
+      [
+        31,
+        788,
+        18.92
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-088leftright1.bvh",
+    "sha256": "e1e70fe19053474d68509f8a3075ae1f092b092a970b588b1f010f4704b9e26b",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-088leftright1.bvh"
+    ],
+    "frames": 778,
+    "fps": 40.0,
+    "duration_s": 19.45,
+    "travel_m": 10.18,
+    "speed_median": 0.41,
+    "foot_height_p99": 0.06,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      16,
+      18
+    ],
+    "walking_fraction": 0.95,
+    "walking_runs": [
+      [
+        13,
+        749,
+        18.4
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-091turn.bvh",
+    "sha256": "5db66fe9dd6c81f63fdc0d5b3dda9c75c0afc9af946b9a06d34db0b0a92ac3be",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-091turn.bvh"
+    ],
+    "frames": 1415,
+    "fps": 40.0,
+    "duration_s": 35.38,
+    "travel_m": 20.1,
+    "speed_median": 0.57,
+    "foot_height_p99": 0.19,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      29,
+      30
+    ],
+    "walking_fraction": 0.89,
+    "walking_runs": [
+      [
+        10,
+        828,
+        20.45
+      ],
+      [
+        868,
+        1224,
+        8.9
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-087walk2.bvh",
+    "sha256": "32341b4ea46724cd1881e7122d5045802fc29ca8f3874e55231e7b828b22babf",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-087walk2.bvh"
+    ],
+    "frames": 1278,
+    "fps": 40.0,
+    "duration_s": 31.95,
+    "travel_m": 25.9,
+    "speed_median": 0.84,
+    "foot_height_p99": 0.2,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      28,
+      29
+    ],
+    "walking_fraction": 0.98,
+    "walking_runs": [
+      [
+        0,
+        1254,
+        31.35
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-085stand.bvh",
+    "sha256": "c82b451056b9c8fdaf3ed275bd65adfe9789e785dfd5d0abe2df3a49f4c13a4a",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-085stand.bvh"
+    ],
+    "frames": 293,
+    "fps": 40.0,
+    "duration_s": 7.33,
+    "travel_m": 0.17,
+    "speed_median": 0.0,
+    "foot_height_p99": 0.0,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      0,
+      0
+    ],
+    "walking_fraction": 0.01,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-086walk1_lafan.bvh",
+    "sha256": "549337d6eea5f4f055dc29bb4c149f0fe9cc84b8a1eb18710a059de745347ef1",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-086walk1_lafan.bvh"
+    ],
+    "frames": 798,
+    "fps": 40.0,
+    "duration_s": 19.95,
+    "travel_m": 14.64,
+    "speed_median": 0.86,
+    "foot_height_p99": 0.19,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      16,
+      16
+    ],
+    "walking_fraction": 0.95,
+    "walking_runs": [
+      [
+        31,
+        788,
+        18.92
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-089leftright2.bvh",
+    "sha256": "681430a46ae0465089cb98f5f99e2cee64055f2ef27b32389f2e1e9e55b3d02f",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/20260708/NewSession-089leftright2.bvh"
+    ],
+    "frames": 868,
+    "fps": 40.0,
+    "duration_s": 21.7,
+    "travel_m": 10.29,
+    "speed_median": 0.35,
+    "foot_height_p99": 0.06,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      17,
+      18
+    ],
+    "walking_fraction": 0.92,
+    "walking_runs": [
+      [
+        17,
+        437,
+        10.5
+      ],
+      [
+        447,
+        828,
+        9.52
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/shengli.bvh",
+    "sha256": "7e6cd7460e7074c9e1a184a4bbb71228cb54aeca7e123c48d79731ec419085f2",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/shengli.bvh"
+    ],
+    "frames": 1105,
+    "fps": 40.0,
+    "duration_s": 27.62,
+    "travel_m": 5.58,
+    "speed_median": 0.15,
+    "foot_height_p99": 0.06,
+    "root_clearance_ratio": 0.56,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      2,
+      0
+    ],
+    "walking_fraction": 0.69,
+    "walking_runs": [
+      [
+        196,
+        339,
+        3.58
+      ],
+      [
+        385,
+        859,
+        11.85
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/da.bvh",
+    "sha256": "0a4106fd6cdcf3e9642fff6212702b11cf75ac6259ef3faa6138b675b7944d1d",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/da.bvh",
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/shengli2.bvh"
+    ],
+    "frames": 1146,
+    "fps": 40.0,
+    "duration_s": 28.65,
+    "travel_m": 4.87,
+    "speed_median": 0.11,
+    "foot_height_p99": 0.08,
+    "root_clearance_ratio": 0.53,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      2,
+      0
+    ],
+    "walking_fraction": 0.36,
+    "walking_runs": [
+      [
+        261,
+        462,
+        5.03
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-010_hiproll035.bvh",
+    "sha256": "04df5dd0afc2b084f6c60f8043a76429311d08ee1750174fe3f44afd9cc5bb48",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-010_hiproll035.bvh"
+    ],
+    "frames": 918,
+    "fps": 40.0,
+    "duration_s": 22.95,
+    "travel_m": 3.28,
+    "speed_median": 0.04,
+    "foot_height_p99": 0.07,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      4,
+      3
+    ],
+    "walking_fraction": 0.25,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/3.bvh",
+    "sha256": "b7d17d7aa1944d21a47efedf4db000879236e1b8e83c094396d47ecb22cff0d7",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/3.bvh"
+    ],
+    "frames": 2797,
+    "fps": 40.0,
+    "duration_s": 69.92,
+    "travel_m": 7.46,
+    "speed_median": 0.07,
+    "foot_height_p99": 0.02,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      0,
+      0
+    ],
+    "walking_fraction": 0.29,
+    "walking_runs": [
+      [
+        1203,
+        1374,
+        4.28
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/xiao.bvh",
+    "sha256": "2f1b5ea02542885be1b7398dec35cfd33bf3312261bf78bf56c5c53c4b220fc0",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/xiao.bvh",
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/shengli3.bvh"
+    ],
+    "frames": 1102,
+    "fps": 40.0,
+    "duration_s": 27.55,
+    "travel_m": 7.23,
+    "speed_median": 0.24,
+    "foot_height_p99": 0.04,
+    "root_clearance_ratio": 0.56,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      2,
+      0
+    ],
+    "walking_fraction": 0.75,
+    "walking_runs": [
+      [
+        162,
+        911,
+        18.73
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-010_lower_damped.bvh",
+    "sha256": "e1dd57ad7c27938d9759ec1a69a12bc16657f234584e6a09560348fd38fab453",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-010_lower_damped.bvh"
+    ],
+    "frames": 918,
+    "fps": 40.0,
+    "duration_s": 22.95,
+    "travel_m": 0.39,
+    "speed_median": 0.01,
+    "foot_height_p99": 0.1,
+    "root_clearance_ratio": 0.59,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      3,
+      2
+    ],
+    "walking_fraction": 0.0,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-010bao.bvh",
+    "sha256": "573e23941d3145a3b6d9ce44e4f6f96433df7597d47923345f04c4cb868fd01e",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-010bao.bvh"
+    ],
+    "frames": 4598,
+    "fps": 59.998800023999515,
+    "duration_s": 76.63,
+    "travel_m": 128.32,
+    "speed_median": 1.36,
+    "foot_height_p99": 0.38,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      73,
+      74
+    ],
+    "walking_fraction": 0.69,
+    "walking_runs": [
+      [
+        120,
+        525,
+        6.75
+      ],
+      [
+        704,
+        945,
+        4.02
+      ],
+      [
+        2667,
+        4480,
+        30.22
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/zhong.bvh",
+    "sha256": "25384e4d129906e1114f89f8e419d0e1b267cab6731411867f70b69d8edc3421",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/zhong.bvh"
+    ],
+    "frames": 1220,
+    "fps": 40.0,
+    "duration_s": 30.5,
+    "travel_m": 5.89,
+    "speed_median": 0.15,
+    "foot_height_p99": 0.12,
+    "root_clearance_ratio": 0.55,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      2,
+      0
+    ],
+    "walking_fraction": 0.66,
+    "walking_runs": [
+      [
+        212,
+        776,
+        14.1
+      ],
+      [
+        788,
+        966,
+        4.45
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-009.bvh",
+    "sha256": "383c9378db70639f3d27871251f5d6b6681433e642857d1af41be3f01b179732",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-009.bvh"
+    ],
+    "frames": 905,
+    "fps": 40.0,
+    "duration_s": 22.62,
+    "travel_m": 5.27,
+    "speed_median": 0.1,
+    "foot_height_p99": 0.12,
+    "root_clearance_ratio": 0.54,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      4,
+      2
+    ],
+    "walking_fraction": 0.42,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/2.bvh",
+    "sha256": "1856c30f2ad20825cfe755148891d95e794504a89a018d5f663844b9fe85207c",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/2.bvh"
+    ],
+    "frames": 1081,
+    "fps": 40.0,
+    "duration_s": 27.03,
+    "travel_m": 6.12,
+    "speed_median": 0.21,
+    "foot_height_p99": 0.01,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      0,
+      0
+    ],
+    "walking_fraction": 0.71,
+    "walking_runs": [
+      [
+        139,
+        905,
+        19.15
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/1_hiproll035.bvh",
+    "sha256": "8f93fb030f1263954771a90100649c691760952b6bd97e3bf7646f6e37ab1353",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/1_hiproll035.bvh"
+    ],
+    "frames": 967,
+    "fps": 40.0,
+    "duration_s": 24.18,
+    "travel_m": 4.46,
+    "speed_median": 0.09,
+    "foot_height_p99": 0.02,
+    "root_clearance_ratio": 0.58,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      0,
+      0
+    ],
+    "walking_fraction": 0.44,
+    "walking_runs": [
+      [
+        350,
+        704,
+        8.85
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-008.bvh",
+    "sha256": "2b52eaf815d7cabb4ffb7f988a7ac5980b4d34775d6eb042cdd22a28b423a224",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-008.bvh"
+    ],
+    "frames": 1268,
+    "fps": 40.0,
+    "duration_s": 31.7,
+    "travel_m": 10.64,
+    "speed_median": 0.22,
+    "foot_height_p99": 0.32,
+    "root_clearance_ratio": 0.54,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      14,
+      12
+    ],
+    "walking_fraction": 0.63,
+    "walking_runs": [
+      [
+        253,
+        482,
+        5.72
+      ],
+      [
+        821,
+        1014,
+        4.82
+      ],
+      [
+        1141,
+        1268,
+        3.18
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/victory_dance_upper_body.bvh",
+    "sha256": "d5f5ea17ff4f6e1795c5d36f104f92d76fddd737821c82aa97edc6f9b5ec63a1",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/victory_dance_upper_body.bvh"
+    ],
+    "frames": 480,
+    "fps": 40.0,
+    "duration_s": 12.0,
+    "travel_m": 0.19,
+    "speed_median": 0.02,
+    "foot_height_p99": 0.01,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      0,
+      0
+    ],
+    "walking_fraction": 0.0,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/1.bvh",
+    "sha256": "bb96db40ffbce9304f3b4515cd476169c82aede43a8a021acc38eb640eff9bfe",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/1.bvh"
+    ],
+    "frames": 967,
+    "fps": 40.0,
+    "duration_s": 24.18,
+    "travel_m": 4.46,
+    "speed_median": 0.09,
+    "foot_height_p99": 0.01,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      0,
+      0
+    ],
+    "walking_fraction": 0.44,
+    "walking_runs": [
+      [
+        350,
+        704,
+        8.85
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-010.bvh",
+    "sha256": "d9ea29d5344b29104c2805a2cdecef0925be9ce077be7b4b719f6c059385926d",
+    "copies": [
+      "/home/rx01204/codeme/gmr_ws/src/gmr/dataset/cmu_lafan/NewSession-010.bvh"
+    ],
+    "frames": 918,
+    "fps": 40.0,
+    "duration_s": 22.95,
+    "travel_m": 3.28,
+    "speed_median": 0.04,
+    "foot_height_p99": 0.08,
+    "root_clearance_ratio": 0.55,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      1,
+      0
+    ],
+    "walking_fraction": 0.25,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-064.bvh",
+    "sha256": "985e85c2d49e6bb825f2898c36529b64673d00ed34a1aeb97e23010901640f67",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-064.bvh"
+    ],
+    "frames": 2011,
+    "fps": 40.0,
+    "duration_s": 50.28,
+    "travel_m": 29.29,
+    "speed_median": 0.63,
+    "foot_height_p99": 0.14,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      28,
+      25
+    ],
+    "walking_fraction": 0.9,
+    "walking_runs": [
+      [
+        66,
+        889,
+        20.58
+      ],
+      [
+        1061,
+        1974,
+        22.82
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-020bao40hz.bvh",
+    "sha256": "7269f89699243f3e87eb8e4e0c6c67b40927a6e3a20648a2698a685c5cf9eabc",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-020bao40hz.bvh"
+    ],
+    "frames": 1443,
+    "fps": 40.0,
+    "duration_s": 36.08,
+    "travel_m": 63.41,
+    "speed_median": 1.93,
+    "foot_height_p99": 0.36,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      41,
+      41
+    ],
+    "walking_fraction": 0.35,
+    "walking_runs": [
+      [
+        1298,
+        1443,
+        3.62
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-062.bvh",
+    "sha256": "b49d9c48790d9c6a6b701b5105152e7f6e0ab2a80b176760ac4caa4d1c8d3ae7",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-062.bvh"
+    ],
+    "frames": 2504,
+    "fps": 40.0,
+    "duration_s": 62.6,
+    "travel_m": 29.43,
+    "speed_median": 0.51,
+    "foot_height_p99": 0.14,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      33,
+      30
+    ],
+    "walking_fraction": 0.88,
+    "walking_runs": [
+      [
+        77,
+        1497,
+        35.5
+      ],
+      [
+        1994,
+        2451,
+        11.42
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-063.bvh",
+    "sha256": "a1c4e938cd3c430518dcada8adeb5dc35de5cad20794271ff287a39addb2b20a",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-063.bvh"
+    ],
+    "frames": 1778,
+    "fps": 40.0,
+    "duration_s": 44.45,
+    "travel_m": 24.93,
+    "speed_median": 0.58,
+    "foot_height_p99": 0.14,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      26,
+      24
+    ],
+    "walking_fraction": 0.91,
+    "walking_runs": [
+      [
+        87,
+        916,
+        20.72
+      ],
+      [
+        1065,
+        1778,
+        17.82
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_001.bvh",
+    "sha256": "960c184807e7354d67919ecbafc707b883b84d182d5d95e74a20f08c1477b9e6",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_001.bvh",
+      "/home/rx01204/下载/action/New Session-001.bvh"
+    ],
+    "frames": 4384,
+    "fps": 239.98080153587713,
+    "duration_s": 18.27,
+    "travel_m": 17.28,
+    "speed_median": 0.92,
+    "foot_height_p99": 0.18,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      14,
+      14
+    ],
+    "walking_fraction": 0.93,
+    "walking_runs": [
+      [
+        192,
+        4272,
+        17.0
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_018.bvh",
+    "sha256": "bcaf6798b82c7883001992f68718c731dace495c3872e00f366aebb0d3012cf4",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_018.bvh",
+      "/home/rx01204/下载/action/New Session-018.bvh"
+    ],
+    "frames": 143,
+    "fps": 40.0,
+    "duration_s": 3.58,
+    "travel_m": 1.81,
+    "speed_median": 0.09,
+    "foot_height_p99": 0.34,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      1,
+      1
+    ],
+    "walking_fraction": 0.37,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_021.bvh",
+    "sha256": "9774524a62efab2e9410121e81cfeabfe4c964d69e375d0da8489a0bac387813",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_021.bvh",
+      "/home/rx01204/下载/action/New Session-021.bvh"
+    ],
+    "frames": 198,
+    "fps": 40.0,
+    "duration_s": 4.95,
+    "travel_m": 1.76,
+    "speed_median": 0.13,
+    "foot_height_p99": 0.96,
+    "root_clearance_ratio": 0.56,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      1,
+      1
+    ],
+    "walking_fraction": 0.22,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_014.bvh",
+    "sha256": "050f1de5c50f608f9090e8c4355d7aabda41243fe8671858137cf56b3ba939f9",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_014.bvh",
+      "/home/rx01204/下载/action/New Session-014.bvh"
+    ],
+    "frames": 356,
+    "fps": 40.0,
+    "duration_s": 8.9,
+    "travel_m": 1.62,
+    "speed_median": 0.07,
+    "foot_height_p99": 0.21,
+    "root_clearance_ratio": 0.72,
+    "upright_fraction": 0.18,
+    "step_peaks": [
+      1,
+      2
+    ],
+    "walking_fraction": 0.0,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_025.bvh",
+    "sha256": "72251efac5bbbb05ba68732f451ff17aa88ec40df8be9e8f8f513418e02f5bc1",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_025.bvh",
+      "/home/rx01204/下载/action/New Session-025.bvh"
+    ],
+    "frames": 509,
+    "fps": 40.0,
+    "duration_s": 12.73,
+    "travel_m": 1.86,
+    "speed_median": 0.04,
+    "foot_height_p99": 0.23,
+    "root_clearance_ratio": 0.89,
+    "upright_fraction": 0.26,
+    "step_peaks": [
+      2,
+      2
+    ],
+    "walking_fraction": 0.05,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_009.bvh",
+    "sha256": "e8d2f1c1fa9c5cbce7f369232d26e565623001d8a4454b4f13f87381180cd8d8",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_009.bvh",
+      "/home/rx01204/下载/action/New Session-009.bvh"
+    ],
+    "frames": 1333,
+    "fps": 40.0,
+    "duration_s": 33.33,
+    "travel_m": 32.54,
+    "speed_median": 1.04,
+    "foot_height_p99": 0.18,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      28,
+      28
+    ],
+    "walking_fraction": 0.95,
+    "walking_runs": [
+      [
+        46,
+        1312,
+        31.65
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_010.bvh",
+    "sha256": "ee982a50f99e33389473e7559d4f46254c9246f3d14a53da74e6830867ced91f",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_010.bvh",
+      "/home/rx01204/下载/action/New Session-010.bvh"
+    ],
+    "frames": 923,
+    "fps": 40.0,
+    "duration_s": 23.08,
+    "travel_m": 37.31,
+    "speed_median": 1.85,
+    "foot_height_p99": 0.19,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      26,
+      26
+    ],
+    "walking_fraction": 0.93,
+    "walking_runs": [
+      [
+        46,
+        889,
+        21.08
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_007.bvh",
+    "sha256": "cc00e25cacf80a25f313a304bf1162a923292788696da2a4d4cd82d63cf31f5f",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_007.bvh",
+      "/home/rx01204/下载/action/New Session-007.bvh"
+    ],
+    "frames": 487,
+    "fps": 40.0,
+    "duration_s": 12.18,
+    "travel_m": 16.8,
+    "speed_median": 1.86,
+    "foot_height_p99": 0.2,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      12,
+      12
+    ],
+    "walking_fraction": 0.84,
+    "walking_runs": [
+      [
+        52,
+        459,
+        10.18
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_013.bvh",
+    "sha256": "3a0f81b63994061035e6d96ae9dc98d65aebec9b1d65ccc96158057d60b47b4f",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_013.bvh",
+      "/home/rx01204/下载/action/New Session-013.bvh"
+    ],
+    "frames": 343,
+    "fps": 40.0,
+    "duration_s": 8.58,
+    "travel_m": 1.64,
+    "speed_median": 0.12,
+    "foot_height_p99": 0.12,
+    "root_clearance_ratio": 0.54,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      2,
+      3
+    ],
+    "walking_fraction": 0.29,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_012.bvh",
+    "sha256": "698dfb5cbda28ca2b2f2a206ef9573e9f0d7d533566dda2b3385fbbadeaf88b3",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_012.bvh",
+      "/home/rx01204/下载/action/New Session-012.bvh"
+    ],
+    "frames": 497,
+    "fps": 40.0,
+    "duration_s": 12.43,
+    "travel_m": 1.77,
+    "speed_median": 0.09,
+    "foot_height_p99": 0.11,
+    "root_clearance_ratio": 0.52,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      3,
+      2
+    ],
+    "walking_fraction": 0.26,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_004.bvh",
+    "sha256": "b03f8bee4eec483f06e49ff4a1bbdd5bd8570557db68c26660cd113b4f2cbcf6",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_004.bvh",
+      "/home/rx01204/下载/action/New Session-004.bvh"
+    ],
+    "frames": 4510,
+    "fps": 239.98080153587713,
+    "duration_s": 18.79,
+    "travel_m": 16.38,
+    "speed_median": 1.03,
+    "foot_height_p99": 0.18,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      13,
+      13
+    ],
+    "walking_fraction": 0.86,
+    "walking_runs": [
+      [
+        270,
+        4158,
+        16.2
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_023.bvh",
+    "sha256": "01933dd57eade797c52bccd28372dec246cbfd2bf433c2173b3a53232cfb1105",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_023.bvh",
+      "/home/rx01204/下载/action/New Session-023.bvh"
+    ],
+    "frames": 620,
+    "fps": 40.0,
+    "duration_s": 15.5,
+    "travel_m": 5.87,
+    "speed_median": 0.44,
+    "foot_height_p99": 0.44,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      7,
+      7
+    ],
+    "walking_fraction": 0.76,
+    "walking_runs": [
+      [
+        45,
+        493,
+        11.2
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_011.bvh",
+    "sha256": "55ee73755318f038d8370b8afe9d51a4d48081ccb72b2874d8f838cd61908a8e",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_011.bvh",
+      "/home/rx01204/下载/action/New Session-011.bvh"
+    ],
+    "frames": 291,
+    "fps": 40.0,
+    "duration_s": 7.28,
+    "travel_m": 0.97,
+    "speed_median": 0.04,
+    "foot_height_p99": 0.03,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      2,
+      0
+    ],
+    "walking_fraction": 0.15,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_024.bvh",
+    "sha256": "993acf60682d74cb623fd46b133dddf83501b99616e6fc87f6b21ef88b153928",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_024.bvh",
+      "/home/rx01204/下载/action/New Session-024.bvh"
+    ],
+    "frames": 358,
+    "fps": 40.0,
+    "duration_s": 8.95,
+    "travel_m": 0.83,
+    "speed_median": 0.01,
+    "foot_height_p99": 0.09,
+    "root_clearance_ratio": 0.94,
+    "upright_fraction": 0.36,
+    "step_peaks": [
+      2,
+      1
+    ],
+    "walking_fraction": 0.08,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_003.bvh",
+    "sha256": "41104ddf9544fb2da71d02dce0a328bea323ed553b3acdd3bc6e77916dd07085",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_003.bvh",
+      "/home/rx01204/下载/action/New Session-003.bvh"
+    ],
+    "frames": 4297,
+    "fps": 239.98080153587713,
+    "duration_s": 17.91,
+    "travel_m": 16.85,
+    "speed_median": 1.03,
+    "foot_height_p99": 0.18,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      13,
+      13
+    ],
+    "walking_fraction": 0.89,
+    "walking_runs": [
+      [
+        312,
+        4128,
+        15.9
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_019.bvh",
+    "sha256": "9cac4d2b3c1c38623cb818053d9ea12c74449cec00bd238620a52eba08432234",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_019.bvh",
+      "/home/rx01204/下载/action/New Session-019.bvh"
+    ],
+    "frames": 164,
+    "fps": 40.0,
+    "duration_s": 4.1,
+    "travel_m": 3.19,
+    "speed_median": 0.58,
+    "foot_height_p99": 0.35,
+    "root_clearance_ratio": 0.58,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      3,
+      2
+    ],
+    "walking_fraction": 0.68,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_008.bvh",
+    "sha256": "413c9422ab528555b968f038c887f318cba879d9964ab878df94261e163ea969",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_008.bvh",
+      "/home/rx01204/下载/action/New Session-008.bvh"
+    ],
+    "frames": 840,
+    "fps": 40.0,
+    "duration_s": 21.0,
+    "travel_m": 27.16,
+    "speed_median": 1.05,
+    "foot_height_p99": 0.2,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      21,
+      21
+    ],
+    "walking_fraction": 0.86,
+    "walking_runs": [
+      [
+        46,
+        698,
+        16.3
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_022.bvh",
+    "sha256": "4f0308f4af8596e77930136af39e8acfcf9b6b59634a81dab9d6b63c7319f38b",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_022.bvh",
+      "/home/rx01204/下载/action/New Session-022.bvh"
+    ],
+    "frames": 735,
+    "fps": 40.0,
+    "duration_s": 18.38,
+    "travel_m": 7.87,
+    "speed_median": 0.4,
+    "foot_height_p99": 0.32,
+    "root_clearance_ratio": 0.79,
+    "upright_fraction": 0.09,
+    "step_peaks": [
+      12,
+      12
+    ],
+    "walking_fraction": 0.0,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_002.bvh",
+    "sha256": "d3701a375579cd03d0c565ab134a5c6ea70c8062dd0e323f14e6d7087c4ccbdf",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_002.bvh",
+      "/home/rx01204/下载/action/New Session-002.bvh"
+    ],
+    "frames": 4314,
+    "fps": 239.98080153587713,
+    "duration_s": 17.98,
+    "travel_m": 15.19,
+    "speed_median": 0.92,
+    "foot_height_p99": 0.18,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      12,
+      12
+    ],
+    "walking_fraction": 0.86,
+    "walking_runs": [
+      [
+        198,
+        3888,
+        15.38
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_005.bvh",
+    "sha256": "46900c4e5e470e3c8ca1e6c85ecced692d42659cf32589ea53adbbc8103d17f4",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_005.bvh",
+      "/home/rx01204/下载/action/New Session-005.bvh"
+    ],
+    "frames": 1694,
+    "fps": 40.0,
+    "duration_s": 42.35,
+    "travel_m": 10.71,
+    "speed_median": 0.19,
+    "foot_height_p99": 0.13,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      31,
+      30
+    ],
+    "walking_fraction": 0.63,
+    "walking_runs": [
+      [
+        1200,
+        1448,
+        6.2
+      ],
+      [
+        1480,
+        1665,
+        4.62
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_006.bvh",
+    "sha256": "90206b8f4ed8ddf561f5429508788df12046db25256ec2d423c731f1a820e430",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_006.bvh",
+      "/home/rx01204/下载/action/New Session-006.bvh"
+    ],
+    "frames": 1718,
+    "fps": 40.0,
+    "duration_s": 42.95,
+    "travel_m": 13.6,
+    "speed_median": 0.23,
+    "foot_height_p99": 0.11,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      33,
+      32
+    ],
+    "walking_fraction": 0.72,
+    "walking_runs": [
+      [
+        1151,
+        1674,
+        13.08
+      ]
+    ]
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_015.bvh",
+    "sha256": "3389bb40a831982050423d9f7158aef7f6780ebbf0b660dcf13e18834adfed58",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_015.bvh",
+      "/home/rx01204/下载/action/New Session-015.bvh"
+    ],
+    "frames": 430,
+    "fps": 40.0,
+    "duration_s": 10.75,
+    "travel_m": 1.97,
+    "speed_median": 0.02,
+    "foot_height_p99": 0.25,
+    "root_clearance_ratio": 0.82,
+    "upright_fraction": 0.35,
+    "step_peaks": [
+      3,
+      2
+    ],
+    "walking_fraction": 0.0,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_020.bvh",
+    "sha256": "a4a238a70e9866979972fd4c1567bac7aa5c8b0028b0bdb79dc4c773d8721f2c",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_020.bvh",
+      "/home/rx01204/下载/action/New Session-020.bvh"
+    ],
+    "frames": 173,
+    "fps": 40.0,
+    "duration_s": 4.33,
+    "travel_m": 1.68,
+    "speed_median": 0.14,
+    "foot_height_p99": 0.87,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      1,
+      1
+    ],
+    "walking_fraction": 0.38,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_017.bvh",
+    "sha256": "67c54f78fd685dff1c6f72cc15b4a2aa9dbe4567bbeccbef16344c63d63d6ee5",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_017.bvh",
+      "/home/rx01204/下载/action/New Session-017.bvh"
+    ],
+    "frames": 149,
+    "fps": 40.0,
+    "duration_s": 3.73,
+    "travel_m": 1.81,
+    "speed_median": 0.17,
+    "foot_height_p99": 0.45,
+    "root_clearance_ratio": 0.57,
+    "upright_fraction": 1.0,
+    "step_peaks": [
+      1,
+      1
+    ],
+    "walking_fraction": 0.48,
+    "walking_runs": []
+  },
+  {
+    "path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_016.bvh",
+    "sha256": "571c88dfa93b94dab8b902249f7aa74ec749ec0e9c2a797d5c70ba106a71e227",
+    "copies": [
+      "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_016.bvh",
+      "/home/rx01204/下载/action/New Session-016.bvh"
+    ],
+    "frames": 333,
+    "fps": 40.0,
+    "duration_s": 8.33,
+    "travel_m": 2.0,
+    "speed_median": 0.1,
+    "foot_height_p99": 0.27,
+    "root_clearance_ratio": 0.88,
+    "upright_fraction": 0.36,
+    "step_peaks": [
+      2,
+      1
+    ],
+    "walking_fraction": 0.0,
+    "walking_runs": []
+  }
+]

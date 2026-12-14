@@ -1,0 +1,27 @@
+{
+  "source_sha256": "b49d9c48790d9c6a6b701b5105152e7f6e0ab2a80b176760ac4caa4d1c8d3ae7",
+  "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+  "key": "raw_Bao_NewSession-062",
+  "source_path": "/home/rx01204/codeme/gmr/dataset/yuhanbvh/NewSession-062.bvh",
+  "dataset": "Bao / Xsens",
+  "name": "NewSession-062",
+  "fps": 40.0,
+  "frames": 2374,
+  "duration_s": 59.325,
+  "selection": "screened_capture",
+  "active_dof": 23,
+  "display_dof": 31,
+  "source_start": 77,
+  "source_end_exclusive": 2451,
+  "checks": {
+    "joint_limit_violation_rad": 1.9722103385632316e-18,
+    "lowest_foot_collision_z_m": -0.026973876563639622,
+    "median_lowest_foot_collision_z_m": -0.010595644478766191,
+    "waist_roll_range_degrees": [
+      -5.827290100607619,
+      4.2487047756158365
+    ],
+    "max_joint_step_rad": 0.1871509397929184
+  },
+  "motion_sha256": "7c81dc7774c6688bfb02f7eb1fcfc2e42df3a8f757f0d41f733f32967b07e99a"
+}

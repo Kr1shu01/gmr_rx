@@ -116,3 +116,6 @@ motion_data/
 /util_func/read_pkl.py
 
 GVHMR/
+# GitHub Pages viewer data
+!/viewer_linglong21_30k/data/
+!/viewer_linglong21_30k/data/**

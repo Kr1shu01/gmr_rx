@@ -1,0 +1,59 @@
+{
+  "signature": {
+    "robot23": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+    "robot31": "e3390d13f98c2811add2d1dbc6a69615527254ed242113fab3098bf1d39d7ce2",
+    "guard_model": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+    "safety_code": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+    "ik_config": "19c5ea64f12fc6c082698229e60b4dea2c6009d61cdc78fec9596dec9d50431f",
+    "calibration": "4dfa19b37aede66028651e79c1903e6f70221b0da9d5d9f7d75cbb5bd32c03ef",
+    "profile": "hdm05_v2",
+    "source_sha256": "4446b24867ae2b4f6e13361a27de7a1cde1fcc5ea3ce83a92b26d72157cbd9ef"
+  },
+  "source_path": "/home/rx01204/codeme/gmr/dataset/HDM05/bvh/turn_in_place/turnRight/HDM_bk_turnRight_018_120.bvh",
+  "key": "HDM_bk_turnRight_018_120",
+  "dataset": "HDM05",
+  "group": "turn_in_place",
+  "motion_class": "turnRight",
+  "actor": "bk",
+  "source_frames": 225,
+  "source_fps": 120,
+  "frames": 75,
+  "fps": 40.0,
+  "duration_s": 1.85,
+  "checks": {
+    "joint_limit_violation_rad": 5.0406256446957976e-18,
+    "lowest_foot_collision_z_m": 0.007000000558235381,
+    "median_lowest_foot_collision_z_m": 0.0409965397740569,
+    "waist_roll_range_degrees": [
+      -9.237398815228257,
+      5.56662327322543
+    ],
+    "max_joint_step_rad": 0.1485534075113623
+  },
+  "geometry_checks": {
+    "minimum_foot_envelope_clearance_m": 0.02503940374962399,
+    "median_foot_envelope_clearance_m": 0.12158534606893914,
+    "minimum_mesh_and_sole_floor_clearance_m": 0.007000000558235381,
+    "maximum_absolute_hip_roll_degrees": 14.730954103323226
+  },
+  "tracking": {
+    "ankle_rmse_m": 0.012394862876561157,
+    "ankle_error_p95_m": 0.021050128778854985,
+    "root_xy_error_max_m": 0.011612458142429175,
+    "source_yaw_change_deg": -178.64495897854758,
+    "robot_yaw_change_deg": -178.1836686934256,
+    "root_pitch_median_deg": 1.249620638914707,
+    "chest_pitch_median_deg": -2.934434888936774,
+    "source_minimum_signed_lateral_ankle_gap_m": 0.08856031806913793,
+    "robot_minimum_signed_lateral_ankle_gap_m": 0.1787073018482726,
+    "maximum_arm_step_deg": 2.3658272392231043,
+    "maximum_wrist_change_in_frame_displacement_m": 0.02477487707477866,
+    "maximum_root_step_m": 0.008181005070584533
+  },
+  "ground_offset_m": 0.048271301207242455,
+  "motion_sha256": "a1b24e33d15ee1f8473f57d9309442ffb75bc1460c50f98fa32aa4b706df1e8f",
+  "solve_direction": "reverse",
+  "reviewed": true,
+  "active_dof": 23,
+  "display_dof": 31
+}

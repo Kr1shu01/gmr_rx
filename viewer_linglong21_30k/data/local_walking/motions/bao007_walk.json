@@ -1,0 +1,27 @@
+{
+  "source_sha256": "b7e7e815efabb575efefd97f620c22e8644d936276af0ead208749bbf897fe28",
+  "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+  "key": "bao007_walk",
+  "source_path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_walk.json",
+  "dataset": "Bao 007",
+  "name": "walk",
+  "fps": 40.0,
+  "frames": 261,
+  "duration_s": 6.5,
+  "selection": "existing_1126_retarget",
+  "active_dof": 23,
+  "display_dof": 31,
+  "source_start": null,
+  "source_end_exclusive": null,
+  "checks": {
+    "joint_limit_violation_rad": 0.0,
+    "lowest_foot_collision_z_m": -0.02989713687957836,
+    "median_lowest_foot_collision_z_m": -0.006585029370077718,
+    "waist_roll_range_degrees": [
+      -4.852430732094048,
+      6.965689703594963
+    ],
+    "max_joint_step_rad": 0.265515011
+  },
+  "motion_sha256": "c68995d7d4dc1d7b8ad95502ff236f445978227f1ca9ad5d008fedd4141a9354"
+}

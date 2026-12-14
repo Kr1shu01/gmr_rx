@@ -1,0 +1,27 @@
+{
+  "source_sha256": "005f322fc7994278eea42974eeacf946c350c20844be6f8eee45dca8f40d5cef",
+  "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+  "key": "bao007_ywalk",
+  "source_path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_ywalk.json",
+  "dataset": "Bao 007",
+  "name": "ywalk",
+  "fps": 40.0,
+  "frames": 209,
+  "duration_s": 5.2,
+  "selection": "existing_1126_retarget",
+  "active_dof": 23,
+  "display_dof": 31,
+  "source_start": null,
+  "source_end_exclusive": null,
+  "checks": {
+    "joint_limit_violation_rad": 0.0,
+    "lowest_foot_collision_z_m": -0.005642529548726162,
+    "median_lowest_foot_collision_z_m": -0.002771580997509484,
+    "waist_roll_range_degrees": [
+      -0.677340735938024,
+      2.9678336589392296
+    ],
+    "max_joint_step_rad": 0.08029878800000001
+  },
+  "motion_sha256": "c09c8946268e8ac6bbd8e2a2d1b5dfa7cf9960dc37466be62e6d836ace0d6b9c"
+}

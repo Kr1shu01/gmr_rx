@@ -1,0 +1,173 @@
+{
+  "output": "/home/rx01204/codeme/gmr/dataset/json/linglong21/hdm05",
+  "files": {
+    "turn_left.json": {
+      "sha256": "d49f79159c19a05bd86f3a6aab6dc14dac5e9ffce16077a56e8a4f32c1fc41c1",
+      "frames": 89,
+      "duration_s": 2.2,
+      "mirror_fk_error_m": null,
+      "integrated_body_xy_m": [
+        0.18489046227586833,
+        -0.1469654428801071
+      ],
+      "yaw_change_deg": 177.63942369581218,
+      "minimum_shoe_envelope_gap_m": 0.025286626362436698,
+      "minimum_sole_height_m": 0.006943392556667316,
+      "joint_limit_violation_rad": 0.0,
+      "lowest_foot_collision_z_m": 0.0069931398861578405,
+      "median_lowest_foot_collision_z_m": 0.007038877855075953,
+      "waist_roll_range_degrees": [
+        -9.997952558792857,
+        7.188053046703681
+      ],
+      "max_joint_step_rad": 0.11069593548507917
+    },
+    "turn_right.json": {
+      "sha256": "3a07ff47775b984215fae1c054499ac6080ecf9578ec9e6b00e3bd718f4e95cd",
+      "frames": 81,
+      "duration_s": 2.0,
+      "mirror_fk_error_m": null,
+      "integrated_body_xy_m": [
+        -0.03227946933836783,
+        0.22490783759380972
+      ],
+      "yaw_change_deg": -177.1897464182609,
+      "minimum_shoe_envelope_gap_m": 0.025281857524604663,
+      "minimum_sole_height_m": 0.007000013915368523,
+      "joint_limit_violation_rad": 0.0,
+      "lowest_foot_collision_z_m": 0.007000013915368523,
+      "median_lowest_foot_collision_z_m": 0.023952141513750684,
+      "waist_roll_range_degrees": [
+        -5.413031297016497,
+        5.130060278260947
+      ],
+      "max_joint_step_rad": 0.10293269011473466
+    },
+    "backward_4steps.json": {
+      "sha256": "08576d6d1e0ba099671bfc03e8a7885c3b028b7a4bf3f35de37361f1c6d3529a",
+      "frames": 145,
+      "duration_s": 3.6,
+      "mirror_fk_error_m": 0.0,
+      "integrated_body_xy_m": [
+        -2.2257607115358184,
+        -0.02644173205295679
+      ],
+      "yaw_change_deg": -5.88159477870524,
+      "minimum_shoe_envelope_gap_m": 0.15505736789205715,
+      "minimum_sole_height_m": 0.007017863738863275,
+      "joint_limit_violation_rad": 0.0,
+      "lowest_foot_collision_z_m": 0.007017863738863275,
+      "median_lowest_foot_collision_z_m": 0.009567554920886952,
+      "waist_roll_range_degrees": [
+        -8.160489306230371,
+        6.66807189201697
+      ],
+      "max_joint_step_rad": 0.1540716591398683
+    },
+    "backward_4steps_mirror.json": {
+      "sha256": "5227106a4137f646afbdb5729a891ba483df6497586b0a77cb15af76802cd830",
+      "frames": 145,
+      "duration_s": 3.6,
+      "mirror_fk_error_m": 0.0,
+      "integrated_body_xy_m": [
+        -2.2257607115358184,
+        0.02644173205295679
+      ],
+      "yaw_change_deg": 5.88159477870524,
+      "minimum_shoe_envelope_gap_m": 0.15485604929362898,
+      "minimum_sole_height_m": 0.007017863738863275,
+      "joint_limit_violation_rad": 0.0,
+      "lowest_foot_collision_z_m": 0.007017863738863275,
+      "median_lowest_foot_collision_z_m": 0.009567554920886952,
+      "waist_roll_range_degrees": [
+        -6.66807189201697,
+        8.160489306230371
+      ],
+      "max_joint_step_rad": 0.1540716591398683
+    },
+    "forward_5steps.json": {
+      "sha256": "cede55995afa4ef3c972724a919e492fbdb39ebc315deefcfc2fdf70c9ce4eab",
+      "frames": 157,
+      "duration_s": 3.9000000000000004,
+      "mirror_fk_error_m": 0.0,
+      "integrated_body_xy_m": [
+        2.8714006751696104,
+        0.023808765337058755
+      ],
+      "yaw_change_deg": 7.516770362029076,
+      "minimum_shoe_envelope_gap_m": 0.12146608708755008,
+      "minimum_sole_height_m": 0.005216138659552973,
+      "joint_limit_violation_rad": 0.0,
+      "lowest_foot_collision_z_m": 0.005216138659552973,
+      "median_lowest_foot_collision_z_m": 0.007170252850146519,
+      "waist_roll_range_degrees": [
+        -7.6214557650929065,
+        10.474030932183316
+      ],
+      "max_joint_step_rad": 0.16000000000000014
+    },
+    "forward_5steps_mirror.json": {
+      "sha256": "d9266c8bbb12b368ee8f50ef25d97122e36a45ede349c85ebfdc89d82f74ad54",
+      "frames": 157,
+      "duration_s": 3.9000000000000004,
+      "mirror_fk_error_m": 0.0,
+      "integrated_body_xy_m": [
+        2.8714006751696104,
+        -0.023808765337058755
+      ],
+      "yaw_change_deg": -7.516770362029076,
+      "minimum_shoe_envelope_gap_m": 0.12116549053182521,
+      "minimum_sole_height_m": 0.005216138659552973,
+      "joint_limit_violation_rad": 0.0,
+      "lowest_foot_collision_z_m": 0.005216138659552973,
+      "median_lowest_foot_collision_z_m": 0.007170252850146519,
+      "waist_roll_range_degrees": [
+        -10.474030932183316,
+        7.6214557650929065
+      ],
+      "max_joint_step_rad": 0.16000000000000014
+    },
+    "sidestep_left.json": {
+      "sha256": "c03ca0ca528335ecbf4fe6ae31a7b4e0fdeed392008769ec72552449f59ae224",
+      "frames": 220,
+      "duration_s": 5.4750000000000005,
+      "mirror_fk_error_m": 0.0,
+      "integrated_body_xy_m": [
+        -0.1572035376979409,
+        2.697466503887805
+      ],
+      "yaw_change_deg": 15.153726225454356,
+      "minimum_shoe_envelope_gap_m": 0.11051140142615637,
+      "minimum_sole_height_m": 0.007000000026251639,
+      "joint_limit_violation_rad": 0.0,
+      "lowest_foot_collision_z_m": 0.007000000026251639,
+      "median_lowest_foot_collision_z_m": 0.0071377729591322325,
+      "waist_roll_range_degrees": [
+        -2.505601851663264,
+        8.005474711102083
+      ],
+      "max_joint_step_rad": 0.12061452196917732
+    },
+    "sidestep_left_mirror.json": {
+      "sha256": "700807be0ce1fad06e47410f8defa3dd7e118b5e08de0586bf5688f3879cecd8",
+      "frames": 220,
+      "duration_s": 5.4750000000000005,
+      "mirror_fk_error_m": 0.0,
+      "integrated_body_xy_m": [
+        -0.1572035376979409,
+        -2.697466503887805
+      ],
+      "yaw_change_deg": -15.153726225454356,
+      "minimum_shoe_envelope_gap_m": 0.11050882719892322,
+      "minimum_sole_height_m": 0.007000000026251639,
+      "joint_limit_violation_rad": 0.0,
+      "lowest_foot_collision_z_m": 0.007000000026251639,
+      "median_lowest_foot_collision_z_m": 0.0071377729591322325,
+      "waist_roll_range_degrees": [
+        -8.005474711102083,
+        2.505601851663264
+      ],
+      "max_joint_step_rad": 0.12061452196917732
+    }
+  }
+}

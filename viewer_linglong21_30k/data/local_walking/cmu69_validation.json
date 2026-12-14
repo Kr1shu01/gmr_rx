@@ -1,0 +1,315 @@
+{
+  "cmu_clips": 37,
+  "total_viewer_clips": 548,
+  "human_walking_clips": 80,
+  "cmu_duration_minutes": 17.161250000000003,
+  "previous_clips_verified_unchanged": 511,
+  "max_packing_error": 0.00048827134206153033,
+  "max_joint_step_rad": 0.2000000000000001,
+  "lowest_foot_collision_z_m": 0.006524088709671821,
+  "head_and_wrists_locked": true,
+  "all_within_joint_limits": true,
+  "minimum_packed_foot_envelope_clearance_m": 0.024925650557681152,
+  "minimum_packed_mesh_and_sole_floor_clearance_m": 0.006514030799943844,
+  "all_foot_meshes_contained_in_verified_envelopes": true,
+  "all_hip_roll_below_60_degrees": true,
+  "maximum_ankle_target_rmse_cm": 2.0893672775938104,
+  "tracking_checks": [
+    {
+      "key": "cmu69_01",
+      "ankle_target_rmse_cm": 0.23878759567167404,
+      "root_xy_error_p95_cm": 1.645289646603756,
+      "root_xy_error_max_cm": 1.9310987452196817,
+      "root_orientation_error_p95_degrees": 1.708484031551354,
+      "root_orientation_error_max_degrees": 1.9014454074754792
+    },
+    {
+      "key": "cmu69_02",
+      "ankle_target_rmse_cm": 0.4171097520412562,
+      "root_xy_error_p95_cm": 1.800394933946856,
+      "root_xy_error_max_cm": 2.2465529244447806,
+      "root_orientation_error_p95_degrees": 2.2051087552498796,
+      "root_orientation_error_max_degrees": 3.3693346838985145
+    },
+    {
+      "key": "cmu69_03",
+      "ankle_target_rmse_cm": 0.2973866851757404,
+      "root_xy_error_p95_cm": 1.6875134402214973,
+      "root_xy_error_max_cm": 1.9525795370124868,
+      "root_orientation_error_p95_degrees": 2.008426067964823,
+      "root_orientation_error_max_degrees": 2.7695542705347242
+    },
+    {
+      "key": "cmu69_04",
+      "ankle_target_rmse_cm": 0.4130715021251217,
+      "root_xy_error_p95_cm": 1.9152572523902882,
+      "root_xy_error_max_cm": 2.1199188379183753,
+      "root_orientation_error_p95_degrees": 2.392001792067718,
+      "root_orientation_error_max_degrees": 2.9143380968038444
+    },
+    {
+      "key": "cmu69_05",
+      "ankle_target_rmse_cm": 0.45030242632219986,
+      "root_xy_error_p95_cm": 1.9237116547522464,
+      "root_xy_error_max_cm": 2.2105146563846234,
+      "root_orientation_error_p95_degrees": 2.509493829159535,
+      "root_orientation_error_max_degrees": 3.358596108548215
+    },
+    {
+      "key": "cmu69_06",
+      "ankle_target_rmse_cm": 0.5485800481335512,
+      "root_xy_error_p95_cm": 1.6539234223352377,
+      "root_xy_error_max_cm": 2.966572402520859,
+      "root_orientation_error_p95_degrees": 2.333519057204768,
+      "root_orientation_error_max_degrees": 5.265266435725249
+    },
+    {
+      "key": "cmu69_07",
+      "ankle_target_rmse_cm": 0.5601060194218671,
+      "root_xy_error_p95_cm": 1.709008269672691,
+      "root_xy_error_max_cm": 2.998012030304947,
+      "root_orientation_error_p95_degrees": 2.3239862283116866,
+      "root_orientation_error_max_degrees": 5.157069305107194
+    },
+    {
+      "key": "cmu69_08",
+      "ankle_target_rmse_cm": 0.5971771107029322,
+      "root_xy_error_p95_cm": 1.8603145739511586,
+      "root_xy_error_max_cm": 3.1652414846877703,
+      "root_orientation_error_p95_degrees": 2.528105726979673,
+      "root_orientation_error_max_degrees": 4.917129247016668
+    },
+    {
+      "key": "cmu69_09",
+      "ankle_target_rmse_cm": 0.5632927469126471,
+      "root_xy_error_p95_cm": 1.751748011947956,
+      "root_xy_error_max_cm": 3.4241405233300743,
+      "root_orientation_error_p95_degrees": 2.3480694766684294,
+      "root_orientation_error_max_degrees": 5.2289873945355
+    },
+    {
+      "key": "cmu69_10",
+      "ankle_target_rmse_cm": 0.5967506927194723,
+      "root_xy_error_p95_cm": 1.6328041985189996,
+      "root_xy_error_max_cm": 2.899252466351562,
+      "root_orientation_error_p95_degrees": 2.220798998105203,
+      "root_orientation_error_max_degrees": 4.266918260462015
+    },
+    {
+      "key": "cmu69_11",
+      "ankle_target_rmse_cm": 0.5475247231575879,
+      "root_xy_error_p95_cm": 1.557386210527918,
+      "root_xy_error_max_cm": 2.8256731125154007,
+      "root_orientation_error_p95_degrees": 2.0660102181833206,
+      "root_orientation_error_max_degrees": 4.8568193699896565
+    },
+    {
+      "key": "cmu69_12",
+      "ankle_target_rmse_cm": 0.45224672773328306,
+      "root_xy_error_p95_cm": 1.7353789985184709,
+      "root_xy_error_max_cm": 3.083492576137616,
+      "root_orientation_error_p95_degrees": 2.290400445777905,
+      "root_orientation_error_max_degrees": 4.558206767537379
+    },
+    {
+      "key": "cmu69_16",
+      "ankle_target_rmse_cm": 0.2763984928046738,
+      "root_xy_error_p95_cm": 1.1153637139544663,
+      "root_xy_error_max_cm": 1.3308296977940355,
+      "root_orientation_error_p95_degrees": 0.8690580636753169,
+      "root_orientation_error_max_degrees": 1.1452024775334515
+    },
+    {
+      "key": "cmu69_17",
+      "ankle_target_rmse_cm": 0.3852985417771519,
+      "root_xy_error_p95_cm": 1.1624062307734513,
+      "root_xy_error_max_cm": 1.3453842046663385,
+      "root_orientation_error_p95_degrees": 0.9117060007621796,
+      "root_orientation_error_max_degrees": 1.2562383261300785
+    },
+    {
+      "key": "cmu69_18",
+      "ankle_target_rmse_cm": 0.7763701499232789,
+      "root_xy_error_p95_cm": 1.1777356627821165,
+      "root_xy_error_max_cm": 1.2021951285557326,
+      "root_orientation_error_p95_degrees": 1.0369869632492825,
+      "root_orientation_error_max_degrees": 1.6983090438378874
+    },
+    {
+      "key": "cmu69_19",
+      "ankle_target_rmse_cm": 0.6770623112561495,
+      "root_xy_error_p95_cm": 1.1113598172882035,
+      "root_xy_error_max_cm": 1.1874484193167285,
+      "root_orientation_error_p95_degrees": 1.0249220699098187,
+      "root_orientation_error_max_degrees": 1.8053430297411566
+    },
+    {
+      "key": "cmu69_30",
+      "ankle_target_rmse_cm": 0.3762478097304336,
+      "root_xy_error_p95_cm": 1.6177050480157311,
+      "root_xy_error_max_cm": 2.004275064979932,
+      "root_orientation_error_p95_degrees": 1.9024901680070248,
+      "root_orientation_error_max_degrees": 2.298623592351107
+    },
+    {
+      "key": "cmu69_31",
+      "ankle_target_rmse_cm": 0.5241376914366973,
+      "root_xy_error_p95_cm": 1.9302816398928224,
+      "root_xy_error_max_cm": 2.905635091494547,
+      "root_orientation_error_p95_degrees": 2.4276767622447397,
+      "root_orientation_error_max_degrees": 3.6506855151291355
+    },
+    {
+      "key": "cmu69_32",
+      "ankle_target_rmse_cm": 0.5985692572928197,
+      "root_xy_error_p95_cm": 1.8433540843828287,
+      "root_xy_error_max_cm": 3.513095043371172,
+      "root_orientation_error_p95_degrees": 2.520196648917712,
+      "root_orientation_error_max_degrees": 4.220729407968828
+    },
+    {
+      "key": "cmu69_33",
+      "ankle_target_rmse_cm": 0.4361502095547914,
+      "root_xy_error_p95_cm": 1.6690748374919346,
+      "root_xy_error_max_cm": 2.1327175797352615,
+      "root_orientation_error_p95_degrees": 2.2897409024311144,
+      "root_orientation_error_max_degrees": 2.970143011234732
+    },
+    {
+      "key": "cmu69_34",
+      "ankle_target_rmse_cm": 0.7128836683250399,
+      "root_xy_error_p95_cm": 1.3105467074435762,
+      "root_xy_error_max_cm": 3.744412475488838,
+      "root_orientation_error_p95_degrees": 2.139143573246679,
+      "root_orientation_error_max_degrees": 5.8629373679510115
+    },
+    {
+      "key": "cmu69_35",
+      "ankle_target_rmse_cm": 2.0893672775938104,
+      "root_xy_error_p95_cm": 2.2859403260356492,
+      "root_xy_error_max_cm": 3.2405811238826416,
+      "root_orientation_error_p95_degrees": 5.174471083480367,
+      "root_orientation_error_max_degrees": 6.985085911162848
+    },
+    {
+      "key": "cmu69_36",
+      "ankle_target_rmse_cm": 0.6994743408830031,
+      "root_xy_error_p95_cm": 1.4027826574058846,
+      "root_xy_error_max_cm": 2.8520819776584068,
+      "root_orientation_error_p95_degrees": 1.9982523442186415,
+      "root_orientation_error_max_degrees": 5.601788249732926
+    },
+    {
+      "key": "cmu69_37",
+      "ankle_target_rmse_cm": 0.751449198126033,
+      "root_xy_error_p95_cm": 1.4024256253778629,
+      "root_xy_error_max_cm": 2.637406497259818,
+      "root_orientation_error_p95_degrees": 2.4969379614144156,
+      "root_orientation_error_max_degrees": 7.746488565527833
+    },
+    {
+      "key": "cmu69_38",
+      "ankle_target_rmse_cm": 0.790540545151807,
+      "root_xy_error_p95_cm": 1.3761140399647795,
+      "root_xy_error_max_cm": 2.880950476945144,
+      "root_orientation_error_p95_degrees": 2.452640422489343,
+      "root_orientation_error_max_degrees": 8.673656321469814
+    },
+    {
+      "key": "cmu69_39",
+      "ankle_target_rmse_cm": 0.689977813590017,
+      "root_xy_error_p95_cm": 1.5666924905048445,
+      "root_xy_error_max_cm": 3.200812758817831,
+      "root_orientation_error_p95_degrees": 2.7705296725508988,
+      "root_orientation_error_max_degrees": 5.408887901133595
+    },
+    {
+      "key": "cmu69_40",
+      "ankle_target_rmse_cm": 0.5977169887263669,
+      "root_xy_error_p95_cm": 1.4088384962349865,
+      "root_xy_error_max_cm": 4.284695529659147,
+      "root_orientation_error_p95_degrees": 2.4079373438474674,
+      "root_orientation_error_max_degrees": 5.4040203801636535
+    },
+    {
+      "key": "cmu69_41",
+      "ankle_target_rmse_cm": 0.5395998315979946,
+      "root_xy_error_p95_cm": 1.355996460785839,
+      "root_xy_error_max_cm": 2.350141017739974,
+      "root_orientation_error_p95_degrees": 2.2158306208327794,
+      "root_orientation_error_max_degrees": 4.261916143442782
+    },
+    {
+      "key": "cmu69_42",
+      "ankle_target_rmse_cm": 0.30041015605148413,
+      "root_xy_error_p95_cm": 0.8078268027105144,
+      "root_xy_error_max_cm": 1.4162013511705474,
+      "root_orientation_error_p95_degrees": 1.0290936405123128,
+      "root_orientation_error_max_degrees": 1.8887315871854689
+    },
+    {
+      "key": "cmu69_43",
+      "ankle_target_rmse_cm": 0.26536339148472643,
+      "root_xy_error_p95_cm": 0.885899558297678,
+      "root_xy_error_max_cm": 1.298346895400953,
+      "root_orientation_error_p95_degrees": 0.8768388586454311,
+      "root_orientation_error_max_degrees": 1.547443054118605
+    },
+    {
+      "key": "cmu69_44",
+      "ankle_target_rmse_cm": 0.3992981465535706,
+      "root_xy_error_p95_cm": 0.988212072940591,
+      "root_xy_error_max_cm": 1.4380723704830634,
+      "root_orientation_error_p95_degrees": 1.1716280467059828,
+      "root_orientation_error_max_degrees": 3.718033866613401
+    },
+    {
+      "key": "cmu69_45",
+      "ankle_target_rmse_cm": 0.3778598803563784,
+      "root_xy_error_p95_cm": 1.1046392734870676,
+      "root_xy_error_max_cm": 2.041477849626283,
+      "root_orientation_error_p95_degrees": 1.0014995947352285,
+      "root_orientation_error_max_degrees": 2.0870667290334812
+    },
+    {
+      "key": "cmu69_46",
+      "ankle_target_rmse_cm": 0.30715879491683373,
+      "root_xy_error_p95_cm": 0.8905214410879951,
+      "root_xy_error_max_cm": 1.5022870152346985,
+      "root_orientation_error_p95_degrees": 1.116623793837444,
+      "root_orientation_error_max_degrees": 3.0359306733226377
+    },
+    {
+      "key": "cmu69_47",
+      "ankle_target_rmse_cm": 0.3468516718396752,
+      "root_xy_error_p95_cm": 0.9549044063528812,
+      "root_xy_error_max_cm": 1.3612596922744595,
+      "root_orientation_error_p95_degrees": 1.1221259467665967,
+      "root_orientation_error_max_degrees": 2.8724155934740585
+    },
+    {
+      "key": "cmu69_48",
+      "ankle_target_rmse_cm": 0.3391267431745585,
+      "root_xy_error_p95_cm": 0.9083693425750772,
+      "root_xy_error_max_cm": 1.3468251237433424,
+      "root_orientation_error_p95_degrees": 1.4309626214884743,
+      "root_orientation_error_max_degrees": 2.10955121187335
+    },
+    {
+      "key": "cmu69_49",
+      "ankle_target_rmse_cm": 0.3914128071442865,
+      "root_xy_error_p95_cm": 0.9187250783941109,
+      "root_xy_error_max_cm": 1.54377198766232,
+      "root_orientation_error_p95_degrees": 1.4700334127566337,
+      "root_orientation_error_max_degrees": 5.430233778458898
+    },
+    {
+      "key": "cmu69_50",
+      "ankle_target_rmse_cm": 0.7311414102258805,
+      "root_xy_error_p95_cm": 1.8507382187078054,
+      "root_xy_error_max_cm": 2.7935605454078494,
+      "root_orientation_error_p95_degrees": 3.459292229583405,
+      "root_orientation_error_max_degrees": 5.117078559961323
+    }
+  ]
+}

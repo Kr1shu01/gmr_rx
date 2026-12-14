@@ -1,0 +1,27 @@
+{
+  "source_sha256": "617f7fa2803b6aaac28a960d81c1e093fdcfe5f88f39bafdd16afe6fb5aa1f00",
+  "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+  "key": "bao007_rotate",
+  "source_path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_rotate.json",
+  "dataset": "Bao 007",
+  "name": "rotate",
+  "fps": 40.0,
+  "frames": 490,
+  "duration_s": 12.225,
+  "selection": "existing_1126_retarget",
+  "active_dof": 23,
+  "display_dof": 31,
+  "source_start": null,
+  "source_end_exclusive": null,
+  "checks": {
+    "joint_limit_violation_rad": 0.0,
+    "lowest_foot_collision_z_m": -0.007524091924072503,
+    "median_lowest_foot_collision_z_m": -0.0018396913309110152,
+    "waist_roll_range_degrees": [
+      -1.3952457951514994,
+      2.2576259439286597
+    ],
+    "max_joint_step_rad": 0.09653583300000002
+  },
+  "motion_sha256": "8a94ea9125f4c1569ce415e8e3a7b703b673f7c863e0597a8079ca4c1d01678a"
+}

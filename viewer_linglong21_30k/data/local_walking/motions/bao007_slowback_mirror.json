@@ -1,0 +1,27 @@
+{
+  "source_sha256": "10b5290e844e533e0b51ee0241102706cd30c14e1a3765a9c7f3eb0655b88e1f",
+  "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+  "key": "bao007_slowback_mirror",
+  "source_path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_slowback_mirror.json",
+  "dataset": "Bao 007",
+  "name": "slowback_mirror",
+  "fps": 40.0,
+  "frames": 287,
+  "duration_s": 7.15,
+  "selection": "existing_1126_retarget",
+  "active_dof": 23,
+  "display_dof": 31,
+  "source_start": null,
+  "source_end_exclusive": null,
+  "checks": {
+    "joint_limit_violation_rad": 0.0,
+    "lowest_foot_collision_z_m": -0.005026974853556496,
+    "median_lowest_foot_collision_z_m": -0.001883107667068576,
+    "waist_roll_range_degrees": [
+      -3.65883875074177,
+      0.5632646670401386
+    ],
+    "max_joint_step_rad": 0.07897743999999995
+  },
+  "motion_sha256": "e2680ed5fd64c49aee213e34115564c1eb674ffb2c68a93384935d6f0658aca2"
+}

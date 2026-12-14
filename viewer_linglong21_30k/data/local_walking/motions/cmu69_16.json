@@ -1,0 +1,53 @@
+{
+  "source_sha256": "2d9848b05cb7b69e7abe65f5405ec25f4971cfd764707560a3cb8bddad2afe91",
+  "skeleton_sha256": "c3019031ae5789b1d43d3bba424229ac544ccc68bb8c06e7d67bf75b1c41605f",
+  "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+  "ik_sha256": "6dd6f7c2ea0dab68b57a5eec6b869711b9e6c9e610431f7320ea5de3d931a1a2",
+  "converter_version": 5,
+  "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+  "safety_model_sha256": "b526a1c2aa111d033dd4b3b72ef6c5b7bfd9d23b27a5b35932ea25ed616b73f9",
+  "foot_orientation_policy": "measured_forward_axis_with_heading_lateral_axis",
+  "heading_initialized": true,
+  "foot_collision_avoidance": true,
+  "key": "cmu69_16",
+  "source_path": "/home/rx01204/codeme/gmr/dataset/cmu_official/69/69_16.amc",
+  "dataset": "CMU 69",
+  "name": "69_16 · 原地转向",
+  "fps": 40.0,
+  "frames": 376,
+  "duration_s": 9.375,
+  "selection": "user_selected_official_human_mocap",
+  "active_dof": 23,
+  "display_dof": 31,
+  "checks": {
+    "joint_limit_violation_rad": 1.2050077914657097e-17,
+    "lowest_foot_collision_z_m": 0.007000124827151431,
+    "median_lowest_foot_collision_z_m": 0.008323334625645865,
+    "waist_roll_range_degrees": [
+      -1.59302204925597,
+      3.9505519275140104
+    ],
+    "max_joint_step_rad": 0.09368873481006762
+  },
+  "hip_adaptation": {
+    "robot_rest_hip_span_m": 0.26008071803815597,
+    "human_hip_span_m": 0.16552937972767526,
+    "target_outward_shift_per_leg_m": 0.055552138141624116
+  },
+  "geometry_checks": {
+    "minimum_foot_envelope_clearance_m": 0.025361787178714207,
+    "median_foot_envelope_clearance_m": 0.09151040766686357,
+    "minimum_mesh_and_sole_floor_clearance_m": 0.007000124827151431,
+    "maximum_absolute_hip_roll_degrees": 17.184285799041024
+  },
+  "backtracked_ik_steps": 7,
+  "source_checks": {
+    "frames": 1128,
+    "fps": 120,
+    "unit_to_m": 0.05644444444444444,
+    "height_m": 1.6174193315734082,
+    "min_toe_z_m": 0.01430037577143304,
+    "max_root_height_m": 1.036461111111111
+  },
+  "motion_sha256": "ade0a7f1c9344ba89ace12dd849f2e518f701a2106e7de0aa6b251092d8299b8"
+}

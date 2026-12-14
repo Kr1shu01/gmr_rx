@@ -1,0 +1,27 @@
+{
+  "source_sha256": "7c3290e892412bf63db540cad81978c01e844a32175f5dae05c0633b62f3c7d2",
+  "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+  "key": "bao007_quickwalk",
+  "source_path": "/home/rx01204/codeme/gmr/dataset/json/linglong21/NewSession-007bao_quickwalk.json",
+  "dataset": "Bao 007",
+  "name": "quickwalk",
+  "fps": 40.0,
+  "frames": 345,
+  "duration_s": 8.6,
+  "selection": "existing_1126_retarget",
+  "active_dof": 23,
+  "display_dof": 31,
+  "source_start": null,
+  "source_end_exclusive": null,
+  "checks": {
+    "joint_limit_violation_rad": 0.0,
+    "lowest_foot_collision_z_m": -0.03428720558160618,
+    "median_lowest_foot_collision_z_m": -0.00782798140206973,
+    "waist_roll_range_degrees": [
+      -5.211748264464172,
+      7.589767996418728
+    ],
+    "max_joint_step_rad": 0.355430067
+  },
+  "motion_sha256": "8e9278e8ad976950e617782c57fc04d473e496fb29ad97bb1f1ab8162aac7008"
+}

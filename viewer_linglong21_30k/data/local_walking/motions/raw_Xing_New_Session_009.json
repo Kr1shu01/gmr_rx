@@ -1,0 +1,27 @@
+{
+  "source_sha256": "e8d2f1c1fa9c5cbce7f369232d26e565623001d8a4454b4f13f87381180cd8d8",
+  "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+  "key": "raw_Xing_New_Session_009",
+  "source_path": "/home/rx01204/codeme/gmr/dataset/xingbvh/New_Session_009.bvh",
+  "dataset": "Xing / Xsens",
+  "name": "New_Session_009",
+  "fps": 40.0,
+  "frames": 1266,
+  "duration_s": 31.625,
+  "selection": "walking_capture",
+  "active_dof": 23,
+  "display_dof": 31,
+  "source_start": 46,
+  "source_end_exclusive": 1312,
+  "checks": {
+    "joint_limit_violation_rad": 0.0,
+    "lowest_foot_collision_z_m": -0.033101703599184795,
+    "median_lowest_foot_collision_z_m": -0.01687848152868985,
+    "waist_roll_range_degrees": [
+      -6.783873918608507,
+      10.270348373998962
+    ],
+    "max_joint_step_rad": 0.4046512036594146
+  },
+  "motion_sha256": "fcbdc99a09621a77a37b895e6ea967d59ec9a0e226e5b97e311198280df280e8"
+}

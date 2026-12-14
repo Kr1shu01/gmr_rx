@@ -1,0 +1,66 @@
+{
+  "source_sha256": "71aead2e3246bdb47a5b839cb3e60e0574e9a1a046c071cc147e2922a35f259f",
+  "cuts_sha256": "e3c1d2beab6486e083622cef6a5402fe9b20edc75a9963ea30675c67ec29ee82",
+  "model_sha256": "dc01d5d609af49a3d30bb745fdb8388c0f0799258a717667097d0b59a3a3f5e0",
+  "ik_sha256": "0e69e412f52b441cbf8c0bb947d57fe0598f4f05676f543cfeabf566b394e818",
+  "safety_code_sha256": "eea1e18438f24830b40cf6faa65140a7b580f3f4f2629f20f68c6af8174c0910",
+  "converter_sha256": "5edabad9d7846d03d58f5ba8ddd6c6e64ca41f20cc40a4155a6e17ab50eaf2c3",
+  "retarget_version": 1,
+  "key": "100style_neutral_ID",
+  "dataset": "100STYLE Neutral",
+  "name": "Neutral_ID · 站立",
+  "source_path": "/home/rx01204/codeme/gmr/dataset/100STYLE/Neutral/Neutral_ID.bvh",
+  "fps": 40.0,
+  "frames": 600,
+  "duration_s": 14.975,
+  "active_dof": 23,
+  "display_dof": 31,
+  "checks": {
+    "joint_limit_violation_rad": 0.0,
+    "lowest_foot_collision_z_m": 0.006999109139566917,
+    "median_lowest_foot_collision_z_m": 0.007000008267602197,
+    "waist_roll_range_degrees": [
+      0.10572333608542447,
+      0.827943466414069
+    ],
+    "max_joint_step_rad": 0.004231477133889938
+  },
+  "geometry_checks": {
+    "minimum_foot_envelope_clearance_m": 0.17243277573571103,
+    "median_foot_envelope_clearance_m": 0.17356021064504168,
+    "minimum_mesh_and_sole_floor_clearance_m": 0.00699910913956692,
+    "maximum_absolute_hip_roll_degrees": 3.6588825547890855
+  },
+  "hip_adaptation": {
+    "robot_rest_hip_span_m": 0.26008071803815597,
+    "human_hip_span_m": 0.21491497999999998,
+    "target_outward_shift_per_leg_m": 0.033328618019077993
+  },
+  "calibration": {
+    "neutral_ankle_height_correction_m": 0.05489860487858592,
+    "reference": "Neutral_ID official trimmed standing section",
+    "source_sha256": "71aead2e3246bdb47a5b839cb3e60e0574e9a1a046c071cc147e2922a35f259f",
+    "method": ".9*human ankle + .03*human root, minus robot mesh/sole support offset and 7mm target clearance",
+    "foot_offset_frame": "local anatomical sole frame"
+  },
+  "source_checks": {
+    "source_start_frame": 655,
+    "source_end_exclusive": 1555,
+    "source_total_frames": 2103,
+    "trimmed_frames": 900,
+    "source_fps": 60,
+    "header_frame_duration": 0.016667,
+    "speed_p50_m_s": 0.003347870243919338,
+    "speed_p95_m_s": 0.009648116140786058,
+    "speed_max_m_s": 0.01592469439895192,
+    "mean_forward_velocity_m_s": -0.001456349768359166,
+    "mean_side_velocity_m_s": -0.0006969446458288301,
+    "motion_type": "站立",
+    "contains_mixed_transitions": false
+  },
+  "selection": "official_Neutral_frame_cuts",
+  "motion_sha256": "fc4df227569088e8a8a089b71827a8c348235846c63286bff40a87e328d3e859",
+  "targets_sha256": "f44be3d76fd1228892bd0d522c9ec0fac3ab57d8361c4602323d5571511b2339",
+  "backtracked_ik_steps": 0,
+  "pure_walking_training_clip": false
+}
